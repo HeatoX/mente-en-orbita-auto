@@ -1,0 +1,52 @@
+name: Daily AI Channel Pipeline (Kaggle 2x T4 Trigger)
+
+on:
+  schedule:
+    # Todos los días a las 14:00 UTC (10:00 AM hora local aprox.)
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Modo de producción (auto, short, largo, quiz, tech)"
+        required: false
+        default: "auto"
+
+jobs:
+  trigger-kaggle-gpu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Kaggle CLI
+        run: pip install -q kaggle
+
+      - name: Configure Kaggle credentials
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          mkdir -p ~/.kaggle
+          printf '{"username":"%s","key":"%s"}\n' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json
+          chmod 600 ~/.kaggle/kaggle.json
+
+      - name: Update kernel metadata with Kaggle username
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+        run: |
+          python - << 'EOF'
+          import json, os
+          p = "KidStoryBot/cloud/kernel-metadata.json"
+          data = json.load(open(p, encoding="utf-8"))
+          data["id"] = f"{os.environ['KAGGLE_USERNAME']}/curiobot-pro-gpu-worker"
+          json.dump(data, open(p, "w", encoding="utf-8"), indent=2)
+          EOF
+
+      - name: Fire-and-forget Kaggle 2x T4 GPU Worker (<30s runtime)
+        run: kaggle kernels push -p KidStoryBot/cloud
