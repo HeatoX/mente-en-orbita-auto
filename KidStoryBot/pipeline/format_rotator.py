@@ -111,15 +111,34 @@ class FormatRotator:
         self.state_path.write_text(json.dumps(self.state, ensure_ascii=False, indent=2), encoding="utf-8")
 
     def get_today_plan(self, target_date: Optional[datetime.date] = None, max_videos: int = 2) -> List[Dict[str, Any]]:
-        """Devuelve la lista de formatos a producir hoy según el calendario semanal."""
+        """
+        Devuelve la lista de formatos a producir hoy combinando el calendario semanal
+        con los pesos reales del Bot Analista (Multi-Armed Bandit: 80% pilares ganadores / 20% exploración).
+        """
+        import random
         today = target_date or datetime.date.today()
         weekday = today.weekday()
         slots = WEEKLY_SCHEDULE.get(weekday, WEEKLY_SCHEDULE[0])[:max_videos]
 
+        # Leer pesos ganadores del GrowthAnalyst si existen
+        weights = {}
+        try:
+            from pipeline.growth_analyst import load_insights
+            weights = (load_insights() or {}).get("pillar_weights") or {}
+        except Exception:
+            pass
+
         plan: List[Dict[str, Any]] = []
         for slot in slots:
-            topic = self.pick_fresh_topic(slot["pillar"])
-            plan.append({**slot, "topic": topic, "date": today.isoformat()})
+            chosen_pillar = slot["pillar"]
+            # En días de Short estándar (no quiz), 55% de probabilidad de priorizar pilares ganadores según métricas reales
+            if weights and slot.get("format") == "short_misterio" and random.random() < 0.55:
+                valid_p = [p for p in weights if p in PILLAR_SEED_TOPICS and p != "quiz_ciencia"]
+                if valid_p:
+                    chosen_pillar = random.choices(valid_p, weights=[weights[p] for p in valid_p], k=1)[0]
+                    logger.info("📈 [Auto-Optimización] Pilar potenciado por métricas reales: %s (peso %.2fx)", chosen_pillar, weights[chosen_pillar])
+            topic = self.pick_fresh_topic(chosen_pillar)
+            plan.append({**slot, "pillar": chosen_pillar, "topic": topic, "date": today.isoformat()})
         return plan
 
     def _collect_candidates(self, pillar: str) -> List[str]:

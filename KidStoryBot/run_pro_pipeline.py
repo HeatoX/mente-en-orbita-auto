@@ -280,7 +280,20 @@ def main() -> None:
     parser.add_argument("--max-videos", type=int, default=1, help="Cantidad de videos en modo auto")
     parser.add_argument("--no-telegram", action="store_true", help="Desactivar envío a Telegram")
     parser.add_argument("--upload-youtube", action="store_true", help="Subir automáticamente en borrador/privado a YouTube")
+    parser.add_argument("--analyze-only", action="store_true", help="Solo ejecutar el Bot Analista de métricas y salir")
     args = parser.parse_args()
+
+    # Bot Analista Semanal automático (corre 1 vez cada 6 días en silencio o bajo demanda con --analyze-only)
+    try:
+        from pipeline.growth_analyst import run_growth_analysis, should_run_weekly_analysis
+        if args.analyze_only:
+            run_growth_analysis(notify_telegram=not args.no_telegram)
+            return
+        if args.upload_youtube and should_run_weekly_analysis():
+            logger.info("📊 Ejecutando análisis semanal automático de métricas YouTube...")
+            run_growth_analysis(notify_telegram=not args.no_telegram)
+    except Exception as ga_err:
+        logger.debug("GrowthAnalyst omitido: %s", ga_err)
 
     rotator = FormatRotator()
 

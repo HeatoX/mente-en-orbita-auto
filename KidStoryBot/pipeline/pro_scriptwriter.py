@@ -175,6 +175,27 @@ class ProScriptwriter:
             )
         )
 
+        # Inyectar aprendizajes reales del Bot Analista (Top títulos, patrones de gancho y ángulos a evitar)
+        growth_block = ""
+        try:
+            from pipeline.growth_analyst import load_insights
+            ins = load_insights()
+            if ins:
+                top_titles = [v.get("title", "") for v in (ins.get("top_shorts") or [])[:3] if v.get("title")]
+                patterns = ins.get("winning_hook_patterns") or []
+                avoid = ins.get("avoid_angles") or []
+                directive = ins.get("editorial_directive") or ""
+                if top_titles or directive:
+                    growth_block = (
+                        "\nINTELIGENCIA DE AUDIENCIA REAL DEL CANAL (APLICAR):\n"
+                        f"- Directiva semanal: {directive}\n"
+                        f"- Títulos que mejor funcionaron: {top_titles}\n"
+                        f"- Patrones de gancho ganadores: {patterns}\n"
+                        f"- Ángulos con bajo rendimiento a evitar: {avoid}\n"
+                    )
+        except Exception:
+            pass
+
         return f"""Actúa como un director y guionista de documentales virales (nivel National Geographic, Veritasium, Kurzgesagt y LEMMiNO).
 Escribe un guión profesional en español sobre: "{topic}"
 Formato: {"YouTube Short / TikTok / Reel vertical (9:16)" if is_short else "Mini-Documental YouTube (16:9)"} | Estilo: {format_style}
@@ -182,6 +203,7 @@ Extensión total de narración: {total_words}.
 Número exacto de escenas: {num_scenes}, y cada escena debe dividirse en exactamente {beats_per_scene} planos visuales ('planos') sincronizados con lo que se dice en ese instante.
 
 {anti_repetition_context}
+{growth_block}
 
 REGLAS INQUEBRANTABLES DE CALIDAD:
 1. HOOK INSTANTÁNEO (0-3s): Empieza en medio de la acción o con un dato perturbador/verificable. PROHIBIDO usar clichés como: {', '.join(BANNED_AI_CLICHES[:6])}.
