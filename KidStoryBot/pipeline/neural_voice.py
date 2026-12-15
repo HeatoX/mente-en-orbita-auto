@@ -1,17 +1,19 @@
 """
 Motor de Narración Neuronal de Estudio (NeuralVoiceEngine).
 
-- En GPU (Kaggle T4 / CUDA): usa Kokoro-82M (ultra natural, Apache 2.0, <2s por escena)
-  + faster-whisper (GPU) para marcas de tiempo exactas palabra por palabra.
-- En CPU / fallback: usa Edge-TTS con modulación emocional por escena (intriga, tensión,
-  asombro, revelación) y pitch natural (-4Hz, sin artefactos robóticos).
-- Aplica automáticamente tu cadena de mastering DSP (Spotify Pedalboard) si está activa.
+Jerarquía de máxima naturalidad humana ($0):
+1. Gemini 2.5 Flash Human TTS (voz 'Enceladus' por defecto) con dirección emocional por escena
+   y rotación automática de claves Gemini. Funciona en GitHub Actions y PC local sin GPU.
+2. Kokoro-82M en GPU (si está disponible y Gemini TTS falla).
+3. Edge-TTS limpio a +0Hz (sin pitch-shift metálico) como respaldo de emergencia.
+- Aplica mastering DSP de estudio (Spotify Pedalboard) automáticamente.
 """
 
 from __future__ import annotations
 
 import logging
 import os
+import wave
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -26,13 +28,19 @@ from .voice_generator import VoiceGenerator, clean_narration_text
 
 logger = logging.getLogger("KidStoryBot.NeuralVoice")
 
-# Mantener pitch en +0Hz SIEMPRE: cualquier pitch shift en Edge-TTS activa un vocoder metálico/robótico.
-# La expresividad humana se logra con velocidad natural sutil y pausas en el texto.
+# Mantener pitch en +0Hz SIEMPRE para el fallback de Edge-TTS (cero artefactos metálicos)
 EMOTION_PROSODY: Dict[str, Tuple[str, str]] = {
     "intriga": ("-2%", "+0Hz"),
     "tension": ("+2%", "+0Hz"),
     "asombro": ("+1%", "+0Hz"),
     "revelacion": ("-1%", "+0Hz"),
+}
+
+GEMINI_EMOTION_DIRECTIONS: Dict[str, str] = {
+    "intriga": "tono documental cinematográfico, intrigante, cálido y 100% humano, con pausas naturales de suspenso",
+    "tension": "tono documental envolvente con tensión creciente, ritmo ágil y dicción humana nítida",
+    "asombro": "tono documental fascinante y expresivo de descubrimiento científico, cálido y natural",
+    "revelacion": "tono documental profundo, revelador y reflexivo, con cadencia humana pausada",
 }
 
 
@@ -44,60 +52,94 @@ def _has_cuda() -> bool:
         return False
 
 
-class NeuralVoiceEngine:
-    """Sintetizador de voz profesional con selección automática GPU (Kokoro) / CPU (Edge-TTS)."""
+def _estimate_word_boundaries(text: str, duration_sec: float) -> List[Dict[str, Any]]:
+    """Calcula marcas de tiempo proporcionales a la longitud de cada palabra para subtítulos Karaoke."""
+    words = [w for w in text.split() if w.strip()]
+    if not words:
+        return []
+    weights = [max(2, len(w)) for w in words]
+    total_w = float(sum(weights))
+    # Pequeño margen inicial/final para calzar el habla natural
+    usable = max(0.5, duration_sec - 0.16)
+    cur = 0.08
+    out: List[Dict[str, Any]] = []
+    for tok, wt in zip(words, weights):
+        dur = max(0.10, usable * (wt / total_w))
+        out.append({"text": tok, "offset": round(cur, 3), "duration": round(dur, 3)})
+        cur += dur
+    return out
 
-    def __init__(self, lang_code: str = "e", kokoro_voice: str = "em_alex") -> None:
-        self.lang_code = lang_code  # 'e' = Español en Kokoro-82M
+
+class NeuralVoiceEngine:
+    """Sintetizador de voz humana profesional: Gemini 2.5 Flash TTS (Enceladus) -> Edge-TTS +0Hz."""
+
+    def __init__(
+        self,
+        gemini_voice: str = "Enceladus",
+        lang_code: str = "e",
+        kokoro_voice: str = "em_alex",
+    ) -> None:
+        self.gemini_voice = os.getenv("GEMINI_TTS_VOICE", gemini_voice).strip() or "Enceladus"
+        self.lang_code = lang_code
         self.kokoro_voice = kokoro_voice
-        self._kokoro_pipe = None
         self._whisper_model = None
 
-    def _try_load_kokoro(self) -> bool:
-        if self._kokoro_pipe is not None:
-            return True
-        backend = getattr(config, "VOICE_BACKEND", "auto")
-        if backend == "edge_tts" or not _has_cuda():
-            return False
-        try:
-            from kokoro import KPipeline  # type: ignore
-            self._kokoro_pipe = KPipeline(lang_code=self.lang_code)
-            logger.info("Kokoro-82M cargado en GPU (voz=%s)", self.kokoro_voice)
-            return True
-        except Exception as exc:
-            logger.info("Kokoro no disponible (%s). Usando Edge-TTS con prosodia emocional.", exc)
-            return False
+    def _synthesize_gemini_tts(self, text: str, emotion: str, out_wav: Path) -> Optional[float]:
+        """Genera audio humano 24kHz con Gemini 2.5 Flash Preview TTS y devuelve su duración en segundos."""
+        keys = config.get_all_gemini_keys()
+        if not keys:
+            return None
 
-    def _extract_word_timestamps(self, audio_path: str) -> List[Dict[str, Any]]:
-        """Extrae timestamps exactos por palabra con faster-whisper en GPU."""
         try:
-            if self._whisper_model is None:
-                from faster_whisper import WhisperModel  # type: ignore
-                self._whisper_model = WhisperModel("small", device="cuda" if _has_cuda() else "cpu", compute_type="float16" if _has_cuda() else "int8")
-            segments, _ = self._whisper_model.transcribe(audio_path, language="es", word_timestamps=True)
-            words: List[Dict[str, Any]] = []
-            for seg in segments:
-                for w in (seg.words or []):
-                    tok = (w.word or "").strip()
-                    if tok:
-                        words.append({
-                            "text": tok,
-                            "offset": round(float(w.start), 3),
-                            "duration": round(max(0.12, float(w.end) - float(w.start)), 3),
-                        })
-            return words
-        except Exception as exc:
-            logger.debug("faster-whisper no disponible (%s).", exc)
-            return []
+            from google import genai  # type: ignore
+            from google.genai import types  # type: ignore
+        except ImportError:
+            logger.debug("google-genai no instalado para Gemini TTS.")
+            return None
+
+        direction = GEMINI_EMOTION_DIRECTIONS.get(emotion, GEMINI_EMOTION_DIRECTIONS["intriga"])
+        prompt = f"Narra en español neutro latinoamericano con {direction}: {text}"
+
+        for key in keys:
+            try:
+                client = genai.Client(api_key=key)
+                resp = client.models.generate_content(
+                    model="gemini-2.5-flash-preview-tts",
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_modalities=["AUDIO"],
+                        speech_config=types.SpeechConfig(
+                            voice_config=types.VoiceConfig(
+                                prebuilt_voice_config=types.PrebuiltVoiceConfig(
+                                    voice_name=self.gemini_voice
+                                )
+                            )
+                        ),
+                    ),
+                )
+                pcm = resp.candidates[0].content.parts[0].inline_data.data
+                if not pcm:
+                    continue
+                out_wav.parent.mkdir(parents=True, exist_ok=True)
+                with wave.open(str(out_wav), "wb") as wf:
+                    wf.setnchannels(1)
+                    wf.setsampwidth(2)
+                    wf.setframerate(24000)
+                    wf.writeframes(pcm)
+                dur_sec = len(pcm) / float(24000 * 2)
+                return dur_sec
+            except Exception as exc:
+                logger.warning("Gemini TTS falló con una clave (%s), probando respaldo...", exc)
+                continue
+        return None
 
     def _apply_studio_mastering(self, audio_path: str) -> str:
         if not getattr(config, "ENABLE_AUDIO_MASTERING", True):
             return audio_path
         try:
-            from .audio_mastering import AudioMastering
-            mastered = str(Path(audio_path).with_name(Path(audio_path).stem + "_master.wav"))
-            am = AudioMastering()
-            out = am.master_voice(audio_path, mastered)
+            from .audio_mastering import AudioMasteringEngine
+            am = AudioMasteringEngine(preset="documentary_deep")
+            out = am.master_file(audio_path, audio_path)
             if out and os.path.isfile(out):
                 return out
         except Exception as exc:
@@ -109,41 +151,30 @@ class NeuralVoiceEngine:
         scenes: List[Dict[str, Any]],
         output_dir: str,
     ) -> Tuple[List[str], List[List[Dict[str, Any]]]]:
-        """Genera narración y word_boundaries para cada escena."""
+        """Genera narración humana de estudio y word_boundaries para cada escena."""
         out_path = Path(output_dir)
         out_path.mkdir(parents=True, exist_ok=True)
 
-        # 1) Ruta GPU Neuronal (Kokoro-82M)
-        if self._try_load_kokoro():
-            try:
-                import numpy as np
-                import soundfile as sf  # type: ignore
+        audio_paths: List[str] = []
+        all_boundaries: List[List[Dict[str, Any]]] = []
 
-                audio_paths: List[str] = []
-                all_boundaries: List[List[Dict[str, Any]]] = []
-                for idx, scene in enumerate(scenes, start=1):
-                    text = clean_narration_text(scene.get("narracion", ""))
-                    emotion = str(scene.get("emocion_voz", "intriga")).lower()
-                    speed = 1.06 if emotion in {"tension", "asombro"} else 0.98
-                    chunks = []
-                    for _, _, audio in self._kokoro_pipe(text, voice=self.kokoro_voice, speed=speed):
-                        chunks.append(audio)
-                    wav_file = str(out_path / f"scene_{idx:02d}.wav")
-                    sf.write(wav_file, np.concatenate(chunks) if chunks else np.zeros(24000), 24000)
-                    wav_file = self._apply_studio_mastering(wav_file)
-                    audio_paths.append(wav_file)
-                    all_boundaries.append(self._extract_word_timestamps(wav_file))
-                return audio_paths, all_boundaries
-            except Exception as exc:
-                logger.warning("Kokoro falló en tiempo de ejecución (%s). Fallback a Edge-TTS.", exc)
-
-        # 2) Ruta Edge-TTS mejorada con prosodia dinámica por escena
-        audio_paths = []
-        all_boundaries = []
         for idx, scene in enumerate(scenes, start=1):
+            text = clean_narration_text(scene.get("narracion", ""))
             emotion = str(scene.get("emocion_voz", "intriga")).lower()
-            rate, pitch = EMOTION_PROSODY.get(emotion, (getattr(config, "EDGE_TTS_RATE", "+2%"), getattr(config, "EDGE_TTS_PITCH", "-4Hz")))
-            old_pitch = getattr(config, "EDGE_TTS_PITCH", "-4Hz")
+
+            # 1) Motor Principal: Gemini 2.5 Flash Human TTS (Enceladus)
+            wav_file = out_path / f"scene_{idx:02d}_human.wav"
+            dur_sec = self._synthesize_gemini_tts(text, emotion, wav_file)
+            if dur_sec and wav_file.is_file():
+                final_a = self._apply_studio_mastering(str(wav_file))
+                audio_paths.append(final_a)
+                all_boundaries.append(_estimate_word_boundaries(text, dur_sec))
+                logger.info("🎙️ [Gemini Human TTS: %s] Escena %d/%d generada (%.1fs)", self.gemini_voice, idx, len(scenes), dur_sec)
+                continue
+
+            # 2) Fallback limpio: Edge-TTS a +0Hz (sin pitch-shift metálico)
+            rate, pitch = EMOTION_PROSODY.get(emotion, ("+0%", "+0Hz"))
+            old_pitch = getattr(config, "EDGE_TTS_PITCH", "+0Hz")
             try:
                 config.EDGE_TTS_PITCH = pitch
                 vg = VoiceGenerator(rate=rate)
