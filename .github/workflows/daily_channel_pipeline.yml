@@ -1,60 +1,70 @@
-name: Daily AI Channel Pipeline (Kaggle 2x T4 Trigger)
+name: Daily AI Channel Pipeline (Mente en Orbita Auto)
 
 on:
   schedule:
-    # Todos los días a las 14:00 UTC (10:00 AM hora local aprox.)
+    # Todos los días a las 14:00 UTC (10:00 AM hora local)
     - cron: "0 14 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "Modo de producción (auto, short, largo, quiz, tech)"
+        description: "Modo (auto, short, largo, quiz, tech)"
         required: false
-        default: "auto"
+        default: "short"
+      privacy:
+        description: "Visibilidad en YouTube (public, unlisted, private)"
+        required: false
+        default: "public"
+
+permissions:
+  contents: write
 
 jobs:
-  trigger-kaggle-gpu:
+  produce-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 45
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Python
+      - name: Setup Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Install Kaggle CLI
-        run: pip install -q kaggle six
-
-      - name: Configure Kaggle credentials
-        env:
-          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      - name: Install system FFmpeg and fonts
         run: |
-          mkdir -p ~/.kaggle
-          if [ -n "$KAGGLE_API_TOKEN" ]; then
-            echo "$KAGGLE_API_TOKEN" > ~/.kaggle/access_token
-            chmod 600 ~/.kaggle/access_token
-          elif [ -n "$KAGGLE_KEY" ]; then
-            printf '{"username":"%s","key":"%s"}\n' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json
-            chmod 600 ~/.kaggle/kaggle.json
-          fi
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
 
-      - name: Update kernel metadata with Kaggle username
-        env:
-          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      - name: Install Python dependencies
         run: |
-          python - << 'EOF'
-          import json, os
-          p = "KidStoryBot/cloud/kernel-metadata.json"
-          data = json.load(open(p, encoding="utf-8"))
-          data["id"] = f"{os.environ['KAGGLE_USERNAME']}/curiobot-pro-gpu-worker"
-          json.dump(data, open(p, "w", encoding="utf-8"), indent=2)
-          EOF
+          pip install -q google-genai google-generativeai edge-tts pedalboard imageio-ffmpeg Pillow numpy requests python-dotenv google-api-python-client google-auth-oauthlib huggingface-hub
 
-      - name: Fire-and-forget Kaggle 2x T4 GPU Worker (<30s runtime)
+      - name: Restore YouTube OAuth token
         env:
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-        run: kaggle kernels push -p KidStoryBot/cloud
+          YOUTUBE_TOKEN_B64: ${{ secrets.YOUTUBE_TOKEN_B64 }}
+        run: |
+          mkdir -p KidStoryBot/data
+          echo "$YOUTUBE_TOKEN_B64" | base64 -d > KidStoryBot/data/youtube_token.pickle
+
+      - name: Produce video & publish to YouTube + Telegram
+        working-directory: KidStoryBot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_BACKUP_KEY: ${{ secrets.GEMINI_BACKUP_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_PRIVACY: ${{ github.event.inputs.privacy || secrets.YOUTUBE_PRIVACY || 'public' }}
+          PIPELINE_MODE: ${{ github.event.inputs.mode || 'auto' }}
+        run: |
+          python run_pro_pipeline.py --mode "$PIPELINE_MODE" --max-videos 1 --upload-youtube
+
+      - name: Save anti-repetition rotation state
+        run: |
+          git config user.name "MenteEnOrbita Bot"
+          git config user.email "bot@menteenorbita.local"
+          git add KidStoryBot/data/rotation_state.json || true
+          git diff --staged --quiet || (git commit -m "chore: update rotation state" && git push)
