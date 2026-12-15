@@ -1,5 +1,5 @@
 {
-  "id": "TU_USUARIO_KAGGLE/curiobot-pro-gpu-worker",
+  "id": "menteenorbita/curiobot-pro-gpu-worker",
   "title": "CurioBot Pro GPU Worker (2x T4)",
   "code_file": "kaggle_worker.py",
   "language": "python",
