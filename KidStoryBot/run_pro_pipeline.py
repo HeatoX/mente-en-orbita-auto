@@ -245,14 +245,19 @@ def produce_pro_video(
             uploader = YouTubeUploader()
             if uploader.authenticate():
                 privacy = os.getenv("YOUTUBE_PRIVACY", "public")
-                uploader.upload_video(
+                yt_meta = {
+                    "titulo_youtube": seo.get("titulo_youtube", title),
+                    "descripcion": seo.get("descripcion", ""),
+                    "tags": seo.get("tags", []),
+                }
+                vid_id = uploader.upload_video(
                     video_path=final_video,
-                    title=seo.get("titulo_youtube", title),
-                    description=seo.get("descripcion", ""),
-                    tags=seo.get("tags", []),
+                    metadata=yt_meta,
                     thumbnail_path=str(thumb_a) if thumb_a.is_file() else None,
                     privacy_status=privacy,
                 )
+                if vid_id:
+                    logger.info("🚀 Video publicado en YouTube: https://youtu.be/%s", vid_id)
         except Exception as yt_err:
             logger.warning("Subida YouTube omitida: %s", yt_err)
 
