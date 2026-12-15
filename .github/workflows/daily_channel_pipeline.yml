@@ -25,7 +25,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install Kaggle CLI
-        run: pip install -q kaggle
+        run: pip install -q kaggle six
 
       - name: Configure Kaggle credentials
         env:
@@ -55,4 +55,6 @@ jobs:
           EOF
 
       - name: Fire-and-forget Kaggle 2x T4 GPU Worker (<30s runtime)
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
         run: kaggle kernels push -p KidStoryBot/cloud
