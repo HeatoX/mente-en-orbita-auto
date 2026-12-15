@@ -2,8 +2,10 @@ name: Daily AI Channel Pipeline (Mente en Orbita Auto)
 
 on:
   schedule:
-    # Todos los días a las 14:00 UTC (10:00 AM hora local)
+    # 1 Short TODOS los días a las 14:00 UTC (10:00 AM hora local)
     - cron: "0 14 * * *"
+    # 1 Video Largo (16:9) SOLO Jueves y Domingo a las 19:00 UTC (3:00 PM hora local)
+    - cron: "0 19 * * 4,0"
   workflow_dispatch:
     inputs:
       mode:
@@ -58,7 +60,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           YOUTUBE_PRIVACY: ${{ github.event.inputs.privacy || secrets.YOUTUBE_PRIVACY || 'public' }}
-          PIPELINE_MODE: ${{ github.event.inputs.mode || 'auto' }}
+          PIPELINE_MODE: ${{ github.event.schedule == '0 19 * * 4,0' && 'largo' || (github.event.inputs.mode || 'auto') }}
         run: |
           python run_pro_pipeline.py --mode "$PIPELINE_MODE" --max-videos 1 --upload-youtube
 
