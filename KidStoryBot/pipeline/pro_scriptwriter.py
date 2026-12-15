@@ -162,15 +162,15 @@ class ProScriptwriter:
         beats_per_scene = 2 if is_short else 3
         total_words = "125-155 palabras totales (45-55 segundos)" if is_short else "420-550 palabras totales (3-4 minutos)"
         loop_rule = (
-            "CIERRE CON LLAMADO A LA ACCIÓN (OBLIGATORIO): La ÚLTIMA frase de la última escena DEBE ser exactamente: "
-            "'¿Qué otro enigma quieres que investiguemos? Déjalo en los comentarios y suscríbete.' "
-            "(para sincronizar con la tarjeta interactiva final en pantalla)."
+            "CIERRE COMPLETO + CTA (OBLIGATORIO): La última escena DEBE primero dar una conclusión clara, satisfactoria "
+            "e impactante a la historia (jamás dejarla a medias), y DESPUÉS cerrar con esta frase exacta: "
+            "'¿Qué otro enigma quieres que investiguemos? Déjalo en los comentarios y suscríbete.'"
             if format_style not in {"short_tech_ciencia", "short_quiz"}
             else (
-                "CIERRE CON LLAMADO A LA ACCIÓN (OBLIGATORIO): La ÚLTIMA frase de la última escena DEBE ser: "
+                "CIERRE COMPLETO + CTA (OBLIGATORIO): La última escena DEBE concluir bien la historia y DESPUÉS cerrar con: "
                 "'¿Qué avance tecnológico quieres que analicemos después? Déjalo en los comentarios y suscríbete.'"
                 if format_style == "short_tech_ciencia"
-                else "CIERRE CON LLAMADO A LA ACCIÓN (OBLIGATORIO): La ÚLTIMA frase de la última escena DEBE ser: "
+                else "CIERRE COMPLETO + CTA (OBLIGATORIO): La última escena DEBE dar las respuestas y DESPUÉS cerrar con: "
                 "'¿Cuántas acertaste? Déjalo en los comentarios y suscríbete para el próximo reto.'"
             )
         )

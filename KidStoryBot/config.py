@@ -251,9 +251,9 @@ ENABLE_NASA_ARCHIVE: bool = True  # NASA Open Images API for deep space and plan
 # ==============================================================================
 # PARÁMETROS DE SÍNTESIS DE VOZ - EDGE TTS (VOICE SETTINGS)
 # ==============================================================================
-# Tono profundo, natural y cinematográfico (sin artefactos metálicos de pitch extremo)
-EDGE_TTS_RATE: str = "+2%"
-EDGE_TTS_PITCH: str = "-4Hz"
+# Tono 100% natural sin pitch-shift (evita artefactos robóticos de Edge-TTS)
+EDGE_TTS_RATE: str = "+0%"
+EDGE_TTS_PITCH: str = "+0Hz"
 
 # Opciones de voces para documentales, ciencia, misterio y curiosidades
 VOICE_OPTIONS = {

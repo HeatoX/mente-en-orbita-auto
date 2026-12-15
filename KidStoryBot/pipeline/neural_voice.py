@@ -26,11 +26,13 @@ from .voice_generator import VoiceGenerator, clean_narration_text
 
 logger = logging.getLogger("KidStoryBot.NeuralVoice")
 
+# Mantener pitch en +0Hz SIEMPRE: cualquier pitch shift en Edge-TTS activa un vocoder metálico/robótico.
+# La expresividad humana se logra con velocidad natural sutil y pausas en el texto.
 EMOTION_PROSODY: Dict[str, Tuple[str, str]] = {
-    "intriga": ("-2%", "-5Hz"),
-    "tension": ("+4%", "-4Hz"),
-    "asombro": ("+3%", "-2Hz"),
-    "revelacion": ("-1%", "-6Hz"),
+    "intriga": ("-2%", "+0Hz"),
+    "tension": ("+2%", "+0Hz"),
+    "asombro": ("+1%", "+0Hz"),
+    "revelacion": ("-1%", "+0Hz"),
 }
 
 

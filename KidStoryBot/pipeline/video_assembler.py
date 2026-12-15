@@ -637,6 +637,23 @@ class VideoAssembler:
             story_title = ""
             story_cat = "ciencia"
             total_vid_dur = sum(scene_durations) if scene_durations else 30.0
+            # Medir la duración REAL del video concatenado (incluye pausas +0.8s por escena)
+            # para NO recortar jamás los últimos segundos del relato ni del CTA final.
+            try:
+                _probe = subprocess.run(
+                    [self.ffmpeg_exe, "-i", video_with_audio],
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.PIPE,
+                    text=True,
+                    timeout=15,
+                )
+                _m = re.search(r"Duration:\s*(\d+):(\d+):(\d+\.\d+)", _probe.stderr or "")
+                if _m:
+                    _real_dur = int(_m.group(1)) * 3600 + int(_m.group(2)) * 60 + float(_m.group(3))
+                    if _real_dur > 2.0:
+                        total_vid_dur = _real_dur
+            except Exception:
+                pass
             if is_short:
                 try:
                     import json as _json
