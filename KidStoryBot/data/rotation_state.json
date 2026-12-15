@@ -1,6 +1,7 @@
 {
   "used_topics": [
-    "El sonido Bloop: la señal más fuerte jamás grabada en el fondo del océano Pacífico"
+    "El sonido Bloop: la señal más fuerte jamás grabada en el fondo del océano Pacífico",
+    "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros"
   ],
   "history": [
     {
@@ -8,6 +9,12 @@
       "format": "short_misterio",
       "topic": "El sonido Bloop: la señal más fuerte jamás grabada en el fondo del océano Pacífico",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-15_SHORT_PRO_el-enigma-del-sonido-bloop-el-rugido-del-pacifico/el-enigma-del-sonido-bloop-el-rugido-del-pacifico_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-15T06:49:34",
+      "format": "short_misterio",
+      "topic": "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-15_SHORT_PRO_el-enigma-del-tiempo-piramides-y-agujeros-negros/el-enigma-del-tiempo-piramides-y-agujeros-negros_SHORT.mp4"
     }
   ],
   "last_run_date": "2026-12-15"
