@@ -25,34 +25,29 @@ logger = logging.getLogger("KidStoryBot.FormatRotator")
 
 STATE_FILE = Path(config.BASE_DIR) / "data" / "rotation_state.json"
 
-# Calendario semanal óptimo para crecimiento sostenido (0=Lunes ... 6=Domingo)
+# Calendario semanal: 1 Short diario (rotando pilares coherentes).
+# Los Videos Largos (16:9) se ejecutan aparte Jueves y Domingo con --mode largo.
 WEEKLY_SCHEDULE: Dict[int, List[Dict[str, Any]]] = {
-    0: [  # Lunes: Mini-Documental + Short derivado de Misterio/Ciencia
-        {"format": "documental_largo", "is_short": False, "pillar": "ciencia_misterio", "label": "Mini-Documental Cinemático"},
-        {"format": "short_misterio", "is_short": True, "pillar": "naturaleza_extrema", "label": "Short Viral Naturaleza/Misterio"},
+    0: [  # Lunes: Short Naturaleza Extrema
+        {"format": "short_misterio", "is_short": True, "pillar": "naturaleza_extrema", "label": "Short Naturaleza Extrema"},
     ],
-    1: [  # Martes: Short Ciencia + Short Tech/Futuro
+    1: [  # Martes: Short Ciencia y Cosmos
         {"format": "short_misterio", "is_short": True, "pillar": "cosmos_ciencia", "label": "Short Ciencia y Cosmos"},
-        {"format": "short_tech_ciencia", "is_short": True, "pillar": "tecnologia_futuro", "label": "Short Tecnología e IA"},
     ],
-    2: [  # Miércoles: Short Quiz Interactivo (dispara comentarios) + Short Secretos Ocultos
+    2: [  # Miércoles: Short Trivia Interactiva (dispara comentarios)
         {"format": "short_quiz", "is_short": True, "pillar": "quiz_ciencia", "label": "Short Trivia Interactiva"},
-        {"format": "short_misterio", "is_short": True, "pillar": "lugares_prohibidos", "label": "Short Lugares Prohibidos"},
     ],
-    3: [  # Jueves: Mini-Documental Largo + Short Viral
-        {"format": "documental_largo", "is_short": False, "pillar": "naturaleza_extrema", "label": "Mini-Documental Naturaleza Extrema"},
+    3: [  # Jueves: Short Misterio Científico (+ Video Largo 16:9 a las 19:00 UTC)
         {"format": "short_misterio", "is_short": True, "pillar": "ciencia_misterio", "label": "Short Misterio Científico"},
     ],
-    4: [  # Viernes: Short Tech + Short Criptozoología/Historia
-        {"format": "short_tech_ciencia", "is_short": True, "pillar": "tecnologia_futuro", "label": "Short Inventos y Futuro"},
+    4: [  # Viernes: Short Tecnología e IA
+        {"format": "short_tech_ciencia", "is_short": True, "pillar": "tecnologia_futuro", "label": "Short Tecnología e IA"},
+    ],
+    5: [  # Sábado: Short Lugares Prohibidos
+        {"format": "short_misterio", "is_short": True, "pillar": "lugares_prohibidos", "label": "Short Lugares Prohibidos"},
+    ],
+    6: [  # Domingo: Short Enigmas Históricos (+ Video Largo 16:9 a las 19:00 UTC)
         {"format": "short_misterio", "is_short": True, "pillar": "historia_oculta", "label": "Short Enigmas Históricos"},
-    ],
-    5: [  # Sábado: Quiz + Short Top Curiosidades
-        {"format": "short_quiz", "is_short": True, "pillar": "quiz_ciencia", "label": "Short Desafío Científico"},
-        {"format": "short_misterio", "is_short": True, "pillar": "cosmos_ciencia", "label": "Short Fenómenos Extremos"},
-    ],
-    6: [  # Domingo: Mini-Documental Especial
-        {"format": "documental_largo", "is_short": False, "pillar": "lugares_prohibidos", "label": "Documental Dominical Especial"},
     ],
 }
 
