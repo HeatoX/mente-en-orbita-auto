@@ -1,0 +1,143 @@
+{
+  "name": "CurioBot Travel Video Generator",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [{"field": "hours", "hoursInterval": 12}]
+        }
+      },
+      "id": "trigger-cron",
+      "name": "Every 12 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [250, 500]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:5678/webhook/travel-video",
+        "options": {}
+      },
+      "id": "trigger-webhook",
+      "name": "Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [250, 700],
+      "webhookId": "travel-video-gen"
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {"name": "category", "value": "={{$json.category || 'random'}}"},
+            {"name": "video_type", "value": "={{$json.video_type || 'largo'}}"},
+            {"name": "python_path", "value": "python"},
+            {"name": "project_dir", "value": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot"}
+          ]
+        },
+        "options": {}
+      },
+      "id": "set-params",
+      "name": "Set Parameters",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [500, 500]
+    },
+    {
+      "parameters": {
+        "command": "={{$json.python_path}} -c \"\nimport sys\nsys.path.insert(0, r'{{$json.project_dir}}')\nfrom pipeline.travel_swarm import TravelSwarm\nswarm = TravelSwarm()\ncategory = '{{$json.category}}' if '{{$json.category}}' != 'random' else None\nis_short = '{{$json.video_type}}' == 'short'\nresult = swarm.generate_travel_video(category=category, is_short=is_short)\nprint('SUCCESS:', result.get('folder', 'unknown'))\n\"",
+        "cwd": "={{$json.project_dir}}"
+      },
+      "id": "execute-python",
+      "name": "Generate Travel Video",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [750, 500]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {"value1": "={{$json.stdout}}", "operation": "contains", "value2": "SUCCESS:"}
+          ]
+        }
+      },
+      "id": "check-success",
+      "name": "Check Success",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1000, 500]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "success-output",
+      "name": "Video Ready",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [1250, 400]
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "error-output",
+      "name": "Generation Failed",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [1250, 600]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {"main": [[{"node": "Set Parameters", "type": "main", "index": 0}]]},
+    "Every 12 Hours": {"main": [[{"node": "Set Parameters", "type": "main", "index": 0}]]},
+    "Webhook Trigger": {"main": [[{"node": "Set Parameters", "type": "main", "index": 0}]]},
+    "Set Parameters": {"main": [[{"node": "Generate Travel Video", "type": "main", "index": 0}]]},
+    "Generate Travel Video": {"main": [[{"node": "Check Success", "type": "main", "index": 0}]]},
+    "Check Success": {
+      "main": [
+        [{"node": "Video Ready", "type": "main", "index": 0}],
+        [{"node": "Generation Failed", "type": "main", "index": 0}]
+      ]
+    }
+  },
+  "settings": {"executionOrder": "v1"},
+  "meta": {
+    "instanceId": "curiobot-travel-module",
+    "templateCredsSetupCompleted": true
+  },
+  "_readme": [
+    "=== CurioBot Travel Video Generator — n8n Workflow ===",
+    "",
+    "CÓMO IMPORTAR EN n8n:",
+    "1. Abre tu instancia de n8n (http://localhost:5678)",
+    "2. Ve a Workflows → Import from File",
+    "3. Selecciona este archivo JSON",
+    "4. Ajusta la ruta del proyecto en el nodo 'Set Parameters'",
+    "",
+    "TRIGGERS DISPONIBLES:",
+    "- Manual: Ejecución inmediata desde n8n",
+    "- Cron: Cada 12 horas automáticamente",
+    "- Webhook: POST a /webhook/travel-video con body: {category: 'hoteles_lujo', video_type: 'short'}",
+    "",
+    "CATEGORÍAS VÁLIDAS:",
+    "- hoteles_lujo",
+    "- destinos_secretos",
+    "- guias_viaje",
+    "- random (selección automática)",
+    "",
+    "TIPOS DE VIDEO:",
+    "- largo (documental 6 escenas)",
+    "- short (YouTube Short 3 escenas)"
+  ]
+}

@@ -1,0 +1,11 @@
+google-generativeai
+huggingface-hub
+edge-tts
+moviepy>=2.0
+Pillow
+numpy
+pedalboard
+imageio-ffmpeg
+google-api-python-client
+google-auth-oauthlib
+python-dotenv

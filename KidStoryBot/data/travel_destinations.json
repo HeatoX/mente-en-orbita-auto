@@ -1,0 +1,2108 @@
+{
+  "hoteles_lujo": [
+    {
+      "name": "Maldivas - Villas Sobre el Agua",
+      "country": "Maldivas",
+      "description": "Villas de cristal flotando sobre aguas turquesa en el paraíso del Océano Índico",
+      "keywords_en": [
+        "luxury overwater villa Maldives",
+        "turquoise ocean aerial Maldives",
+        "tropical resort sunset Indian Ocean",
+        "coral reef snorkeling Maldives underwater"
+      ],
+      "hook": "¿Sabías que existe un hotel donde duermes LITERALMENTE sobre el océano?",
+      "escenarios": [
+        "villa sobre agua cristalina",
+        "arrecife de coral tropical",
+        "puesta de sol en el Índico",
+        "spa flotante de lujo"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En medio del Océano Índico existe un hotel donde no hay tierra firme, solo villas de cristal flotando sobre agua turquesa.",
+          "query": "luxury overwater villa Maldives aerial turquoise",
+          "vis": "Villas de cristal sobre agua turquesa en Maldivas"
+        },
+        {
+          "texto": "Bajo el suelo transparente de tu habitación nadan tortugas marinas y mantarrayas, mientras un mayordomo privado te sirve el desayuno en canoa.",
+          "query": "coral reef snorkeling Maldives crystal clear underwater",
+          "vis": "Tortugas marinas y arrecife en agua cristalina"
+        },
+        {
+          "texto": "Una sola noche aquí cuesta más de cinco mil dólares y las reservas están agotadas por dos años. ¿Pagarías esa fortuna por despertar aquí?",
+          "query": "tropical resort sunset Indian Ocean Maldives overwater",
+          "vis": "Atardecer dorado sobre villas flotantes en Maldivas"
+        }
+      ]
+    },
+    {
+      "name": "Santorini - Hoteles Cueva",
+      "country": "Grecia",
+      "description": "Hoteles excavados en acantilados blancos con vistas a la caldera volcánica más famosa del mundo",
+      "keywords_en": [
+        "Santorini white buildings blue dome",
+        "Oia sunset caldera Greece",
+        "luxury cave hotel Santorini pool",
+        "Aegean Sea aerial Greece islands"
+      ],
+      "hook": "En Santorini existe un hotel DENTRO de una cueva volcánica con piscina infinita",
+      "escenarios": [
+        "pueblo blanco al atardecer",
+        "piscina infinita sobre el acantilado",
+        "caldera volcánica desde el mar",
+        "calles empedradas de Oia"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En Santorini la gente no duerme en habitaciones normales, duerme dentro de cuevas volcánicas excavadas en acantilados a trescientos metros sobre el mar.",
+          "query": "Santorini Oia white buildings blue dome cliffs",
+          "vis": "Acantilados blancos de Santorini sobre el mar Egeo"
+        },
+        {
+          "texto": "Cada suite tiene una piscina climatizada que sale de la roca y se funde con el abismo del Egeo en el atardecer más famoso del planeta.",
+          "query": "luxury cave hotel Santorini infinity pool sunset",
+          "vis": "Piscina infinita en cueva de Santorini al atardecer"
+        },
+        {
+          "texto": "Hospedarse aquí en temporada alta supera los tres mil euros por noche. ¿Te atreverías a nadar al borde de este acantilado?",
+          "query": "Oia sunset caldera Greece dramatic aerial",
+          "vis": "Vista panorámica de la caldera de Santorini al atardecer"
+        }
+      ]
+    },
+    {
+      "name": "Bora Bora - Bungalows sobre el Agua",
+      "country": "Polinesia Francesa",
+      "description": "Bungalows de ensueño sobre la laguna más azul del planeta con el Monte Otemanu de fondo",
+      "keywords_en": [
+        "Bora Bora overwater bungalow aerial",
+        "Mount Otemanu lagoon Polynesia",
+        "turquoise lagoon tropical luxury",
+        "Bora Bora sunset palm trees"
+      ],
+      "hook": "Bora Bora tiene la laguna más azul del planeta y cuesta más que un coche de lujo dormir ahí",
+      "escenarios": [
+        "bungalow sobre laguna turquesa",
+        "monte Otemanu al amanecer",
+        "snorkel con mantarrayas",
+        "cena romántica en la playa"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Bora Bora alberga la laguna más azul del planeta, tan cristalina que las sombras de los bungalows se proyectan en la arena a diez metros de profundidad.",
+          "query": "Bora Bora overwater bungalow turquoise lagoon aerial",
+          "vis": "Bungalows sobre laguna turquesa en Bora Bora"
+        },
+        {
+          "texto": "Al despertar, el Monte Otemanu domina el horizonte mientras tiburones de arrecife inofensivos nadan justo debajo de tu terraza de madera.",
+          "query": "Mount Otemanu Bora Bora lagoon French Polynesia",
+          "vis": "Monte Otemanu sobre la laguna de Bora Bora"
+        },
+        {
+          "texto": "Las suites más exclusivas cobran ocho mil dólares por noche y solo se llega en barco privado. ¿Es este el hotel más paradisíaco del mundo?",
+          "query": "Bora Bora luxury resort sunset palm trees aerial",
+          "vis": "Atardecer en resort de lujo de Bora Bora"
+        }
+      ]
+    },
+    {
+      "name": "Dubai - Burj Al Arab",
+      "country": "Emiratos Árabes Unidos",
+      "description": "El único hotel 7 estrellas del mundo con forma de vela sobre una isla artificial",
+      "keywords_en": [
+        "Burj Al Arab Dubai aerial night",
+        "Dubai skyline sunset luxury",
+        "Dubai underwater hotel suite",
+        "Palm Jumeirah aerial Dubai"
+      ],
+      "hook": "Este hotel en Dubai tiene una suite que cuesta 25.000 dólares POR NOCHE",
+      "escenarios": [
+        "Burj Al Arab iluminado de noche",
+        "suite de oro y mármol",
+        "restaurante submarino",
+        "vista aérea de Palm Jumeirah"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En Dubai tuvieron que inventar la categoría de siete estrellas para este coloso con forma de vela, levantado sobre su propia isla artificial.",
+          "query": "Burj Al Arab Dubai luxury hotel aerial night",
+          "vis": "Burj Al Arab iluminado de noche sobre el mar"
+        },
+        {
+          "texto": "Dentro, hasta los marcos de los espejos están bañados en oro de veinticuatro quilates y los huéspedes llegan en helicóptero a doscientos metros de altura.",
+          "query": "Burj Al Arab Dubai interior luxury gold architecture",
+          "vis": "Interior dorado y arquitectura de lujo del Burj Al Arab"
+        },
+        {
+          "texto": "La suite real cuesta veinticinco mil dólares la noche e incluye dos pisos, cine privado y chofer en Rolls Royce. ¿Pagarías esa locura?",
+          "query": "Dubai skyline sunset Palm Jumeirah luxury aerial",
+          "vis": "Skyline de Dubai al atardecer"
+        }
+      ]
+    },
+    {
+      "name": "Bali - Resorts en la Jungla",
+      "country": "Indonesia",
+      "description": "Resorts de lujo ocultos entre arrozales escalonados y templos ancestrales balineses",
+      "keywords_en": [
+        "Bali rice terrace aerial green",
+        "luxury jungle resort Bali infinity pool",
+        "Bali temple sunrise fog",
+        "tropical waterfall Bali rainforest"
+      ],
+      "hook": "En Bali hay resorts ESCONDIDOS en la jungla con piscinas infinitas sobre los arrozales",
+      "escenarios": [
+        "piscina infinita sobre arrozales",
+        "templo entre la niebla",
+        "cascada en la selva tropical",
+        "spa al aire libre en la jungla"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Ocultos en la selva profunda de Ubud existen hoteles suspendidos sobre barrancos donde la niebla de la mañana acaricia los techos de bambú.",
+          "query": "Bali luxury jungle resort infinity pool aerial",
+          "vis": "Resort en la jungla de Bali con piscina infinita"
+        },
+        {
+          "texto": "Sus piscinas infinitas de dos niveles parecen flotar sobre los arrozales milenarios, rodeadas por el canto de aves tropicales y cascadas secretas.",
+          "query": "Bali rice terrace sunrise mist green aerial",
+          "vis": "Arrozales escalonados de Bali entre la niebla"
+        },
+        {
+          "texto": "Aquí los viajeros pagan miles de dólares para desconectar del mundo en cabañas de lujo sostenible. ¿Cambiarías tu rutina por un día en esta jungla?",
+          "query": "tropical waterfall Bali rainforest lush green",
+          "vis": "Cascada en la selva tropical de Bali"
+        }
+      ]
+    },
+    {
+      "name": "Zermatt - Chalets Alpinos",
+      "country": "Suiza",
+      "description": "Chalets de lujo con vistas directas al Matterhorn, la montaña más fotografiada del mundo",
+      "keywords_en": [
+        "Matterhorn mountain snow sunrise",
+        "Zermatt Swiss Alps winter village",
+        "luxury alpine chalet fireplace",
+        "Swiss Alps panorama aerial drone"
+      ],
+      "hook": "Estos chalets suizos tienen una vista del Matterhorn que parece IRREAL",
+      "escenarios": [
+        "Matterhorn al amanecer",
+        "chalet con chimenea y nieve",
+        "pueblo alpino nevado",
+        "esquí con paisaje de montañas"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En los Alpes suizos existe un pueblo donde los coches de gasolina están completamente prohibidos y la nieve cubre chalets de madera centenaria.",
+          "query": "Zermatt Swiss Alps winter village snow aerial",
+          "vis": "Pueblo nevado de Zermatt en los Alpes suizos"
+        },
+        {
+          "texto": "Desde sus jacuzzis exteriores calientes puedes contemplar la cara vertical del Matterhorn, la montaña más imponente y solitaria de Europa.",
+          "query": "Matterhorn mountain snow sunrise dramatic peak",
+          "vis": "Pico del Matterhorn con nieve al amanecer"
+        },
+        {
+          "texto": "Dormir frente a este gigante blanco cuesta hasta cuatro mil francos suizos la noche. ¿Te relajarías en un jacuzzi rodeado de nieve?",
+          "query": "luxury alpine chalet fireplace snow Swiss Alps",
+          "vis": "Chalet alpino con chimenea y nieve"
+        }
+      ]
+    },
+    {
+      "name": "Tulum - Eco-Lujo Maya",
+      "country": "México",
+      "description": "Hoteles boutique entre ruinas mayas y cenotes de agua cristalina en la Riviera Maya",
+      "keywords_en": [
+        "Tulum ruins Caribbean sea aerial",
+        "cenote crystal clear water Mexico",
+        "luxury eco hotel Tulum jungle",
+        "Caribbean beach turquoise Riviera Maya"
+      ],
+      "hook": "En Tulum puedes dormir frente a ruinas mayas de 1000 años con el Caribe de fondo",
+      "escenarios": [
+        "ruinas mayas frente al mar",
+        "cenote de aguas cristalinas",
+        "hotel eco-lujo en la selva",
+        "playa caribeña al atardecer"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En la Riviera Maya, la selva virgen se fusiona con el Caribe en hoteles ecológicos donde las suites se construyen entre las copas de los árboles.",
+          "query": "Tulum luxury eco hotel jungle architecture aerial",
+          "vis": "Hotel eco-lujo en la selva de Tulum"
+        },
+        {
+          "texto": "No hay asfalto ni electricidad convencional, solo piscinas privadas de piedra alimentadas por ríos subterráneos de agua cristalina y templos mayas cercanos.",
+          "query": "cenote crystal clear water Mexico underground sunlight",
+          "vis": "Cenote de aguas cristalinas iluminado por el sol"
+        },
+        {
+          "texto": "Es el refugio secreto de celebridades que buscan lujo sin ostentación por dos mil dólares la noche. ¿Dormirías arrullado por la selva caribeña?",
+          "query": "Tulum beach turquoise Caribbean sea aerial waves",
+          "vis": "Playa turquesa del Caribe en Tulum"
+        }
+      ]
+    },
+    {
+      "name": "Marrakech - Riads Imperiales",
+      "country": "Marruecos",
+      "description": "Palacios árabes convertidos en hoteles secretos con fuentes de mosaico y jardines interiores",
+      "keywords_en": [
+        "Marrakech riad courtyard fountain mosaic",
+        "Morocco palace interior luxury",
+        "Marrakech medina aerial sunset",
+        "Moroccan garden roses tiles"
+      ],
+      "hook": "Los riads de Marrakech son PALACIOS SECRETOS escondidos detrás de puertas sin señalizar",
+      "escenarios": [
+        "patio interior con fuente de mosaico",
+        "terraza con vistas a la medina",
+        "jardín de rosas y azulejos",
+        "hammam de vapor tradicional"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Detrás de muros de barro sin ventanas en el laberinto de Marrakech se esconden palacios secretos que pertenecieron a visires y sultanes.",
+          "query": "Marrakech riad courtyard fountain mosaic tiles luxury",
+          "vis": "Patio interior de riad con fuente de mosaico"
+        },
+        {
+          "texto": "Al cruzar una pesada puerta de cedro, el ruido de la medina desaparece para dar paso a fuentes de azulejos zellige, naranjos y aroma a jazmín.",
+          "query": "Morocco palace interior luxury architecture lanterns",
+          "vis": "Interior de palacio marroquí con azulejos y lámparas"
+        },
+        {
+          "texto": "Estas joyas arquitectónicas conservan el lujo de las mil y una noches en pleno siglo veintiuno. ¿Te perderías en este oasis de calma?",
+          "query": "Marrakech medina aerial sunset rooftop view",
+          "vis": "Azoteas de Marrakech al atardecer"
+        }
+      ]
+    },
+    {
+      "name": "Kioto - Ryokans Tradicionales",
+      "country": "Japón",
+      "description": "Posadas centenarias japonesas con onsen privado, tatami y ceremonias del té",
+      "keywords_en": [
+        "Kyoto traditional ryokan interior",
+        "Japanese garden zen autumn",
+        "bamboo forest Arashiyama Kyoto",
+        "Japanese hot spring onsen outdoor"
+      ],
+      "hook": "En Kioto hay posadas de 300 AÑOS donde duermes en tatami y te bañas en aguas termales",
+      "escenarios": [
+        "habitación tatami con jardín zen",
+        "bosque de bambú de Arashiyama",
+        "onsen al aire libre con vapor",
+        "ceremonia del té en otoño"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En los valles de Kioto existen posadas tradicionales que llevan más de tres siglos funcionando bajo las mismas reglas de hospitalidad japonesa.",
+          "query": "Kyoto traditional ryokan interior tatami garden",
+          "vis": "Ryokan tradicional con suelo de tatami y jardín zen"
+        },
+        {
+          "texto": "Aquí caminas descalzo sobre tatami de paja, te vistes con yukata de seda y te sumerges en aguas termales de roca volcánica bajo arces rojos.",
+          "query": "Japanese hot spring onsen outdoor autumn leaves",
+          "vis": "Onsen de aguas termales al aire libre en otoño"
+        },
+        {
+          "texto": "Una noche con cena imperial Kaiseki de doce platos supera los dos mil dólares. ¿Probarías esta experiencia de paz absoluta?",
+          "query": "bamboo forest Arashiyama Kyoto morning light aerial",
+          "vis": "Bosque de bambú de Arashiyama con luz matutina"
+        }
+      ]
+    },
+    {
+      "name": "Islandia - Hoteles Aurora Boreal",
+      "country": "Islandia",
+      "description": "Iglús de cristal y hoteles burbuja para ver la aurora boreal desde la cama",
+      "keywords_en": [
+        "Northern Lights aurora borealis Iceland",
+        "glass igloo hotel Iceland aurora",
+        "Iceland glacier lagoon icebergs",
+        "geothermal hot spring Iceland winter"
+      ],
+      "hook": "En Islandia puedes ver la AURORA BOREAL desde tu cama en un iglú de cristal",
+      "escenarios": [
+        "aurora boreal sobre iglú de cristal",
+        "laguna glaciar con icebergs",
+        "aguas termales bajo las estrellas",
+        "cascada congelada en invierno"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En medio de los campos de lava congelada de Islandia existen domos de cristal térmico diseñados para un solo propósito: ver el cielo arder.",
+          "query": "glass igloo hotel Iceland aurora borealis snow",
+          "vis": "Iglú de cristal bajo la aurora boreal en Islandia"
+        },
+        {
+          "texto": "Tumbado en tu cama climatizada, observas cintas verdes y violetas de la aurora boreal bailando a cientos de kilómetros de altura en el espacio.",
+          "query": "Northern Lights aurora borealis Iceland dramatic night sky",
+          "vis": "Aurora boreal verde y violeta en el cielo nocturno"
+        },
+        {
+          "texto": "Las reservas se agotan con un año de anticipación para las noches de invierno ártico. ¿Dormirías bajo este espectáculo cósmico?",
+          "query": "Iceland glacier lagoon icebergs winter landscape",
+          "vis": "Laguna glaciar de Islandia con icebergs"
+        }
+      ]
+    },
+    {
+      "name": "Capadocia - Hoteles Cueva",
+      "country": "Turquía",
+      "description": "Hoteles excavados en chimeneas de hadas con vistas a cientos de globos aerostáticos al amanecer",
+      "keywords_en": [
+        "Cappadocia hot air balloons sunrise",
+        "cave hotel Cappadocia luxury pool",
+        "fairy chimneys Goreme Turkey aerial",
+        "Cappadocia landscape dramatic rocks"
+      ],
+      "hook": "En Capadocia despiertas en una CUEVA y ves 100 globos aerostáticos flotando al amanecer",
+      "escenarios": [
+        "globos al amanecer sobre chimeneas de hadas",
+        "suite cueva con piscina",
+        "paisaje lunar de Göreme",
+        "terraza con vista panorámica"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En Capadocia, miles de personas se alojan en habitaciones talladas dentro de conos de ceniza volcánica formados hace millones de años.",
+          "query": "cave hotel Cappadocia luxury pool stone arch",
+          "vis": "Hotel cueva en Capadocia con arcos de piedra"
+        },
+        {
+          "texto": "A las seis de la mañana, desde tu terraza de piedra ves ascender más de cien globos aerostáticos sobre un valle que parece el planeta Marte.",
+          "query": "Cappadocia hot air balloons sunrise fairy chimneys",
+          "vis": "Cien globos aerostáticos al amanecer sobre Capadocia"
+        },
+        {
+          "texto": "Es el amanecer más codiciado de Instagram y cuesta más de mil euros despertar en sus suites superiores. ¿Te subirías a uno de esos globos?",
+          "query": "fairy chimneys Goreme Turkey dramatic aerial sunrise",
+          "vis": "Chimeneas de hadas de Göreme desde el aire"
+        }
+      ]
+    },
+    {
+      "name": "Costa Amalfitana - Hoteles Acantilado",
+      "country": "Italia",
+      "description": "Hoteles colgados de acantilados verticales con vistas al Mediterráneo más azul",
+      "keywords_en": [
+        "Amalfi Coast aerial cliffs colorful houses",
+        "Positano Italy Mediterranean sea",
+        "luxury cliff hotel pool Amalfi",
+        "Italian coast sunset boats"
+      ],
+      "hook": "Estos hoteles italianos están LITERALMENTE pegados a un acantilado sobre el mar",
+      "escenarios": [
+        "casas coloridas de Positano",
+        "piscina infinita sobre el acantilado",
+        "barcos en el Mediterráneo azul",
+        "paseo en bote por la costa"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En la Costa Amalfitana los hoteles desafían la gravedad, excavados en acantilados verticales donde las suites cuelgan sobre el mar Tirreno.",
+          "query": "Amalfi Coast Positano colorful houses cliffside aerial",
+          "vis": "Casas coloridas de Positano en el acantilado"
+        },
+        {
+          "texto": "Desayunar en sus balcones significa tener a tus pies quinientos metros de caída libre hacia un mar azul cobalto surcado por yates de lujo.",
+          "query": "luxury cliff hotel infinity pool Amalfi Positano sea",
+          "vis": "Piscina en el acantilado sobre el mar de Amalfi"
+        },
+        {
+          "texto": "Las habitaciones más exclusivas de Positano superan los cuatro mil euros la noche en verano. ¿Despertarías al borde de este abismo?",
+          "query": "Italian coast sunset Mediterranean boats luxury aerial",
+          "vis": "Costa italiana al atardecer con barcos en el mar"
+        }
+      ]
+    },
+    {
+      "name": "Seychelles - Isla Privada",
+      "country": "Seychelles",
+      "description": "Resorts en islas privadas con playas de arena blanca y rocas de granito gigantes",
+      "keywords_en": [
+        "Seychelles beach granite rocks turquoise",
+        "private island resort aerial tropical",
+        "Anse Source Argent beach Seychelles",
+        "luxury beach villa tropical sunset"
+      ],
+      "hook": "En Seychelles hay islas PRIVADAS donde eres el único huésped con playa propia",
+      "escenarios": [
+        "playa con rocas de granito gigantes",
+        "villa de lujo frente al mar",
+        "snorkel con tortugas marinas",
+        "isla privada vista aérea"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En el archipiélago de Seychelles existen islas privadas donde un solo huésped tiene a su disposición playas vírgenes y bosques de cocoteros.",
+          "query": "Seychelles beach granite rocks turquoise water aerial",
+          "vis": "Rocas de granito gigantes y playa turquesa en Seychelles"
+        },
+        {
+          "texto": "Rocas de granito milenarias esculpidas por el viento protegen calas secretas donde anidan tortugas gigantes de más de cien años de edad.",
+          "query": "private island resort aerial tropical Seychelles luxury",
+          "vis": "Isla privada tropical vista aérea en Seychelles"
+        },
+        {
+          "texto": "Alquilar una isla completa cuesta hasta cincuenta mil dólares por día con personal completo. ¿Te imaginas ser el dueño de tu propia isla?",
+          "query": "Anse Source d'Argent beach Seychelles dramatic sunset",
+          "vis": "Playa Anse Source d'Argent al atardecer"
+        }
+      ]
+    },
+    {
+      "name": "Safari Kenia - Campamentos de Lujo",
+      "country": "Kenia",
+      "description": "Tiendas de safari de lujo en la reserva Masai Mara con la Gran Migración de fondo",
+      "keywords_en": [
+        "Kenya safari luxury tent camp sunset",
+        "Masai Mara wildebeest migration aerial",
+        "African elephant savanna golden hour",
+        "safari lodge infinity pool Africa"
+      ],
+      "hook": "Este campamento de lujo en Kenia tiene piscina infinita con ELEFANTES pasando al lado",
+      "escenarios": [
+        "tienda de lujo al atardecer",
+        "gran migración de ñus",
+        "elefantes en la sabana dorada",
+        "piscina con vista a la sabana"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En la sabana del Masai Mara, las tiendas de campaña no son de tela barata, son palacios de lona con suelos de madera noble y mayordomo privado.",
+          "query": "Kenya safari luxury tent camp savanna sunset",
+          "vis": "Campamento de tiendas de lujo en la sabana de Kenia"
+        },
+        {
+          "texto": "Mientras te bañas en tu tina de cobre exterior, manadas de elefantes y jirafas cruzan el río a menos de cincuenta metros de distancia.",
+          "query": "African elephant herd savanna golden hour Kenya",
+          "vis": "Manada de elefantes cruzando la sabana al atardecer"
+        },
+        {
+          "texto": "Presenciar la Gran Migración desde una piscina privada cuesta tres mil dólares por noche. ¿Te atreverías a dormir rodeado de leones salvajes?",
+          "query": "Masai Mara migration aerial dramatic savanna Kenya",
+          "vis": "Gran migración en el Masai Mara vista aérea"
+        }
+      ]
+    },
+    {
+      "name": "Fiordos Noruega - Hoteles Flotantes",
+      "country": "Noruega",
+      "description": "Hoteles flotantes entre fiordos prehistóricos con paredes de roca de 1000 metros",
+      "keywords_en": [
+        "Norway fjord aerial dramatic cliffs",
+        "floating hotel Norway fjords",
+        "Norwegian fjord waterfall green",
+        "midnight sun Norway scenic landscape"
+      ],
+      "hook": "En Noruega hay hoteles que FLOTAN entre fiordos con paredes de roca de MIL metros",
+      "escenarios": [
+        "fiordo entre paredes de roca",
+        "hotel flotante en el fiordo",
+        "cascada cayendo al mar",
+        "sol de medianoche sobre las montañas"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En los fiordos noruegos se han construido cabinas de cristal que flotan sobre aguas gélidas rodeadas por murallas de roca de mil metros de altura.",
+          "query": "Norway fjord aerial dramatic cliffs water reflection",
+          "vis": "Fiordo noruego con paredes de roca gigantes"
+        },
+        {
+          "texto": "En invierno ves caer cascadas congeladas desde el techo de tu cabina, y en verano disfrutas del sol de medianoche que nunca se oculta.",
+          "query": "floating hotel Norway fjords glass cabin aerial",
+          "vis": "Cabañas flotantes en el fiordo noruego"
+        },
+        {
+          "texto": "El silencio absoluto de estos fiordos solo se rompe por el crujido del hielo milenario. ¿Soportarías la soledad de este paraíso helado?",
+          "query": "Norwegian fjord waterfall dramatic landscape summer",
+          "vis": "Cascada cayendo al fiordo noruego"
+        }
+      ]
+    },
+    {
+      "name": "Tailandia - Hoteles Flotantes",
+      "country": "Tailandia",
+      "description": "Casas flotantes de lujo en lagos esmeralda rodeados de selva tropical y acantilados kársticos",
+      "keywords_en": [
+        "Khao Sok floating hotel lake Thailand",
+        "Thailand limestone cliffs emerald lake",
+        "luxury floating bungalow tropical",
+        "Thai jungle river rafting aerial"
+      ],
+      "hook": "En Tailandia hay hoteles FLOTANTES en lagos escondidos entre acantilados de selva",
+      "escenarios": [
+        "bungalow flotante en lago esmeralda",
+        "acantilados kársticos al amanecer",
+        "kayak en aguas cristalinas",
+        "selva tropical desde el agua"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En el corazón del parque Khao Sok, en Tailandia, existe un lago esmeralda donde los hoteles están construidos sobre balsas de bambú gigantes.",
+          "query": "Khao Sok floating hotel lake Thailand limestone cliffs",
+          "vis": "Bungalows flotantes en el lago Khao Sok de Tailandia"
+        },
+        {
+          "texto": "Al abrir la puerta de tu cabaña te lanzas directamente a aguas cálidas de color jade, rodeado de acantilados cársticos cubiertos de selva prehistórica.",
+          "query": "Thailand limestone cliffs emerald lake kayak aerial",
+          "vis": "Acantilados cársticos y kayak en agua esmeralda"
+        },
+        {
+          "texto": "Sin señal de teléfono ni carreteras de acceso, solo se llega tras dos horas en canoa de madera. ¿Desconectarías del mundo en este lago secreto?",
+          "query": "luxury floating bungalow tropical sunrise mist lake",
+          "vis": "Bungalow flotante al amanecer entre la niebla"
+        }
+      ]
+    },
+    {
+      "name": "Toscana - Villas Vinícolas",
+      "country": "Italia",
+      "description": "Villas centenarias entre viñedos ondulantes y cipreses bajo el sol dorado toscano",
+      "keywords_en": [
+        "Tuscany rolling hills vineyard sunset",
+        "Italian villa cypress trees golden hour",
+        "Tuscan wine estate luxury pool",
+        "Tuscany landscape aerial green golden"
+      ],
+      "hook": "Las villas de la Toscana tienen SIGLOS de historia y vistas que parecen una pintura",
+      "escenarios": [
+        "viñedos ondulantes al atardecer",
+        "villa con piscina entre cipreses",
+        "cata de vinos en bodega centenaria",
+        "paisaje toscano aéreo"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Entre las colinas doradas de la Toscana se alzan villas renacentistas del siglo dieciséis rodeadas por hileras de cipreses y viñedos infinitos.",
+          "query": "Tuscany rolling hills vineyard sunset golden hour aerial",
+          "vis": "Colinas ondulantes de la Toscana al atardecer"
+        },
+        {
+          "texto": "Caminar por sus bodegas subterráneas es respirar quinientos años de historia vinícola, catando reservas exclusivas que no se venden en tiendas.",
+          "query": "Italian villa cypress trees golden hour luxury pool",
+          "vis": "Villa italiana con cipreses y piscina al atardecer"
+        },
+        {
+          "texto": "Dormir en la finca de una antigua familia de nobles florentinos cuesta miles de euros por estancia. ¿Te gustaría vivir bajo el sol de la Toscana?",
+          "query": "Tuscan wine estate luxury vineyard panorama Italy",
+          "vis": "Finca vinícola toscana con viñedos dorados"
+        }
+      ]
+    },
+    {
+      "name": "Omán - Palacios del Desierto",
+      "country": "Omán",
+      "description": "Resorts de lujo en medio del desierto de arena dorada con arquitectura árabe ancestral",
+      "keywords_en": [
+        "Oman desert luxury resort golden sand",
+        "Arabian palace hotel architecture",
+        "Wahiba Sands desert dunes aerial",
+        "Oman mountain oasis green canyon"
+      ],
+      "hook": "En el desierto de Omán hay PALACIOS de lujo donde solo se escucha el silencio absoluto",
+      "escenarios": [
+        "resort en medio de dunas doradas",
+        "palacio árabe iluminado de noche",
+        "dunas del desierto desde el aire",
+        "oasis entre montañas de roca"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En las dunas doradas del desierto de Wahiba Sands se levantan fortalezas de adobe de cinco estrellas que parecen salidas de una leyenda beduina.",
+          "query": "Oman desert luxury resort golden sand dunes sunset",
+          "vis": "Resort de lujo en las dunas doradas del desierto de Omán"
+        },
+        {
+          "texto": "Al caer la noche sobre las dunas, cientos de antorchas iluminan alfombras persas mientras el cielo despejado revela millones de estrellas.",
+          "query": "Wahiba Sands desert dunes aerial sunset Oman dramatic",
+          "vis": "Dunas gigantes de Wahiba Sands al atardecer"
+        },
+        {
+          "texto": "El silencio del desierto más puro de Arabia se combina con piscinas privadas en medio de la nada. ¿Pasarías una noche bajo este manto de estrellas?",
+          "query": "Arabian palace hotel architecture luxury night pool",
+          "vis": "Palacio árabe iluminado de noche con piscina"
+        }
+      ]
+    },
+    {
+      "name": "Lago Como - Villas de Celebridades",
+      "country": "Italia",
+      "description": "Villas renacentistas a orillas del lago más elegante de Europa donde viven las estrellas de Hollywood",
+      "keywords_en": [
+        "Lake Como Italy aerial boats mountains",
+        "luxury villa Lake Como garden",
+        "Bellagio Italy lakeside village",
+        "Italian lake sunset mountains dramatic"
+      ],
+      "hook": "George Clooney, Madonna y Versace tienen villas en este lago italiano de ENSUEÑO",
+      "escenarios": [
+        "vista aérea del lago y montañas",
+        "villa renacentista con jardín",
+        "pueblo de Bellagio a orillas del lago",
+        "atardecer dorado sobre el agua"
+      ],
+      "narracion_short": [
+        {
+          "texto": "El Lago Como es el rincón más aristocrático de Europa, donde magnates y estrellas de Hollywood compiten por las villas más imponentes de la orilla.",
+          "query": "Lake Como Italy aerial boats mountains luxury villas",
+          "vis": "Lago Como con villas aristocráticas y barcos"
+        },
+        {
+          "texto": "Jardines con fuentes neoclásicas descienden hasta muelles privados donde lanchas Riva de madera barnizada esperan para zarpar.",
+          "query": "luxury villa Lake Como garden Bellagio waterfront",
+          "vis": "Jardines de villa en Bellagio a orillas del Lago Como"
+        },
+        {
+          "texto": "Comprar una propiedad aquí puede costar hasta cien millones de euros, y alquilarla miles por noche. ¿Te imaginas ser vecino de George Clooney?",
+          "query": "Bellagio Italy lakeside village sunset reflections",
+          "vis": "Pueblo de Bellagio al atardecer reflejado en el agua"
+        }
+      ]
+    },
+    {
+      "name": "Queenstown - Lodges de Montaña",
+      "country": "Nueva Zelanda",
+      "description": "Lodges de aventura con vistas a lagos turquesa y montañas nevadas de la Tierra Media",
+      "keywords_en": [
+        "Queenstown New Zealand lake mountains aerial",
+        "luxury mountain lodge New Zealand",
+        "Milford Sound fiord New Zealand dramatic",
+        "bungee jumping Queenstown adventure"
+      ],
+      "hook": "Queenstown es la capital mundial de la AVENTURA y sus lodges tienen vistas de película",
+      "escenarios": [
+        "lago turquesa entre montañas nevadas",
+        "lodge de montaña al atardecer",
+        "Milford Sound entre niebla",
+        "puenting sobre el río"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En la Isla Sur de Nueva Zelanda, lodges de cristal se asoman sobre el lago Wakatipu con los picos nevados de The Remarkables como telón de fondo.",
+          "query": "Queenstown New Zealand lake mountains aerial dramatic",
+          "vis": "Lago Wakatipu y montañas nevadas en Queenstown"
+        },
+        {
+          "texto": "Desde aquí despegas en helicóptero privado para esquiar en glaciares vírgenes o aterrizar en los fiordos remotos de Milford Sound.",
+          "query": "luxury mountain lodge New Zealand fireplace view snow",
+          "vis": "Lodge de montaña con chimenea y vista a picos nevados"
+        },
+        {
+          "texto": "Es el epicentro mundial de la adrenalina combinada con el confort más salvaje del hemisferio sur. ¿Te atreverías a explorar la Tierra Media?",
+          "query": "Milford Sound fiord New Zealand dramatic mist aerial",
+          "vis": "Fiordo de Milford Sound entre cascadas y niebla"
+        }
+      ]
+    }
+  ],
+  "destinos_secretos": [
+    {
+      "name": "Socotra - La Isla Alien",
+      "country": "Yemen",
+      "description": "Isla con árboles de sangre de dragón que parecen de otro planeta, aislada del mundo por millones de años",
+      "keywords_en": [
+        "Socotra dragon blood tree alien landscape",
+        "Socotra island Yemen unique trees",
+        "bizarre alien landscape surreal trees",
+        "remote island unique flora endemic"
+      ],
+      "hook": "Esta isla tiene árboles que parecen de OTRO PLANETA y está aislada hace 6 millones de años",
+      "escenarios": [
+        "bosque de árboles de sangre de dragón",
+        "playa desierta con dunas blancas",
+        "paisaje alienígena de roca",
+        "atardecer entre árboles únicos"
+      ],
+      "narracion_short": [
+        {
+          "texto": "A trescientos kilómetros de cualquier costa existe una isla que permaneció aislada seis millones de años, creando una naturaleza que no existe en ningún otro lugar.",
+          "query": "Socotra dragon blood tree alien landscape Yemen aerial",
+          "vis": "Árboles de sangre de dragón en el paisaje alienígena de Socotra"
+        },
+        {
+          "texto": "Sus árboles de sangre de dragón parecen platillos voladores y sangran una resina roja espesa que los antiguos alquimistas usaban como elixir mágico.",
+          "query": "Socotra island Yemen surreal trees dramatic landscape",
+          "vis": "Primer plano de árbol de sangre de dragón con resina roja"
+        },
+        {
+          "texto": "El setenta por ciento de sus especies son únicas en la Tierra. Si alguna vez visitas Socotra, sentirás que pisaste un planeta alienígena. ¿Te atreverías a explorarla?",
+          "query": "remote island unique flora Socotra Yemen dramatic aerial",
+          "vis": "Vista panorámica de la isla de Socotra"
+        }
+      ]
+    },
+    {
+      "name": "Zhangjiajie - Montañas Avatar",
+      "country": "China",
+      "description": "Pilares de roca de 200 metros que inspiraron las montañas flotantes de la película Avatar",
+      "keywords_en": [
+        "Zhangjiajie Avatar mountains fog China",
+        "floating mountains glass bridge aerial",
+        "Chinese mountain pillars dramatic mist",
+        "Tianmen mountain stairway heaven China"
+      ],
+      "hook": "Estas montañas chinas inspiraron AVATAR y tienen un puente de cristal a 300 metros de altura",
+      "escenarios": [
+        "pilares de roca entre la niebla",
+        "puente de cristal sobre el abismo",
+        "escaleras al cielo de Tianmen",
+        "amanecer entre montañas flotantes"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En la provincia de Hunan se alzan más de tres mil columnas de piedra caliza de trescientos metros de altura que inspiraron las montañas flotantes de Avatar.",
+          "query": "Zhangjiajie Avatar mountains fog mist China dramatic aerial",
+          "vis": "Pilares de roca de Zhangjiajie entre la niebla"
+        },
+        {
+          "texto": "Cuando la niebla cubre la base de los desfiladeros, los gigantescos pilares parecen flotar en el aire, conectados por el puente de cristal más largo y alto del mundo.",
+          "query": "Zhangjiajie glass bridge canyon height dramatic China",
+          "vis": "Puente de cristal sobre el abismo en Zhangjiajie"
+        },
+        {
+          "texto": "Caminar a cuatrocientos metros sobre el vacío con el suelo transparente te corta la respiración. ¿Te atreverías a cruzar este puente suspendido?",
+          "query": "Tianmen mountain stairway heaven China aerial",
+          "vis": "Escaleras al cielo de la montaña Tianmen"
+        }
+      ]
+    },
+    {
+      "name": "Salar de Uyuni - Espejo del Cielo",
+      "country": "Bolivia",
+      "description": "El desierto de sal más grande del mundo que se convierte en un espejo gigante del cielo",
+      "keywords_en": [
+        "Salar de Uyuni mirror sky reflection",
+        "Bolivia salt flats sunset reflection",
+        "white salt desert Bolivia hexagons",
+        "Uyuni night stars Milky Way reflection"
+      ],
+      "hook": "Este lugar en Bolivia convierte el SUELO en un ESPEJO PERFECTO del cielo",
+      "escenarios": [
+        "reflejo perfecto del cielo en el salar",
+        "hexágonos de sal hasta el horizonte",
+        "vía láctea reflejada en la sal",
+        "atardecer con siluetas en el espejo"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En el altiplano andino a más de tres mil seiscientos metros se encuentra el desierto de sal más grande del mundo, con diez mil kilómetros cuadrados de blancura total.",
+          "query": "Salar de Uyuni Bolivia salt flats white landscape aerial",
+          "vis": "Extensión blanca infinita del Salar de Uyuni"
+        },
+        {
+          "texto": "Cuando una fina capa de lluvia cubre el suelo, el desierto se transforma en el espejo natural más gigantesco del planeta, donde el horizonte desaparece por completo.",
+          "query": "Salar de Uyuni mirror sky reflection sunset Bolivia dramatic",
+          "vis": "Reflejo perfecto del cielo y las nubes en el agua del salar"
+        },
+        {
+          "texto": "Caminar aquí de noche es como flotar entre las estrellas de la Vía Láctea reflejadas a tus pies. ¿Imaginas caminar sobre el cielo?",
+          "query": "Uyuni night stars Milky Way reflection salt flats Bolivia",
+          "vis": "Vía Láctea reflejada en el suelo del Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "name": "Petra - La Ciudad Perdida",
+      "country": "Jordania",
+      "description": "Ciudad de 2000 años tallada directamente en acantilados de arenisca rosa por los nabateos",
+      "keywords_en": [
+        "Petra Treasury Jordan carved rock",
+        "Petra canyon Siq narrow passage",
+        "ancient Petra ruins rose red city",
+        "Petra Jordan night candles dramatic"
+      ],
+      "hook": "Esta ciudad fue TALLADA en la roca hace 2000 años y estuvo PERDIDA durante siglos",
+      "escenarios": [
+        "El Tesoro al final del Siq",
+        "desfiladero estrecho de roca rosa",
+        "tumbas talladas en acantilados",
+        "Petra iluminada con velas de noche"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Oculta tras un desfiladero de roca rosa de más de un kilómetro existe una metrópolis que estuvo perdida para el mundo exterior durante casi seiscientos años.",
+          "query": "Petra Jordan canyon Siq narrow passage sandstone dramatic",
+          "vis": "Desfiladero estrecho del Siq en Petra con roca rosa"
+        },
+        {
+          "texto": "Hace dos mil años, los nabateos tallaron El Tesoro directamente en la montaña, esculpiendo fachadas monumentales de cuarenta metros en pura arenisca sin usar andamios.",
+          "query": "Petra Treasury Jordan carved rock ancient ruins sunlight",
+          "vis": "Fachada de El Tesoro de Petra iluminada por el sol"
+        },
+        {
+          "texto": "Más del ochenta por ciento de la ciudad sigue enterrada bajo la arena del desierto jordano. ¿Qué otros secretos crees que siguen ocultos aquí?",
+          "query": "Petra Jordan night candles dramatic Treasury illumination",
+          "vis": "Petra iluminada por cientos de velas nocturnas"
+        }
+      ]
+    },
+    {
+      "name": "Ha Long Bay - Islas Flotantes",
+      "country": "Vietnam",
+      "description": "Bahía con 1.600 islas de piedra caliza emergiendo del agua esmeralda como dragones dormidos",
+      "keywords_en": [
+        "Ha Long Bay Vietnam islands aerial",
+        "limestone karst islands emerald sea",
+        "junk boat Ha Long Bay sunset",
+        "floating village Vietnam bay dramatic"
+      ],
+      "hook": "En Vietnam hay 1.600 ISLAS de roca que parecen dragones dormidos emergiendo del mar",
+      "escenarios": [
+        "islas de roca desde el aire",
+        "barco tradicional entre islas",
+        "aldea flotante al amanecer",
+        "cueva dentro de una isla"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En el Golfo de Tonkín emergen del mar más de mil seiscientas islas de piedra caliza cubiertas de jungla virgen que parecen dragones petrificados en el agua.",
+          "query": "Ha Long Bay Vietnam karst limestone islands emerald sea aerial",
+          "vis": "Islas kársticas de la Bahía de Ha Long sobre mar esmeralda"
+        },
+        {
+          "texto": "Navegar entre estos laberintos revela cuevas milenarias con estalagmitas gigantes y aldeas flotantes donde los pescadores viven sin pisar tierra firme durante generaciones.",
+          "query": "junk boat Ha Long Bay sunset emerald water mist Vietnam",
+          "vis": "Barco tradicional navegando entre las islas al atardecer"
+        },
+        {
+          "texto": "La leyenda dice que un dragón madre descendió del cielo escupiendo jade para proteger la bahía. ¿Navegarías en este laberinto de ensueño?",
+          "query": "floating village Ha Long Bay Vietnam aerial dramatic",
+          "vis": "Aldea flotante tradicional entre los acantilados"
+        }
+      ]
+    },
+    {
+      "name": "Lagos de Plitvice - Cascadas Encadenadas",
+      "country": "Croacia",
+      "description": "16 lagos de agua turquesa conectados por 92 cascadas en un bosque prehistórico",
+      "keywords_en": [
+        "Plitvice Lakes waterfalls turquoise Croatia",
+        "cascading lakes forest wooden walkway",
+        "crystal clear turquoise lake waterfall",
+        "Croatian national park autumn colors"
+      ],
+      "hook": "Estos 16 lagos turquesa están conectados por 92 CASCADAS en medio de un bosque mágico",
+      "escenarios": [
+        "cascadas entre lagos turquesa",
+        "pasarela de madera sobre el agua",
+        "lago cristalino con peces",
+        "bosque en colores de otoño"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En el corazón de Croacia existe un bosque prehistórico donde dieciséis lagos de agua turquesa se escalonan unidos por noventa y dos cascadas de película.",
+          "query": "Plitvice Lakes waterfalls turquoise Croatia aerial forest",
+          "vis": "Lagos turquesa escalonados con cascadas en Plitvice"
+        },
+        {
+          "texto": "El agua es tan increíblemente transparente que puedes ver troncos fosilizados y bancos de truchas nadando a metros de profundidad desde las pasarelas de madera.",
+          "query": "Plitvice cascading lakes crystal clear turquoise water walkway",
+          "vis": "Pasarelas de madera sobre aguas cristalinas turquesa"
+        },
+        {
+          "texto": "Los depósitos minerales de toba cambian el color de los lagos de verde esmeralda a azul zafiro según la luz solar. ¿Cuál es la cascada más hermosa que has visto?",
+          "query": "Croatian national park Plitvice waterfalls autumn landscape",
+          "vis": "Cascadas rodeadas de bosque en otoño"
+        }
+      ]
+    },
+    {
+      "name": "Deadvlei - El Valle de la Muerte",
+      "country": "Namibia",
+      "description": "Árboles petrificados de 900 años en un desierto de dunas rojas gigantes",
+      "keywords_en": [
+        "Deadvlei Namibia dead trees red dunes",
+        "Sossusvlei orange sand dunes aerial",
+        "petrified trees white clay pan desert",
+        "Namibia desert dramatic landscape sunrise"
+      ],
+      "hook": "Estos árboles llevan MUERTOS 900 años pero no se pudren porque el desierto los momificó",
+      "escenarios": [
+        "árboles negros contra dunas rojas",
+        "dunas naranjas gigantes al amanecer",
+        "pan de arcilla blanca con árboles",
+        "sombras dramáticas en el desierto"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En el desierto de Namib, las dunas de arena roja más altas del planeta rodean una cuenca de arcilla blanca donde el tiempo se detuvo hace un milenio.",
+          "query": "Sossusvlei Namibia red sand dunes desert dramatic aerial",
+          "vis": "Dunas gigantes de arena roja en el desierto de Namibia"
+        },
+        {
+          "texto": "Aquí se alzan esqueletos de árboles de novecientos años que murieron cuando el río cambió de curso, momificados por el sol implacable sin llegar a pudrirse jamás.",
+          "query": "Deadvlei Namibia dead trees red dunes white clay pan sunrise",
+          "vis": "Árboles oscuros centenarios contra dunas naranjas"
+        },
+        {
+          "texto": "El contraste entre el suelo blanco, los árboles negros y las dunas de trescientos metros parece una pintura surrealista de Dalí. ¿Pisarías este valle inmortal?",
+          "query": "Namibia desert dramatic landscape golden hour dunes",
+          "vis": "Sombras alargadas sobre las dunas al atardecer"
+        }
+      ]
+    },
+    {
+      "name": "Cenotes de Yucatán",
+      "country": "México",
+      "description": "Piscinas naturales subterráneas de agua cristalina formadas por el meteorito que extinguió a los dinosaurios",
+      "keywords_en": [
+        "cenote crystal clear water Mexico underground",
+        "Yucatan cenote sunlight beam cave",
+        "swimming cenote turquoise Mexico jungle",
+        "underwater cave cenote stalactites Mexico"
+      ],
+      "hook": "Estos pozos sagrados mayas fueron creados por el MISMO meteorito que mató a los dinosaurios",
+      "escenarios": [
+        "rayo de luz entrando al cenote",
+        "agua cristalina subterránea",
+        "estalactitas reflejadas en el agua",
+        "nadando en cenote rodeado de selva"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Hace sesenta y seis millones de años, un asteroide de diez kilómetros impactó contra Yucatán provocando una red de diez mil ríos subterráneos de agua cristalina.",
+          "query": "cenote crystal clear water Mexico underground sunlight beam",
+          "vis": "Cenote subterráneo con rayo de sol penetrando el agua"
+        },
+        {
+          "texto": "Los mayas consideraban estos cenotes como la puerta sagrada al inframundo Xibalbá, donde depositaban ofrendas de jade y oro en pozas de cincuenta metros de profundidad.",
+          "query": "swimming cenote turquoise Mexico jungle stalactites aerial",
+          "vis": "Nadando en agua turquesa rodeada de estalactitas y selva"
+        },
+        {
+          "texto": "Nadar en estas cavernas con haces de luz atravesando el agua pura es una experiencia casi mística. ¿Te atreverías a sumergirte en el inframundo maya?",
+          "query": "underwater cave cenote Mexico diving clear water",
+          "vis": "Buceador explorando caverna inundada cristalina"
+        }
+      ]
+    },
+    {
+      "name": "Hang Son Doong - La Cueva Más Grande del Mundo",
+      "country": "Vietnam",
+      "description": "Cueva tan grande que cabe un rascacielos de 40 pisos con su propia selva y río interior",
+      "keywords_en": [
+        "Hang Son Doong cave Vietnam massive",
+        "world largest cave interior jungle",
+        "cave exploration underground river Vietnam",
+        "sunbeam cave entrance jungle Vietnam"
+      ],
+      "hook": "Esta cueva es TAN GRANDE que tiene su propia SELVA y un RÍO dentro",
+      "escenarios": [
+        "interior gigantesco de la cueva",
+        "selva creciendo dentro de la cueva",
+        "río subterráneo con luz",
+        "exploradores con linternas en la oscuridad"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En la selva de Vietnam existe una cueva tan monumental que dentro cabe un bloque entero de rascacielos de cuarenta pisos con su propia selva y río subterráneo.",
+          "query": "Hang Son Doong cave Vietnam massive entrance aerial",
+          "vis": "Entrada colosal a la cueva Hang Son Doong"
+        },
+        {
+          "texto": "Tiene su propio microclima con nubes que se forman en su interior y estalagmitas de setenta metros de altura que tardaron millones de años en esculpirse.",
+          "query": "world largest cave interior jungle sunlight beam Vietnam",
+          "vis": "Selva creciendo dentro de la caverna iluminada por el sol"
+        },
+        {
+          "texto": "Solo mil personas al año tienen permiso para explorarla tras días de expedición extrema. ¿Pasarías una semana acampando dentro de este mundo subterráneo?",
+          "query": "cave exploration underground river Hang Son Doong Vietnam",
+          "vis": "Exploradores cruzando río subterráneo dentro de la cueva"
+        }
+      ]
+    },
+    {
+      "name": "Isla de Pascua - Los Moáis",
+      "country": "Chile",
+      "description": "900 estatuas gigantes de piedra volcánica que miran al interior de la isla más remota del mundo",
+      "keywords_en": [
+        "Easter Island Moai statues sunset",
+        "Rapa Nui stone statues volcanic landscape",
+        "Moai carved heads dramatic sky",
+        "Easter Island aerial remote Pacific"
+      ],
+      "hook": "Nadie sabe cómo una civilización sin ruedas movió estatuas de 80 TONELADAS en esta isla remota",
+      "escenarios": [
+        "moáis al atardecer en fila",
+        "estatuas con cielo dramático",
+        "volcán Rano Raraku cantera",
+        "isla remota vista aérea"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En el punto más aislado del Océano Pacífico, una civilización misteriosa talló y transportó novecientas estatuas colosales de piedra volcánica de hasta ochenta toneladas.",
+          "query": "Easter Island Moai statues sunset dramatic sky Rapa Nui",
+          "vis": "Estatuas Moái alineadas frente al mar al atardecer"
+        },
+        {
+          "texto": "Los Moáis no miran hacia el océano, miran hacia el interior de la isla para proteger a sus aldeas con sus cuencas de coral que antaño albergaban ojos vivos.",
+          "query": "Rapa Nui volcanic stone statues dramatic coast Pacific",
+          "vis": "Detalle de los rostros de piedra tallados en la cantera"
+        },
+        {
+          "texto": "Cómo una sociedad sin metales ni animales de carga movió estos gigantes por kilómetros sigue siendo uno de los mayores enigmas de la humanidad. ¿Cómo crees que lo lograron?",
+          "query": "Easter Island aerial remote Pacific volcanic landscape",
+          "vis": "Vista aérea de la costa volcánica de Rapa Nui"
+        }
+      ]
+    },
+    {
+      "name": "Lago Hillier - El Lago Rosa",
+      "country": "Australia",
+      "description": "Lago de color rosa chicle permanente junto al océano azul que desafía toda explicación científica",
+      "keywords_en": [
+        "Lake Hillier pink lake Australia aerial",
+        "pink lake ocean blue contrast aerial",
+        "Australia unusual pink water landscape",
+        "Middle Island pink lake Western Australia"
+      ],
+      "hook": "Este lago australiano es PERMANENTEMENTE ROSA y los científicos no saben exactamente por qué",
+      "escenarios": [
+        "lago rosa junto al océano azul",
+        "vista aérea del contraste rosa-azul",
+        "orilla del lago rosa brillante",
+        "isla con lago rosa y bosque verde"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En una isla remota al sur de Australia se encuentra un lago de seiscientos metros cuyo color rosa chicle desafía todas las leyes convencionales de la naturaleza.",
+          "query": "Lake Hillier pink lake Australia aerial turquoise ocean contrast",
+          "vis": "Lago rosa chicle junto al océano azul profundo en Australia"
+        },
+        {
+          "texto": "Separado del océano azul por una delgada franja de arena blanca y bosque de eucaliptos, el agua conserva su color rosa incluso si la recoges en una botella de cristal.",
+          "query": "pink lake ocean blue contrast aerial Australia unique",
+          "vis": "Contraste aéreo entre el agua rosa y las olas del océano"
+        },
+        {
+          "texto": "Microalgas extremófilas producen pigmentos carotenoides que tiñen el agua sin ser tóxicos para el ser humano. ¿Te bañarías en este lago de color imposible?",
+          "query": "Middle Island pink lake Western Australia wilderness aerial",
+          "vis": "Vista panorámica de la isla virgen con el lago rosa"
+        }
+      ]
+    },
+    {
+      "name": "Antelope Canyon - Cañón de Luz",
+      "country": "Estados Unidos",
+      "description": "Cañón de ranura esculpido por agua durante millones de años donde la luz crea magia",
+      "keywords_en": [
+        "Antelope Canyon light beam sandstone",
+        "slot canyon Arizona orange waves",
+        "Upper Antelope Canyon sunbeam dramatic",
+        "narrow canyon sculpted rock layers"
+      ],
+      "hook": "La luz entra en este cañón de Arizona y crea ESCULTURAS de color que cambian cada minuto",
+      "escenarios": [
+        "rayo de luz en el cañón",
+        "ondas de arenisca naranja",
+        "paredes esculpidas por el agua",
+        "juego de luces y sombras"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En territorio de la nación Navajo, inundaciones repentinas esculpieron durante milenios este cañón de ranura donde las paredes de arenisca parecen olas de fuego líquido.",
+          "query": "Antelope Canyon sandstone waves orange red light beam",
+          "vis": "Paredes onduladas de arenisca naranja y roja en Antelope Canyon"
+        },
+        {
+          "texto": "Al mediodía, haces de luz solar caen como reflectores celestiales a través de grietas estrechas, iluminando el polvo en suspensión en una danza de sombras mágicas.",
+          "query": "Upper Antelope Canyon sunbeam dramatic sand fall Navajo",
+          "vis": "Rayo de sol vertical tocando el suelo del cañón estrecho"
+        },
+        {
+          "texto": "Las formas cambian a cada paso y según la hora del día ningún minuto es igual al anterior. ¿Has visto alguna vez un juego de luces tan hipnótico?",
+          "query": "slot canyon Arizona sculpted rock layers dramatic",
+          "vis": "Curvas fluidas de piedra esculpidas por el agua"
+        }
+      ]
+    },
+    {
+      "name": "Wadi Rum - El Valle de Marte",
+      "country": "Jordania",
+      "description": "Desierto de roca roja donde se filmó The Martian porque es idéntico a la superficie de Marte",
+      "keywords_en": [
+        "Wadi Rum desert Jordan red rock",
+        "Mars landscape desert dramatic cliffs",
+        "Wadi Rum sunset camel caravan",
+        "Jordan desert camp Bedouin night stars"
+      ],
+      "hook": "Este desierto jordano es TAN parecido a Marte que ahí filmaron 'The Martian'",
+      "escenarios": [
+        "formaciones de roca roja al atardecer",
+        "caravana de camellos en el desierto",
+        "campamento beduino bajo las estrellas",
+        "paisaje marciano de roca y arena"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En el sur de Jordania, formaciones de granito y arenisca roja de mil ochocientos metros emergen de dunas carmesí creando un paisaje idéntico a la superficie de Marte.",
+          "query": "Wadi Rum desert Jordan red rock cliffs dramatic landscape",
+          "vis": "Monolitos de roca roja emergiendo de arenas carmesí en Wadi Rum"
+        },
+        {
+          "texto": "Es tan parecido al planeta rojo que aquí se han filmado las mayores películas espaciales de la historia, mientras tribus beduinas guardan rutas secretas de milenios.",
+          "query": "Wadi Rum sunset camel caravan Jordan desert golden",
+          "vis": "Caravana de camellos cruzando el desierto rojo al atardecer"
+        },
+        {
+          "texto": "Al anochecer, las estrellas en Wadi Rum brillan con tanta intensidad que no necesitas linterna para caminar por las dunas. ¿Dormirías en este rincón marciano?",
+          "query": "Jordan desert camp Bedouin night stars Milky Way",
+          "vis": "Campamento bajo un cielo repleto de estrellas en el desierto"
+        }
+      ]
+    },
+    {
+      "name": "Huacachina - Oasis del Desierto",
+      "country": "Perú",
+      "description": "Pueblo construido alrededor de un oasis natural rodeado de dunas de arena gigantes",
+      "keywords_en": [
+        "Huacachina oasis Peru desert aerial",
+        "sand dunes oasis village Peru",
+        "sandboarding desert dunes Peru",
+        "desert oasis palm trees sunset"
+      ],
+      "hook": "En medio del desierto peruano hay un PUEBLO ENTERO construido alrededor de un oasis",
+      "escenarios": [
+        "oasis rodeado de dunas gigantes",
+        "pueblo desde las dunas",
+        "sandboarding por las dunas",
+        "palmeras y oasis al atardecer"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En medio del desierto costero peruano, rodeado por dunas de arena gigantescas de cien metros de altura, sobrevive un oasis natural de aguas esmeralda.",
+          "query": "Huacachina oasis Peru desert dunes aerial sunset",
+          "vis": "Oasis esmeralda rodeado de dunas colosales en Huacachina"
+        },
+        {
+          "texto": "Alrededor de la laguna crecen palmeras y eucaliptos donde los viajeros practican sandboarding a toda velocidad por pendientes empinadas antes de la puesta de sol.",
+          "query": "sandboarding desert dunes Peru action sports golden hour",
+          "vis": "Vehículos tubulares y deportistas deslizándose en las dunas"
+        },
+        {
+          "texto": "Una leyenda local dice que la laguna nació de las lágrimas de una princesa inca que lloraba a su amado. ¿Te lanzarías en tabla por estas dunas gigantes?",
+          "query": "desert oasis palm trees sunset reflections Peru dramatic",
+          "vis": "Palmeras reflejadas en la laguna del oasis al anochecer"
+        }
+      ]
+    },
+    {
+      "name": "Fairy Pools - Piscinas de Hadas",
+      "country": "Escocia",
+      "description": "Cascadas y piscinas de agua cristalina color turquesa en la mística Isla de Skye",
+      "keywords_en": [
+        "Fairy Pools Isle Skye crystal water",
+        "Scotland waterfall turquoise pool mountains",
+        "Isle of Skye dramatic landscape misty",
+        "crystal clear pool Scottish Highlands"
+      ],
+      "hook": "Estas piscinas naturales en Escocia tienen agua TAN cristalina que parece IRREAL",
+      "escenarios": [
+        "cascada cayendo a piscina turquesa",
+        "montañas de Skye entre la niebla",
+        "piscina cristalina entre rocas",
+        "paisaje dramático escocés"
+      ],
+      "narracion_short": [
+        {
+          "texto": "A los pies de las montañas Black Cuillin en la mística Isla de Skye, un río glaciar desciende creando una serie de piscinas de agua azul zafiro y cascadas de cuento.",
+          "query": "Fairy Pools Isle of Skye crystal water turquoise Scotland",
+          "vis": "Pozas de agua azul turquesa cristalina en Fairy Pools"
+        },
+        {
+          "texto": "El agua es tan gélida y transparente que las piedras pulidas del fondo parecen gemas preciosas bajo los cielos brumosos de las Tierras Altas escocesas.",
+          "query": "Scotland waterfall turquoise pool mountains Isle of Skye",
+          "vis": "Cascadas cayendo entre rocas y montañas envueltas en niebla"
+        },
+        {
+          "texto": "La tradición celta afirma que estas aguas están habitadas por espíritus de la naturaleza y hadas guardianas. ¿Te atreverías a darte un baño helado en sus pozas?",
+          "query": "Isle of Skye dramatic landscape misty Scottish Highlands aerial",
+          "vis": "Paisaje majestuoso y brumoso de las montañas escocesas"
+        }
+      ]
+    },
+    {
+      "name": "Blue Lagoon - Laguna Geotermal",
+      "country": "Islandia",
+      "description": "Laguna de agua azul lechosa calentada por volcanes en medio de un campo de lava negra",
+      "keywords_en": [
+        "Blue Lagoon Iceland milky blue water",
+        "geothermal spa Iceland lava field",
+        "Iceland hot spring steam winter",
+        "Blue Lagoon silica mud spa aerial"
+      ],
+      "hook": "Esta laguna islandesa está CALENTADA POR VOLCANES en medio de un campo de lava negra",
+      "escenarios": [
+        "agua azul lechosa entre lava negra",
+        "vapor surgiendo del agua caliente",
+        "bañistas en agua geotermal con nieve",
+        "campo de lava con laguna azul"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En medio de un campo de lava volcánica negra en Islandia se extiende una laguna geotermal de aguas termales azul lechoso ricas en sílice y minerales curativos.",
+          "query": "Blue Lagoon Iceland milky blue water geothermal spa steam",
+          "vis": "Vapor emanando del agua azul lechosa de la Blue Lagoon"
+        },
+        {
+          "texto": "El agua se renueva cada cuarenta y ocho horas directamente desde las entrañas de la Tierra a treinta y ocho grados, mientras la nieve cae sobre tu cabeza.",
+          "query": "geothermal hot spring Iceland winter snow volcanic lava",
+          "vis": "Bañistas relajándose en aguas calientes rodeados de nieve"
+        },
+        {
+          "texto": "Aplicarse la mascarilla de barro blanco de sílice natural deja la piel como nueva mientras contemplas el vapor fundiéndose con el cielo ártico. ¿Visitarías este spa volcánico?",
+          "query": "Blue Lagoon Iceland silica mud spa aerial dramatic winter",
+          "vis": "Vista aérea de la laguna azul entre campos de lava"
+        }
+      ]
+    },
+    {
+      "name": "Tunnel of Love",
+      "country": "Ucrania",
+      "description": "Túnel natural formado por árboles que crecieron abrazados sobre las vías del tren",
+      "keywords_en": [
+        "Tunnel of Love Klevan Ukraine green",
+        "tree tunnel railway romantic green",
+        "natural green tunnel railroad tracks",
+        "fairy tale forest path overgrown"
+      ],
+      "hook": "Los árboles crecieron de forma natural creando un TÚNEL VERDE PERFECTO sobre las vías del tren",
+      "escenarios": [
+        "túnel verde sobre vías del tren",
+        "luz filtrándose entre las hojas",
+        "tren atravesando el túnel",
+        "pareja caminando en el túnel verde"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Cerca del pueblo de Klevan en Ucrania, un tramo de vía ferroviaria de cinco kilómetros fue abrazado por árboles entrelazados creando un túnel verde perfecto de ensueño.",
+          "query": "Tunnel of Love Klevan Ukraine green tree tunnel railway",
+          "vis": "Túnel arqueado de ramas verdes sobre las vías del tren"
+        },
+        {
+          "texto": "Durante décadas, el paso diario de un tren de mercancías podó naturalmente las ramas a los lados, formando una bóveda vegetal geométrica de cuento de hadas.",
+          "query": "natural green tunnel railroad tracks sunlight leaves foliage",
+          "vis": "Rayos de sol filtrándose a través del túnel vegetal verde"
+        },
+        {
+          "texto": "Los enamorados viajan de todo el mundo para cruzarlo de la mano y pedir un deseo que, según la leyenda, siempre se cumple. ¿Con quién cruzarías este túnel mágico?",
+          "query": "fairy tale forest path overgrown railway tunnel green",
+          "vis": "Perspectiva infinita del túnel cubierto de hojas verdes"
+        }
+      ]
+    },
+    {
+      "name": "Hitachi Seaside Park",
+      "country": "Japón",
+      "description": "Parque donde millones de flores cambian de color cada estación creando paisajes de fantasía",
+      "keywords_en": [
+        "Hitachi Seaside Park blue flowers Japan",
+        "nemophila flower field blue hill",
+        "Japanese flower park colorful season",
+        "tulip field Japan spring beautiful"
+      ],
+      "hook": "Este parque japonés cambia de COLOR cada temporada con MILLONES de flores sincronizadas",
+      "escenarios": [
+        "colina azul de nemófilas",
+        "campo de tulipanes multicolor",
+        "kochia roja en otoño",
+        "visitantes entre flores infinitas"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En la prefectura de Ibaraki, una colina entera de trescientas hectáreas se tiñe de azul celeste en primavera cuando florecen cinco millones de nemófilas sincronizadas.",
+          "query": "Hitachi Seaside Park blue flowers Japan nemophila hill aerial",
+          "vis": "Colina ondulante cubierta de millones de flores azules en Japón"
+        },
+        {
+          "texto": "El mar de flores azules se funde con el horizonte del cielo y el Océano Pacífico, creando la ilusión óptica de caminar flotando sobre una nube de pétalos.",
+          "query": "nemophila flower field blue hill Japan spring blooming",
+          "vis": "Visitantes paseando entre los senderos de flores azules"
+        },
+        {
+          "texto": "En otoño, las mismas colinas cambian radicalmente a un rojo escarlata ardiente con miles de arbustos kochia. ¿Prefieres ver la colina en azul o en rojo fuego?",
+          "query": "Japanese flower park colorful season dramatic sky Hitachi",
+          "vis": "Arbustos de kochia en tonos rojos y dorados"
+        }
+      ]
+    },
+    {
+      "name": "Trolltunga - La Lengua del Troll",
+      "country": "Noruega",
+      "description": "Formación rocosa que sobresale 700 metros sobre un fiordo como la lengua de un troll gigante",
+      "keywords_en": [
+        "Trolltunga rock formation Norway cliff",
+        "Norway cliff edge dramatic fjord view",
+        "hiker Trolltunga dangerous cliff edge",
+        "Norwegian fjord landscape dramatic aerial"
+      ],
+      "hook": "Esta roca sobresale 700 METROS sobre el vacío y la gente se para EN EL BORDE",
+      "escenarios": [
+        "roca suspendida sobre el fiordo",
+        "excursionista en el borde del acantilado",
+        "fiordo visto desde arriba",
+        "amanecer sobre las montañas noruegas"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Suspendida a setecientos metros sobre el lago Ringedalsvatnet se proyecta en el vacío una lámina de roca de granito que desafía las leyes de la física.",
+          "query": "Trolltunga rock formation Norway cliff edge dramatic fjord view",
+          "vis": "Formación rocosa de Trolltunga suspendida sobre el lago en Noruega"
+        },
+        {
+          "texto": "Llegar requiere caminar veintiocho kilómetros por terrenos glaciares exigentes, pero pararse en la punta de la roca te ofrece la vista más vertiginosa del planeta.",
+          "query": "hiker Trolltunga dangerous cliff edge Norway scenic aerial",
+          "vis": "Excursionista contemplando el abismo desde la punta de la roca"
+        },
+        {
+          "texto": "La formación rocosa se desprendió hace diez mil años durante la era del hielo y sigue firme en el aire. ¿Te atreverías a sentarte en el borde de este abismo?",
+          "query": "Norwegian fjord landscape dramatic aerial mountain Ringedalsvatnet",
+          "vis": "Vista panorámica del fiordo y las montañas noruegas"
+        }
+      ]
+    },
+    {
+      "name": "Colchani - Hotel de Sal",
+      "country": "Bolivia",
+      "description": "Hotel construido ENTERAMENTE con bloques de sal del Salar de Uyuni, incluidas las camas",
+      "keywords_en": [
+        "salt hotel Bolivia Uyuni unique",
+        "Salar de Uyuni salt flat hotel",
+        "hotel made of salt interior Bolivia",
+        "Bolivia salt desert sunset landscape"
+      ],
+      "hook": "Este hotel boliviano está hecho COMPLETAMENTE de SAL: paredes, suelo, mesas y hasta las CAMAS",
+      "escenarios": [
+        "interior del hotel de sal",
+        "bloques de sal como paredes",
+        "salar infinito al atardecer",
+        "camas y mesas talladas en sal"
+      ],
+      "narracion_short": [
+        {
+          "texto": "A las orillas del Salar de Uyuni se levanta un hotel arquitectónicamente insólito construido con más de un millón de bloques de sal compactada de treinta centímetros.",
+          "query": "salt hotel Bolivia Uyuni unique architecture interior",
+          "vis": "Paredes y columnas construidas con bloques de sal pura"
+        },
+        {
+          "texto": "Las paredes, los techos, las mesas, las sillas e incluso las bases de las camas están talladas en sal fósil, manteniendo una temperatura cálida ante el frío polar nocturno.",
+          "query": "hotel made of salt interior Bolivia furniture beds",
+          "vis": "Mobiliario y camas talladas completamente en bloques de sal"
+        },
+        {
+          "texto": "Los huéspedes tienen estrictamente prohibido lamer las paredes para evitar el deterioro de la estructura. ¿Pasarías una noche en una habitación de pura sal?",
+          "query": "Salar de Uyuni salt flat hotel sunset landscape Bolivia",
+          "vis": "Hotel de sal al atardecer frente a la inmensidad del salar"
+        }
+      ]
+    }
+  ],
+  "guias_viaje": [
+    {
+      "name": "Tokio - La Ciudad del Futuro",
+      "country": "Japón",
+      "description": "Guía definitiva de la metrópolis donde conviven templos de 1400 años con robots y neones",
+      "keywords_en": [
+        "Tokyo city lights Shibuya crossing night",
+        "Tokyo Senso-ji temple ancient Japan",
+        "Akihabara neon lights anime Japan",
+        "Tokyo skyline Mount Fuji aerial"
+      ],
+      "hook": "Tokio es la ÚNICA ciudad del mundo donde un templo de 1400 años está al lado de un edificio de ROBOTS",
+      "escenarios": [
+        "cruce de Shibuya con multitudes",
+        "templo Senso-ji con incienso",
+        "calles de neón de Akihabara",
+        "Monte Fuji desde Tokio"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Tokio es la metrópolis más poblada del planeta, un universo donde santuarios sintoístas de mil años conviven con rascacielos llenos de robots e inteligencia artificial.",
+          "query": "Tokyo city lights Shibuya crossing night crowd neon aerial",
+          "vis": "Cruce de Shibuya abarrotado de luces de neón en Tokio"
+        },
+        {
+          "texto": "En Shibuya cruzan tres mil personas cada dos minutos bajo pantallas colosales, mientras que en Akihabara los callejones brillan con la cultura otaku más vibrante.",
+          "query": "Akihabara neon lights Tokyo anime Japan night streets",
+          "vis": "Calles de Akihabara iluminadas por carteles de neón"
+        },
+        {
+          "texto": "Es la capital gastronómica del mundo con más estrellas Michelin que París y trenes que jamás se retrasan un segundo. ¿Qué es lo primero que harías en Tokio?",
+          "query": "Tokyo Senso-ji temple ancient lantern cherry blossom",
+          "vis": "Templo Senso-ji tradicional en contraste con la metrópolis"
+        }
+      ]
+    },
+    {
+      "name": "Roma - El Imperio Eterno",
+      "country": "Italia",
+      "description": "Guía de la Ciudad Eterna: del Coliseo al Vaticano, 2800 años de historia en cada esquina",
+      "keywords_en": [
+        "Rome Colosseum sunset dramatic sky",
+        "Vatican St Peters Basilica aerial",
+        "Trevi Fountain Rome blue water",
+        "Roman Forum ancient ruins golden hour"
+      ],
+      "hook": "Roma tiene MÁS historia por metro cuadrado que cualquier otra ciudad del PLANETA",
+      "escenarios": [
+        "Coliseo al atardecer",
+        "interior de la Basílica de San Pedro",
+        "Fontana di Trevi iluminada",
+        "Foro Romano con luz dorada"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Caminar por Roma es pasear por un museo vivo al aire libre donde casi tres mil años de historia imperial yacen bajo tus pies en cada esquina.",
+          "query": "Rome Colosseum sunset dramatic sky ancient ruins aerial",
+          "vis": "El Coliseo romano iluminado por los rayos del atardecer"
+        },
+        {
+          "texto": "El Coliseo albergaba batallas navales con barcos reales inundando su arena, mientras que el Panteón conserva la cúpula de hormigón no armado más grande del mundo.",
+          "query": "Trevi Fountain Rome blue water historic architecture coins",
+          "vis": "Fontana di Trevi con aguas turquesas iluminadas"
+        },
+        {
+          "texto": "Lanzar una moneda a la Fontana de Trevi asegura tu regreso a la Ciudad Eterna según la leyenda. ¿Has probado alguna vez la auténtica pasta carbonara romana?",
+          "query": "Roman Forum ancient ruins golden hour sunset pillars",
+          "vis": "Columnas y ruinas del Foro Romano al atardecer"
+        }
+      ]
+    },
+    {
+      "name": "Estambul - Donde se Unen Dos Mundos",
+      "country": "Turquía",
+      "description": "La única ciudad del mundo dividida entre dos continentes con 3000 años de imperios",
+      "keywords_en": [
+        "Istanbul Blue Mosque sunset skyline",
+        "Hagia Sophia interior golden mosaics",
+        "Grand Bazaar Istanbul colorful market",
+        "Bosphorus bridge Istanbul aerial night"
+      ],
+      "hook": "Estambul es la ÚNICA ciudad del mundo que está en DOS CONTINENTES al mismo tiempo",
+      "escenarios": [
+        "Mezquita Azul al atardecer",
+        "mosaicos dorados de Santa Sofía",
+        "Gran Bazar con especias y lámparas",
+        "puente del Bósforo iluminado"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Estambul es la única ciudad del planeta que se asienta simultáneamente sobre dos continentes: Europa y Asia, divididos por las aguas legendarias del Bósforo.",
+          "query": "Istanbul Blue Mosque sunset skyline Bosphorus bridge aerial",
+          "vis": "Silueta de la Mezquita Azul y el estrecho del Bósforo"
+        },
+        {
+          "texto": "Bajo la cúpula de Santa Sofía han rezado emperadores bizantinos y sultanes otomanos, mientras que en el Gran Bazar cuatro mil tiendas ofrecen especias y lámparas doradas.",
+          "query": "Hagia Sophia interior golden mosaics light dome Istanbul",
+          "vis": "Mosaicos dorados y arquitectura interior de Santa Sofía"
+        },
+        {
+          "texto": "El aroma a té de manzana, el llamado a la oración resonando en los minaretes y el cruce de culturas te marcan para siempre. ¿Navegarías entre dos continentes?",
+          "query": "Grand Bazaar Istanbul colorful market spices lanterns lamps",
+          "vis": "Puestos coloridos de especias y lámparas en el Gran Bazar"
+        }
+      ]
+    },
+    {
+      "name": "Cusco y Machu Picchu",
+      "country": "Perú",
+      "description": "Del ombligo del mundo inca a la ciudadela perdida entre las nubes de los Andes",
+      "keywords_en": [
+        "Machu Picchu aerial clouds Andes",
+        "Cusco Peru colonial architecture plaza",
+        "Sacred Valley Inca ruins Peru mountains",
+        "Machu Picchu sunrise llama dramatic"
+      ],
+      "hook": "Machu Picchu estuvo ESCONDIDA entre las nubes durante 400 años hasta que un explorador la encontró",
+      "escenarios": [
+        "Machu Picchu entre las nubes",
+        "plaza de armas de Cusco",
+        "ruinas incas del Valle Sagrado",
+        "llama con Machu Picchu de fondo"
+      ],
+      "narracion_short": [
+        {
+          "texto": "A dos mil cuatrocientos metros sobre el nivel del mar, en una cresta entre los Andes y la Amazonía, se oculta la ciudadela sagrada del Imperio Inca.",
+          "query": "Machu Picchu aerial clouds Andes mountains dramatic sunrise",
+          "vis": "Machu Picchu emergiendo entre las nubes de los Andes"
+        },
+        {
+          "texto": "Sus templos fueron ensamblados con bloques de piedra gigantescas pulidas con tal precisión milimétrica que ni una hoja de afeitar puede pasar entre las juntas.",
+          "query": "Inca stone architecture Machu Picchu ruins precision",
+          "vis": "Muros de piedra inca perfectamente ensamblados sin mortero"
+        },
+        {
+          "texto": "Estuvo oculta bajo la espesa vegetación durante cuatrocientos años hasta que el mundo moderno la redescubrió. ¿Sentirías la energía mística de los incas aquí?",
+          "query": "Machu Picchu llama dramatic viewpoint mountains Peru",
+          "vis": "Llama pastando frente a las ruinas de Machu Picchu"
+        }
+      ]
+    },
+    {
+      "name": "Marrakech - El Laberinto Sensorial",
+      "country": "Marruecos",
+      "description": "Guía de supervivencia en la medina más caótica y fascinante del norte de África",
+      "keywords_en": [
+        "Marrakech Jemaa el-Fnaa square sunset",
+        "Morocco medina colorful market spices",
+        "Majorelle Garden Marrakech blue",
+        "Moroccan lanterns lamps colorful souks"
+      ],
+      "hook": "La medina de Marrakech es un LABERINTO de 1000 años donde perderte es la mejor experiencia",
+      "escenarios": [
+        "plaza Jemaa el-Fnaa al atardecer",
+        "zoco de especias y colores",
+        "Jardín Majorelle en azul",
+        "lámparas marroquíes en el bazar"
+      ],
+      "narracion_short": [
+        {
+          "texto": "La medina de Marrakech es un LABERINTO de 1000 años donde perderte es la mejor experiencia. En Marruecos, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Marrakech Jemaa el-Fnaa square sunset",
+          "vis": "plaza Jemaa el-Fnaa al atardecer"
+        },
+        {
+          "texto": "Guía de supervivencia en la medina más caótica y fascinante del norte de África. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Morocco medina colorful market spices",
+          "vis": "zoco de especias y colores"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Marruecos?",
+          "query": "Majorelle Garden Marrakech blue",
+          "vis": "Jardín Majorelle en azul"
+        }
+      ]
+    },
+    {
+      "name": "Bangkok - El Caos Organizado",
+      "country": "Tailandia",
+      "description": "Templos dorados, comida callejera legendaria y mercados flotantes en la capital del caos",
+      "keywords_en": [
+        "Bangkok temple golden sunset Thailand",
+        "Thai street food market night vendor",
+        "floating market Bangkok colorful boats",
+        "Bangkok skyline rooftop bar night"
+      ],
+      "hook": "Bangkok tiene la MEJOR comida callejera del mundo y puedes cenar por menos de 2 dólares",
+      "escenarios": [
+        "templo dorado al atardecer",
+        "puesto de comida callejera nocturno",
+        "mercado flotante con botes",
+        "skyline desde rooftop bar"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Bangkok tiene la MEJOR comida callejera del mundo y puedes cenar por menos de 2 dólares. En Tailandia, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Bangkok temple golden sunset Thailand",
+          "vis": "templo dorado al atardecer"
+        },
+        {
+          "texto": "Templos dorados, comida callejera legendaria y mercados flotantes en la capital del caos. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Thai street food market night vendor",
+          "vis": "puesto de comida callejera nocturno"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Tailandia?",
+          "query": "floating market Bangkok colorful boats",
+          "vis": "mercado flotante con botes"
+        }
+      ]
+    },
+    {
+      "name": "Barcelona - La Ciudad de Gaudí",
+      "country": "España",
+      "description": "Arquitectura imposible, playas mediterráneas y tapas en la ciudad más creativa de Europa",
+      "keywords_en": [
+        "Sagrada Familia Barcelona sunset stained glass",
+        "Park Guell mosaic Barcelona colorful",
+        "Barcelona beach aerial Mediterranean",
+        "Gothic Quarter Barcelona narrow streets"
+      ],
+      "hook": "Gaudí empezó la Sagrada Familia hace 140 años y TODAVÍA no está terminada",
+      "escenarios": [
+        "Sagrada Familia con luz de vitrales",
+        "mosaicos de Park Güell",
+        "playa de Barcelona desde el aire",
+        "calles del Barrio Gótico"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Gaudí empezó la Sagrada Familia hace 140 años y TODAVÍA no está terminada. En España, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Sagrada Familia Barcelona sunset stained glass",
+          "vis": "Sagrada Familia con luz de vitrales"
+        },
+        {
+          "texto": "Arquitectura imposible, playas mediterráneas y tapas en la ciudad más creativa de Europa. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Park Guell mosaic Barcelona colorful",
+          "vis": "mosaicos de Park Güell"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de España?",
+          "query": "Barcelona beach aerial Mediterranean",
+          "vis": "playa de Barcelona desde el aire"
+        }
+      ]
+    },
+    {
+      "name": "Praga - La Ciudad Gótica",
+      "country": "República Checa",
+      "description": "Castillo medieval más grande del mundo, puentes de piedra y cerveza a 1 euro",
+      "keywords_en": [
+        "Prague Castle sunrise panoramic city",
+        "Charles Bridge Prague statues fog",
+        "Prague Old Town astronomical clock",
+        "Czech Republic beer pub traditional"
+      ],
+      "hook": "Praga tiene el CASTILLO más grande del mundo y la cerveza más barata de Europa",
+      "escenarios": [
+        "castillo de Praga al amanecer",
+        "Puente de Carlos entre la niebla",
+        "reloj astronómico medieval",
+        "pub tradicional checo"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Praga tiene el CASTILLO más grande del mundo y la cerveza más barata de Europa. En República Checa, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Prague Castle sunrise panoramic city",
+          "vis": "castillo de Praga al amanecer"
+        },
+        {
+          "texto": "Castillo medieval más grande del mundo, puentes de piedra y cerveza a 1 euro. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Charles Bridge Prague statues fog",
+          "vis": "Puente de Carlos entre la niebla"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de República Checa?",
+          "query": "Prague Old Town astronomical clock",
+          "vis": "reloj astronómico medieval"
+        }
+      ]
+    },
+    {
+      "name": "Cartagena - La Joya del Caribe",
+      "country": "Colombia",
+      "description": "Ciudad amurallada colonial con calles de colores, balcones con buganvillas y ritmos del Caribe",
+      "keywords_en": [
+        "Cartagena Colombia colorful colonial streets",
+        "walled city Cartagena aerial Caribbean",
+        "Colombian colonial balcony flowers",
+        "Caribbean sunset Cartagena boat"
+      ],
+      "hook": "Cartagena tiene calles TAN coloridas que parecen pintadas por un artista cada mañana",
+      "escenarios": [
+        "calles coloniales de colores",
+        "murallas desde el aire",
+        "balcones con buganvillas",
+        "atardecer caribeño en barco"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Protegida por once kilómetros de murallas de piedra coralina frente al Caribe se alza la ciudad colonial mejor conservada de toda América del Sur.",
+          "query": "Cartagena Colombia colorful colonial streets balcony flowers",
+          "vis": "Calles coloniales con balcones de madera llenos de buganvillas"
+        },
+        {
+          "texto": "Sus casonas coloniales de colores vivos lucen balcones repletos de flores donde la brisa marina se mezcla con el sonido del tambor y el baile de las palenqueras.",
+          "query": "walled city Cartagena aerial Caribbean sea sunset Colombia",
+          "vis": "Murallas coloniales de Cartagena con el mar Caribe de fondo"
+        },
+        {
+          "texto": "Al atardecer, las murallas donde antaño se repelían piratas se convierten en el mejor mirador para ver caer el sol sobre el mar. ¿Caminarías por sus calles de cuento?",
+          "query": "Caribbean sunset Cartagena historic center boats",
+          "vis": "Atardecer dorado sobre las murallas coloniales"
+        }
+      ]
+    },
+    {
+      "name": "Amsterdam - Canales y Libertad",
+      "country": "Países Bajos",
+      "description": "Ciudad sobre 100 kilómetros de canales con casas inclinadas, museos de clase mundial y tulipanes",
+      "keywords_en": [
+        "Amsterdam canals houses aerial Netherlands",
+        "Amsterdam tulips flowers spring colorful",
+        "Rijksmuseum Amsterdam night reflections",
+        "Dutch windmill tulip field Netherlands"
+      ],
+      "hook": "Amsterdam tiene más PUENTES que Venecia y más BICICLETAS que habitantes",
+      "escenarios": [
+        "canales con casas típicas",
+        "campos de tulipanes multicolor",
+        "Rijksmuseum reflejado en el agua",
+        "molinos de viento con tulipanes"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Amsterdam tiene más PUENTES que Venecia y más BICICLETAS que habitantes. En Países Bajos, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Amsterdam canals houses aerial Netherlands",
+          "vis": "canales con casas típicas"
+        },
+        {
+          "texto": "Ciudad sobre 100 kilómetros de canales con casas inclinadas, museos de clase mundial y tulipanes. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Amsterdam tulips flowers spring colorful",
+          "vis": "campos de tulipanes multicolor"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Países Bajos?",
+          "query": "Rijksmuseum Amsterdam night reflections",
+          "vis": "Rijksmuseum reflejado en el agua"
+        }
+      ]
+    },
+    {
+      "name": "Cape Town - Donde el Océano Toca la Montaña",
+      "country": "Sudáfrica",
+      "description": "Table Mountain, pingüinos en la playa y viñedos con los paisajes más dramáticos de África",
+      "keywords_en": [
+        "Table Mountain Cape Town aerial dramatic",
+        "Cape Town penguins beach South Africa",
+        "Cape of Good Hope ocean cliffs waves",
+        "Stellenbosch wine vineyard sunset"
+      ],
+      "hook": "Cape Town tiene PINGÜINOS en la playa, una montaña plana y el punto donde chocan DOS océanos",
+      "escenarios": [
+        "Table Mountain desde la ciudad",
+        "pingüinos en Boulders Beach",
+        "Cabo de Buena Esperanza con olas",
+        "viñedos de Stellenbosch al atardecer"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Cape Town tiene PINGÜINOS en la playa, una montaña plana y el punto donde chocan DOS océanos. En Sudáfrica, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Table Mountain Cape Town aerial dramatic",
+          "vis": "Table Mountain desde la ciudad"
+        },
+        {
+          "texto": "Table Mountain, pingüinos en la playa y viñedos con los paisajes más dramáticos de África. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Cape Town penguins beach South Africa",
+          "vis": "pingüinos en Boulders Beach"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Sudáfrica?",
+          "query": "Cape of Good Hope ocean cliffs waves",
+          "vis": "Cabo de Buena Esperanza con olas"
+        }
+      ]
+    },
+    {
+      "name": "Singapur - La Ciudad del Futuro",
+      "country": "Singapur",
+      "description": "Rascacielos con jardines colgantes, la piscina infinita más alta del mundo y comida de 1 estrella Michelin por 2 dólares",
+      "keywords_en": [
+        "Singapore Marina Bay Sands night skyline",
+        "Gardens by the Bay Supertree Grove night",
+        "Singapore infinity pool rooftop aerial",
+        "Singapore street food hawker center"
+      ],
+      "hook": "Singapur tiene la PISCINA INFINITA más alta del mundo y restaurantes Michelin por 2 dólares",
+      "escenarios": [
+        "Marina Bay Sands de noche",
+        "Supertrees iluminados",
+        "piscina infinita sobre rascacielos",
+        "hawker center con comida local"
+      ],
+      "narracion_short": [
+        {
+          "texto": "En solo cincuenta años, Singapur pasó de ser un pantano tropical a la ciudad más futurista y verde del planeta, con rascacielos cubiertos de jardines verticales.",
+          "query": "Singapore Marina Bay Sands night skyline futuristic aerial",
+          "vis": "Marina Bay Sands iluminado de noche en Singapur"
+        },
+        {
+          "texto": "Sus Supertrees en Gardens by the Bay son árboles artificiales de cincuenta metros que recolectan agua de lluvia y generan energía solar con espectáculos de luces.",
+          "query": "Gardens by the Bay Supertree Grove night light show",
+          "vis": "Superárboles iluminados en Gardens by the Bay de noche"
+        },
+        {
+          "texto": "En la cima de Marina Bay Sands se encuentra la piscina infinita a mayor altura del mundo, a doscientos metros de elevación. ¿Te bañarías sobre los rascacielos?",
+          "query": "Singapore infinity pool rooftop aerial Marina Bay skyline",
+          "vis": "Piscina infinita en la azotea sobre los rascacielos"
+        }
+      ]
+    },
+    {
+      "name": "Buenos Aires - Tango y Pasión",
+      "country": "Argentina",
+      "description": "La París de Sudamérica: tango en las calles, parrillas legendarias y barrios con personalidad propia",
+      "keywords_en": [
+        "Buenos Aires La Boca colorful houses",
+        "tango dancers street Buenos Aires night",
+        "Argentine steak parrilla grill fire",
+        "Buenos Aires Recoleta cemetery architecture"
+      ],
+      "hook": "Buenos Aires es la ÚNICA ciudad del mundo donde ves bailar tango en CADA esquina",
+      "escenarios": [
+        "casas coloridas de La Boca",
+        "bailarines de tango en la calle",
+        "parrilla argentina con fuego",
+        "cementerio monumental de Recoleta"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Buenos Aires es la ÚNICA ciudad del mundo donde ves bailar tango en CADA esquina. En Argentina, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Buenos Aires La Boca colorful houses",
+          "vis": "casas coloridas de La Boca"
+        },
+        {
+          "texto": "La París de Sudamérica: tango en las calles, parrillas legendarias y barrios con personalidad propia. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "tango dancers street Buenos Aires night",
+          "vis": "bailarines de tango en la calle"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Argentina?",
+          "query": "Argentine steak parrilla grill fire",
+          "vis": "parrilla argentina con fuego"
+        }
+      ]
+    },
+    {
+      "name": "Lisboa - La Ciudad de las Siete Colinas",
+      "country": "Portugal",
+      "description": "Tranvías amarillos, pasteles de nata y fado en la ciudad más nostálgica y acogedora de Europa",
+      "keywords_en": [
+        "Lisbon yellow tram 28 narrow streets",
+        "Lisbon Alfama district aerial orange roofs",
+        "pastel de nata Portuguese bakery close",
+        "Lisbon sunset Tagus River bridge"
+      ],
+      "hook": "El tranvía 28 de Lisboa sube por calles TAN estrechas que casi puedes tocar las paredes",
+      "escenarios": [
+        "tranvía amarillo en calle estrecha",
+        "barrio de Alfama desde el aire",
+        "pasteles de nata recién horneados",
+        "atardecer sobre el río Tajo"
+      ],
+      "narracion_short": [
+        {
+          "texto": "El tranvía 28 de Lisboa sube por calles TAN estrechas que casi puedes tocar las paredes. En Portugal, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Lisbon yellow tram 28 narrow streets",
+          "vis": "tranvía amarillo en calle estrecha"
+        },
+        {
+          "texto": "Tranvías amarillos, pasteles de nata y fado en la ciudad más nostálgica y acogedora de Europa. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Lisbon Alfama district aerial orange roofs",
+          "vis": "barrio de Alfama desde el aire"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Portugal?",
+          "query": "pastel de nata Portuguese bakery close",
+          "vis": "pasteles de nata recién horneados"
+        }
+      ]
+    },
+    {
+      "name": "Dubrovnik - La Ciudad de Juego de Tronos",
+      "country": "Croacia",
+      "description": "Murallas medievales sobre el Adriático donde se filmó Kings Landing en Juego de Tronos",
+      "keywords_en": [
+        "Dubrovnik old town walls aerial Adriatic",
+        "Kings Landing Dubrovnik Game Thrones",
+        "Croatia fortress sea dramatic sunset",
+        "Dubrovnik marble streets old town"
+      ],
+      "hook": "Las murallas de Dubrovnik son TAN perfectas que HBO eligió esta ciudad para Juego de Tronos",
+      "escenarios": [
+        "murallas y mar Adriático",
+        "calles de mármol del casco antiguo",
+        "fortaleza sobre el mar",
+        "vista aérea de la ciudad amurallada"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Las murallas de Dubrovnik son TAN perfectas que HBO eligió esta ciudad para Juego de Tronos. En Croacia, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Dubrovnik old town walls aerial Adriatic",
+          "vis": "murallas y mar Adriático"
+        },
+        {
+          "texto": "Murallas medievales sobre el Adriático donde se filmó Kings Landing en Juego de Tronos. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Kings Landing Dubrovnik Game Thrones",
+          "vis": "calles de mármol del casco antiguo"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Croacia?",
+          "query": "Croatia fortress sea dramatic sunset",
+          "vis": "fortaleza sobre el mar"
+        }
+      ]
+    },
+    {
+      "name": "La Habana - La Cápsula del Tiempo",
+      "country": "Cuba",
+      "description": "Coches americanos de los años 50, salsa en las calles y arquitectura colonial congelada en el tiempo",
+      "keywords_en": [
+        "Havana Cuba classic car colorful street",
+        "old Havana colonial architecture balcony",
+        "Cuban salsa music Havana night",
+        "Malecon Havana ocean sunset classic cars"
+      ],
+      "hook": "La Habana es una CÁPSULA DEL TIEMPO donde los coches de los años 50 son el transporte diario",
+      "escenarios": [
+        "coches clásicos en calles coloridas",
+        "arquitectura colonial con balcones",
+        "músicos de salsa en la noche",
+        "Malecón al atardecer con coches"
+      ],
+      "narracion_short": [
+        {
+          "texto": "La Habana es una CÁPSULA DEL TIEMPO donde los coches de los años 50 son el transporte diario. En Cuba, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Havana Cuba classic car colorful street",
+          "vis": "coches clásicos en calles coloridas"
+        },
+        {
+          "texto": "Coches americanos de los años 50, salsa en las calles y arquitectura colonial congelada en el tiempo. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "old Havana colonial architecture balcony",
+          "vis": "arquitectura colonial con balcones"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Cuba?",
+          "query": "Cuban salsa music Havana night",
+          "vis": "músicos de salsa en la noche"
+        }
+      ]
+    },
+    {
+      "name": "Kioto - Templos y Geishas",
+      "country": "Japón",
+      "description": "1600 templos, jardines zen perfectos y el último barrio de geishas activo del mundo",
+      "keywords_en": [
+        "Kyoto Fushimi Inari torii gates tunnel",
+        "geisha walking Kyoto traditional street",
+        "Japanese zen garden raked sand stones",
+        "Kyoto cherry blossom temple spring pink"
+      ],
+      "hook": "Kioto tiene 1.600 TEMPLOS y el último barrio del mundo donde aún viven GEISHAS reales",
+      "escenarios": [
+        "túnel de torii rojos de Fushimi Inari",
+        "geisha caminando en Gion",
+        "jardín zen de arena rastrillada",
+        "templo con cerezos en flor"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Kioto tiene 1.600 TEMPLOS y el último barrio del mundo donde aún viven GEISHAS reales. En Japón, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Kyoto Fushimi Inari torii gates tunnel",
+          "vis": "túnel de torii rojos de Fushimi Inari"
+        },
+        {
+          "texto": "1600 templos, jardines zen perfectos y el último barrio de geishas activo del mundo. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "geisha walking Kyoto traditional street",
+          "vis": "geisha caminando en Gion"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Japón?",
+          "query": "Japanese zen garden raked sand stones",
+          "vis": "jardín zen de arena rastrillada"
+        }
+      ]
+    },
+    {
+      "name": "Nueva York - La Ciudad que Nunca Duerme",
+      "country": "Estados Unidos",
+      "description": "Rascacielos icónicos, Central Park, Broadway y pizza a las 3 de la mañana",
+      "keywords_en": [
+        "New York City Manhattan skyline sunset",
+        "Times Square neon lights crowd night",
+        "Central Park aerial New York autumn",
+        "Brooklyn Bridge sunrise Manhattan view"
+      ],
+      "hook": "Nueva York tiene más de 800 IDIOMAS hablados y puedes cenar a las 4 de la mañana",
+      "escenarios": [
+        "skyline de Manhattan al atardecer",
+        "Times Square con luces de neón",
+        "Central Park en otoño desde el aire",
+        "Puente de Brooklyn al amanecer"
+      ],
+      "narracion_short": [
+        {
+          "texto": "Nueva York tiene más de 800 IDIOMAS hablados y puedes cenar a las 4 de la mañana. En Estados Unidos, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "New York City Manhattan skyline sunset",
+          "vis": "skyline de Manhattan al atardecer"
+        },
+        {
+          "texto": "Rascacielos icónicos, Central Park, Broadway y pizza a las 3 de la mañana. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Times Square neon lights crowd night",
+          "vis": "Times Square con luces de neón"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Estados Unidos?",
+          "query": "Central Park aerial New York autumn",
+          "vis": "Central Park en otoño desde el aire"
+        }
+      ]
+    },
+    {
+      "name": "París - La Ciudad Luz",
+      "country": "Francia",
+      "description": "La Torre Eiffel, el Louvre, croissants y los cafés más románticos del mundo",
+      "keywords_en": [
+        "Paris Eiffel Tower sunset golden sky",
+        "Louvre Museum Paris glass pyramid",
+        "Parisian cafe street corner romantic",
+        "Seine River Paris bridges aerial"
+      ],
+      "hook": "La Torre Eiffel se pintó cada 7 años con 60 TONELADAS de pintura durante más de un siglo",
+      "escenarios": [
+        "Torre Eiffel al atardecer dorado",
+        "pirámide de cristal del Louvre",
+        "café parisino en esquina",
+        "río Sena con puentes desde el aire"
+      ],
+      "narracion_short": [
+        {
+          "texto": "La Torre Eiffel se pintó cada 7 años con 60 TONELADAS de pintura durante más de un siglo. En Francia, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Paris Eiffel Tower sunset golden sky",
+          "vis": "Torre Eiffel al atardecer dorado"
+        },
+        {
+          "texto": "La Torre Eiffel, el Louvre, croissants y los cafés más románticos del mundo. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Louvre Museum Paris glass pyramid",
+          "vis": "pirámide de cristal del Louvre"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Francia?",
+          "query": "Parisian cafe street corner romantic",
+          "vis": "café parisino en esquina"
+        }
+      ]
+    },
+    {
+      "name": "Patagonia - El Fin del Mundo",
+      "country": "Argentina/Chile",
+      "description": "Glaciares milenarios, montañas afiladas y el paisaje más salvaje e inexplorado del planeta",
+      "keywords_en": [
+        "Patagonia Torres del Paine mountains lake",
+        "Perito Moreno glacier calving Argentina",
+        "Patagonia dramatic landscape wind guanaco",
+        "Fitz Roy mountain sunrise Patagonia dramatic"
+      ],
+      "hook": "La Patagonia tiene glaciares TAN grandes que se escucha cómo se rompen a kilómetros de distancia",
+      "escenarios": [
+        "Torres del Paine con lago turquesa",
+        "glaciar Perito Moreno desprendiéndose",
+        "guanacos con montañas de fondo",
+        "Monte Fitz Roy al amanecer"
+      ],
+      "narracion_short": [
+        {
+          "texto": "La Patagonia tiene glaciares TAN grandes que se escucha cómo se rompen a kilómetros de distancia. En Argentina/Chile, este lugar desafía la imaginación de cualquiera que lo visite.",
+          "query": "Patagonia Torres del Paine mountains lake",
+          "vis": "Torres del Paine con lago turquesa"
+        },
+        {
+          "texto": "Glaciares milenarios, montañas afiladas y el paisaje más salvaje e inexplorado del planeta. Los pocos viajeros que logran llegar descubren un espectáculo que ninguna cámara puede capturar por completo.",
+          "query": "Perito Moreno glacier calving Argentina",
+          "vis": "glaciar Perito Moreno desprendiéndose"
+        },
+        {
+          "texto": "Un destino que guarda secretos milenarios y parece detenido en el tiempo. ¿Te atreverías a viajar hasta este rincón de Argentina/Chile?",
+          "query": "Patagonia dramatic landscape wind guanaco",
+          "vis": "guanacos con montañas de fondo"
+        }
+      ]
+    }
+  ]
+}

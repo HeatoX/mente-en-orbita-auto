@@ -1,0 +1,31 @@
+# Credenciales y secretos locales (NUNCA subir a GitHub)
+**/api_keys.json
+**/client_secrets.json
+**/client_secret_*.json
+**/youtube_token.pickle
+**/hf_tokens.json
+**/chrome_youtube_session/
+**/.env
+*.pickle
+kaggle.json
+KidStoryBot/test_*
+KidStoryBot/temp_*
+KidStoryBot/fb_reel_info.json
+KidStoryBot/reel_*
+
+# Archivos pesados generados y cachés
+**/output/
+**/videos_para_subir/
+**/scratch/
+**/reel_frames/
+**/reel_analysis_frames/
+**/aesthetic_test_frames/
+**/assets/broll_cache/
+**/assets/music/
+**/__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.wav
+*.m4a
+*.mp3

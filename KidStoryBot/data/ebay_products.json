@@ -1,0 +1,847 @@
+{
+  "version": "2.0",
+  "descripcion": "Catálogo de Productos de Alta Comisión (Relojes y Tecnología) para Videos de Afiliados de eBay (EPN)",
+  "campid_default": "5338932253",
+  "productos": [
+    {
+      "id": "reloj_001",
+      "categoria": "relojes",
+      "subcategoria": "Relojes Automáticos de Prestigio",
+      "nombre": "Seiko 5 Sports Automático Calibre 4R36",
+      "precio_aprox": "$245.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.6% positivo)",
+      "garantia_ebay": "Garantía de Autenticidad Oficial eBay • Devolución 30 Días",
+      "ebay_query": "seiko 5 sports automatic 4r36 stainless steel watch",
+      "gancho_viral": "¿Por qué los relojeros suizos respetan este reloj japonés de menos de 250 dólares?",
+      "historia": {
+        "gancho": "¿Por qué los coleccionistas de alta relojería compran este reloj japonés de 240 dólares teniendo modelos de 5.000? Te revelo el secreto que las marcas suizas no quieren que sepas.",
+        "ingenieria": "En su interior late el legendario calibre automático 4R36 de Seiko, con 24 joyas de rubí y cuerda manual. No lleva pilas: se recarga únicamente con el movimiento natural de tu muñeca, y puedes ver toda su maquinaria interna trabajando a través de su tapa trasera de cristal transparente.",
+        "antifraude": "Pero ojo con las copias falsas de 20 dólares que abundan en internet. Esta publicación oficial en eBay es de un vendedor Top-Rated Plus con más del 99% de satisfacción comprobada y respaldo total de la Garantía de Devolución de Dinero de eBay.",
+        "cta": "Te dejamos el enlace directo con descuento verificado en el primer comentario fijado. ¡Consigue el tuyo antes de que se agote el stock!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "seiko automatic watch dial sweeping second hand close up macro",
+          "flux_prompt": "Cinematic macro photograph of a Seiko 5 Sports automatic watch dial, sweeping red second hand, luminous hour markers, polished stainless steel case, luxury studio lighting, sharp 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "automatic watch open case back gears rotor ticking movement",
+          "flux_prompt": "High-magnification macro shot of an automatic watch transparent exhibition caseback, intricate balance wheel oscillating, ruby jewel bearings, polished steel gear train, 8k photography"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "man wearing luxury automatic watch wrist navy suit business",
+          "flux_prompt": "Editorial fashion photography of a gentleman wrist wearing a stainless steel Seiko automatic watch, charcoal wool suit sleeve, warm atmospheric golden hour lighting, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "seiko watch presentation gift box unboxing warranty",
+          "flux_prompt": "Commercial product photography of a premium Seiko watch inside its luxurious dark presentation box, resting on velvet cushion with official booklet and warranty card, 8k studio"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/334460592864?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "334460592864"
+    },
+    {
+      "id": "reloj_002",
+      "categoria": "relojes",
+      "subcategoria": "Cronógrafos Mecánicos",
+      "nombre": "Pagani Design Cronógrafo Seiko VK63 Bisel Cerámico",
+      "precio_aprox": "$89.00 USD",
+      "calificacion": "4.8/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.2% positivo)",
+      "garantia_ebay": "Cristal Zafiro Auténtico • Garantía de Reembolso eBay",
+      "ebay_query": "pagani design chronograph vk63 ceramic bezel sapphire watch",
+      "gancho_viral": "Parece un cronógrafo de 15.000 dólares, pero cuesta menos de 90 en eBay...",
+      "historia": {
+        "gancho": "A simple vista parece un cronógrafo de lujo de 15.000 dólares, pero puedes tenerlo en tu muñeca por menos de 90. ¿Cómo es esto posible sin ser una estafa?",
+        "ingenieria": "El secreto es su corazón: monta un calibre Mecha-Quartz Seiko VK63 original. El segundero del cronógrafo barre suavemente como un reloj mecánico suizo, protegido por un auténtico cristal de zafiro sintético resistente a rayaduras y un bisel de cerámica pulida con números grabados.",
+        "antifraude": "Verificamos minuciosamente esta publicación en eBay: proviene de un vendedor Top-Rated Plus con miles de ventas positivas y garantía de protección al comprador de 30 días, asegurando acero quirúrgico 316L y acabados impecables.",
+        "cta": "El enlace directo de la tienda oficial con envío seguro está fijado en el primer comentario. ¡Aprovecha la oferta mientras quede stock disponible!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "luxury black chronograph watch ceramic bezel macro dial",
+          "flux_prompt": "Dramatic commercial photograph of a Pagani Design luxury sports chronograph, black ceramic tachymeter bezel reflecting studio lights, subdials and polished pushers, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "scratch test sapphire crystal water droplets chronograph watch",
+          "flux_prompt": "Extreme macro photography of water droplets beading cleanly on a scratch-resistant synthetic sapphire crystal watch face, reflection of studio ring light, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "man wrist luxury chronograph steering wheel sports car driving",
+          "flux_prompt": "Cinematic lifestyle photograph of a man hand on a leather sports car steering wheel wearing a stainless steel chronograph watch, sunbeam flare, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "luxury watch box leather pouch unboxing warranty card",
+          "flux_prompt": "Commercial product shot of a luxury chronograph watch laid beside its original dark case, microfiber cleaning cloth and international warranty card, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/175306638407?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "175306638407"
+    },
+    {
+      "id": "reloj_003",
+      "categoria": "relojes",
+      "subcategoria": "Relojes de Buceo Profesional",
+      "nombre": "San Martin Vintage Diver 200M Zafiro AR NH35",
+      "precio_aprox": "$220.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.8% positivo)",
+      "garantia_ebay": "Sumergible 200 Metros Real • Certificación eBay Protect",
+      "ebay_query": "san martin diver watch nh35 200m sapphire ceramic bezel",
+      "gancho_viral": "Este reloj de buceo de 200 dólares humilló en calidad a marcas suizas de lujo.",
+      "historia": {
+        "gancho": "¿Es posible que un reloj de 220 dólares tenga mejores acabados que piezas suizas de 3.000? Los expertos en relojería afirman que este San Martin Diver es el mejor reloj calidad-precio jamás creado.",
+        "ingenieria": "Forjado en acero quirúrgico 316L con bordes biselados a mano, cuenta con un bisel cerámico giratorio de 120 clics, corona roscada con 200 metros de resistencia al agua real y el confiable movimiento automático japonés NH35 con parada de segundero.",
+        "antifraude": "Para evitar intermediarios sospechosos o copias no calibradas, seleccionamos la publicación oficial de eBay de un distribuidor Top-Rated Plus con más de 99.8% de reputación y garantía de devolución sin preguntas.",
+        "cta": "Te dejamos el link oficial con descuento exclusivo en el primer comentario fijado. ¡Descubre por qué es el reloj más codiciado del año!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "vintage diver watch blue lume dark background illuminated hands",
+          "flux_prompt": "Cinematic low-key photograph of a San Martin vintage dive watch in the dark, intense Super-LumiNova blue glowing dial markers and hands, crisp 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "diver watch underwater bubbles water resistance 200m ocean",
+          "flux_prompt": "High-speed underwater macro photography of a steel diver watch submerged in crystal clear water with rising air bubbles, sunlight filtering through, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "man wrist diver watch stainless steel ocean beach outdoor",
+          "flux_prompt": "Outdoor adventure photograph of a man wrist wearing a rugged vintage diver watch against coastal ocean spray and rocks, golden afternoon sun, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "heavy duty water proof watch travel case tactical tool",
+          "flux_prompt": "Commercial photograph of a heavy-duty waterproof black tactical watch case open, displaying the San Martin diver watch with strap adjustment tool, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/314488812389?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "314488812389"
+    },
+    {
+      "id": "reloj_004",
+      "categoria": "relojes",
+      "subcategoria": "Alta Relojería Esqueleto",
+      "nombre": "Reloj Esqueleto Mecánico con Maquinaria Vista",
+      "precio_aprox": "$175.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (98.9% positivo)",
+      "garantia_ebay": "Mecanismo 100% Mecánico sin Baterías • Garantía Oficial eBay",
+      "ebay_query": "skeleton automatic mechanical watch transparent gear movement",
+      "gancho_viral": "Una obra de arte hipnótica en tu muñeca donde puedes ver cada engranaje girar...",
+      "historia": {
+        "gancho": "Pocas cosas en el mundo son más hipnóticas que mirar cómo late un reloj mecánico esqueleto. Cada engranaje, resorte y rubí trabaja a la vista sin esconder absolutamente nada.",
+        "ingenieria": "Construido con una caja de acero inoxidable y cristales de zafiro en ambas caras, este reloj deja al descubierto su volante espiral oscilando a 21.600 alternancias por hora. No lleva circuitos ni baterías: es pura microingeniería tradicional que se alimenta de tu propio pulso.",
+        "antifraude": "Cuidado con los relojes de plástico barato que simulan engranajes fijos. Esta pieza fue verificada en eBay con un vendedor Top-Rated Plus con 99% de satisfacción, garantizando un movimiento mecánico real con garantía total de compra.",
+        "cta": "Si quieres tener esta joya en tu colección, te dejamos el enlace oficial con descuento en el primer comentario fijado. ¡No te quedes sin el tuyo!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "skeleton watch macro mechanical gears moving escapement ticking",
+          "flux_prompt": "Stunning macro photography of a skeleton mechanical watch face, gold-plated gears, blued steel screws, oscillating balance spring, transparent glass, dramatic studio lighting, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "mechanical watch gears rubies balance wheel macro high detail",
+          "flux_prompt": "Extreme close-up macro of an open-heart mechanical watch movement, red synthetic ruby bearings, polished steel wheels, cinematic depth of field, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "man wrist skeleton watch leather strap luxury restaurant evening",
+          "flux_prompt": "Atmospheric evening photograph of a man wrist wearing a skeleton mechanical watch with brown embossed leather strap, warm ambient candlelight, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "luxury wooden watch box presentation unboxing display",
+          "flux_prompt": "Commercial product shot of an exquisite lacquered wooden watch box displaying the skeleton watch on an ivory velvet pillow, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/295488112345?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "295488112345"
+    },
+    {
+      "id": "reloj_005",
+      "categoria": "relojes",
+      "subcategoria": "Relojes Militares Tácticos",
+      "nombre": "Casio G-Shock CasiOak Mod Edición Acero Pavonado",
+      "precio_aprox": "$145.00 USD",
+      "calificacion": "5.0/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.7% positivo)",
+      "garantia_ebay": "Resistencia 200M Antigolpes • Envío Rápido Protegido",
+      "ebay_query": "casio g shock casioak metal steel mod watch ga2100",
+      "gancho_viral": "El reloj indestructible que combina la dureza de un tanque con la elegancia de un diseño de 10.000 dólares.",
+      "historia": {
+        "gancho": "¿Te imaginas un reloj con el diseño octogonal de la alta relojería pero con la resistencia indestructible de un tanque militar? Este es el famoso CasiOak en su edición de acero pavonado.",
+        "ingenieria": "Equipado con la estructura interna Carbon Core Guard patentada por Casio, resiste caídas desde 10 metros, vibraciones extremas y 200 metros bajo el agua. Su exterior en acero inoxidable mecanizado por CNC le da una presencia imponente y elegante que resalta en cualquier ocasión.",
+        "antifraude": "Nos aseguramos de enlazar directamente a la publicación verificada en eBay con vendedor Top-Rated Plus, garantizando el módulo Casio original de fábrica y no una imitación genérica.",
+        "cta": "El link directo con precio de oferta oficial lo tienes en el primer comentario fijado. ¡Haz clic antes de que se agote!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "black metal octagonal sports watch matte steel stealth dial",
+          "flux_prompt": "Industrial product photography of a black metal octagonal CasiOak watch, gunmetal brushed steel bezel, stealth black dial with glowing hands, high contrast, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "rugged watch impact drop water mud extreme test military",
+          "flux_prompt": "High-speed action photograph of a rugged metal watch enduring water splash and mud splatter on wet granite rock, ultra-sharp detail, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "man wrist black tactical metal watch jacket urban outdoors",
+          "flux_prompt": "Urban tactical lifestyle photo of a man wrist wearing a matte black metal G-Shock CasiOak watch, dark technical jacket cuff, modern city background, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "g shock metal tin box packaging unboxing manual tag",
+          "flux_prompt": "Commercial product photography of a black hexagonal metal tin watch box with the watch resting next to it, official tags and documentation, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/275143431189?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "275143431189"
+    },
+    {
+      "id": "tech_001",
+      "categoria": "tecnologia",
+      "subcategoria": "Drones y Fotografía Aérea",
+      "nombre": "Mini Dron 4K Plegable con Sensor Anti-Obstáculos y GPS Dual",
+      "precio_aprox": "$129.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.4% positivo)",
+      "garantia_ebay": "Garantía de Devolución eBay 30 Días • Retorno Seguro por GPS",
+      "ebay_query": "mini drone 4k camera brushless motor obstacle avoidance gps",
+      "gancho_viral": "Este mini dron 4K cuesta una fracción de un dron profesional y no puedes estrellarlo aunque quieras.",
+      "historia": {
+        "gancho": "Este mini dron de bolsillo graba en 4K ultra nítido, cabe en la palma de tu mano y cuesta una fracción de lo que cobran las marcas caras. ¿Lo más loco? Es casi imposible estrellarlo.",
+        "ingenieria": "Cuenta con sensores láser de 360 grados que detectan paredes, árboles y personas frenando automáticamente antes del impacto. Incorpora motores Brushless silenciosos resistentes al viento y GPS dual con función de retorno automático a casa si se le acaba la batería.",
+        "antifraude": "En internet hay cientos de drones de juguete que prometen 4K y graban en calidad borrosa. Por eso filtramos esta oferta oficial en eBay de un vendedor Top-Rated Plus con más del 99% de satisfacción y garantía de reembolso completa.",
+        "cta": "El enlace verificado para conseguirlo con descuento oficial está en el primer comentario fijado. ¡Corre a verlo antes de que vuele el stock!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "folding mini drone brushless motor 4k camera gimbal hovering",
+          "flux_prompt": "High-tech commercial photography of a sleek compact folding mini drone with 4K gimbal camera, glowing LED navigation lights, hovering in a futuristic studio, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "drone laser obstacle avoidance sensor close up futuristic tech",
+          "flux_prompt": "Macro detail photograph of a mini drone optical laser obstacle avoidance sensor dome, carbon-fiber textured frame, illuminated LED indicators, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "person holding mini drone palm of hand outdoor scenic mountain",
+          "flux_prompt": "Adventure photograph of a person holding a folded ultra-compact 4K drone in the palm of their hand against a scenic alpine mountain lake, golden sunlight, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "drone hardshell travel case remote controller extra batteries",
+          "flux_prompt": "Commercial product shot of a zippered hardshell protective travel case open, displaying the mini drone, smart remote controller, and three modular batteries, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/394871234567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "394871234567"
+    },
+    {
+      "id": "tech_002",
+      "categoria": "tecnologia",
+      "subcategoria": "Video y Creadores de Contenido",
+      "nombre": "Cámara de Bolsillo 4K con Estabilizador Gimbal Mecánico 3 Ejes",
+      "precio_aprox": "$189.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.2% positivo)",
+      "garantia_ebay": "Estabilización Gimbal Real • Protección al Comprador eBay",
+      "ebay_query": "4k pocket gimbal camera 3 axis handheld stabilizer vlogging",
+      "gancho_viral": "La pequeña cámara con gimbal mecánico que deja en ridículo a cámaras de 2.000 dólares.",
+      "historia": {
+        "gancho": "¿Cómo es posible que una cámara más pequeña que un marcador consiga tomas tan estables como las del cine de Hollywood? Esta cámara de bolsillo 4K está revolucionando a los creadores de contenido.",
+        "ingenieria": "A diferencia de los teléfonos que recortan la imagen digitalmente, esta joya tecnológica integra un estabilizador mecánico motorizado de 3 ejes con giroscopios de ultra alta velocidad. Puedes correr o subir escaleras y el video se mantendrá perfectamente fluido y nivelado.",
+        "antifraude": "Cuidado con las réplicas sin motor que venden en tiendas dudosas. Esta publicación en eBay es de un vendedor Top-Rated Plus verificado con garantía de autenticidad y política de devolución gratuita de 30 días.",
+        "cta": "Te dejamos el enlace directo con precio de liquidación en el primer comentario fijado. ¡Aprovecha la oferta oficial!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "handheld pocket gimbal camera 4k lens motor mechanical stabilizer",
+          "flux_prompt": "Sleek product photograph of a handheld pocket 4K gimbal camera, motorized camera head tilted with precision, touchscreen OLED display active, clean studio backdrop, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "smooth cinematic running shot camera stabilizer demonstration",
+          "flux_prompt": "Action photograph demonstrating silky smooth dynamic camera movement with a compact handheld gimbal camera moving at high speed, sharp focus on camera, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "creator vlogging holding pocket gimbal camera city street",
+          "flux_prompt": "Lifestyle photograph of a content creator holding a compact pocket gimbal camera while walking through vibrant Tokyo city lights at dusk, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "compact camera packaging box charging case magnetic accessories",
+          "flux_prompt": "Commercial product layout of the 4K pocket camera next to its magnetic wide-angle lens, wireless audio receiver, and sleek carrying cover, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/225588912345?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "225588912345"
+    },
+    {
+      "id": "tech_003",
+      "categoria": "tecnologia",
+      "subcategoria": "Gaming y Consolas Retro",
+      "nombre": "Consola Portátil Retro OLED con 15.000 Juegos Clásicos",
+      "precio_aprox": "$85.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.8% positivo)",
+      "garantia_ebay": "Memoria 256GB Precargada • Garantía de Devolución eBay",
+      "ebay_query": "retro handheld game console oled screen emulation 15000 games",
+      "gancho_viral": "Toda tu infancia cabe en el bolsillo de tu pantalón: 15.000 juegos en una pantalla OLED alucinante.",
+      "historia": {
+        "gancho": "¿Te imaginas llevar todas las consolas de tu infancia en el bolsillo del pantalón y jugarlas en una pantalla OLED con colores infinitos? Este gadget retro está volviendo locos a los gamers.",
+        "ingenieria": "Viene precargada con más de 15.000 clásicos de Arcade, Super Nintendo, PlayStation 1 y PSP. Cuenta con joysticks magnéticos de efecto Hall que nunca sufrirán drift, gatillos mecánicos táctiles y batería de 6 horas continuas de juego.",
+        "antifraude": "Muchas páginas venden consolas genéricas con pantallas opacas de baja calidad y tarjetas SD que se dañan en dos días. Esta oferta en eBay es del vendedor Top-Rated Plus número uno, con tarjeta de memoria de alta velocidad original y garantía total de satisfacción.",
+        "cta": "El link oficial con el catálogo completo y descuento está en el primer comentario fijado. ¡Revive tus juegos favoritos hoy mismo!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "retro handheld gaming console vibrant oled screen arcade game",
+          "flux_prompt": "Commercial product shot of a premium ergonomic retro handheld game console, brilliant colorful OLED display running a classic retro game, illuminated RGB joysticks, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "hall effect magnetic joystick handheld console close up macro",
+          "flux_prompt": "Extreme macro photography of precision Hall effect magnetic joysticks and tactile microswitch shoulder triggers on a matte transparent smoke console shell, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "person playing handheld console cozy room coffee desk gaming",
+          "flux_prompt": "Cozy lifestyle photography of a player hands holding the retro console while gaming at a warm wooden desk with a hot coffee mug, ambient warm lamp glow, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "console unboxing box accessories screen protector cable manual",
+          "flux_prompt": "Unboxing photography of the retro console resting in its premium magnetic gift box with tempered glass screen protector, braided USB-C cable and manual, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/185901234567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "185901234567"
+    },
+    {
+      "id": "tech_004",
+      "categoria": "tecnologia",
+      "subcategoria": "Táctica y Óptica Avanzada",
+      "nombre": "Gafas de Visión Nocturna Infrarroja HD Militares de Bolsillo",
+      "precio_aprox": "$115.00 USD",
+      "calificacion": "4.8/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.1% positivo)",
+      "garantia_ebay": "Sensor Infrarrojo 850nm Real • Protección al Comprador eBay",
+      "ebay_query": "night vision monocular goggles 1080p infrared 850nm hunting",
+      "gancho_viral": "Este monocular te permite ver en la oscuridad más absoluta como si fuera una película de espías.",
+      "historia": {
+        "gancho": "Imagina estar en medio de un bosque en la oscuridad más profunda donde no se ve ni tu propia mano, encender este dispositivo y ver absolutamente todo en alta definición como si fuera de día.",
+        "ingenieria": "Utiliza un iluminador infrarrojo de 850 nanómetros invisible al ojo humano y un sensor CMOS militar ultra sensible. Permite ver objetivos a más de 300 metros de distancia, con zoom digital de 5 aumentos y grabación de video 1080p directa en tarjeta micro SD.",
+        "antifraude": "Evita imitaciones plásticas con simples focos verdes que no iluminan nada. Esta unidad genuina fue seleccionada de un vendedor Top-Rated Plus en eBay con 99% de votos positivos y garantía oficial de devolución de dinero.",
+        "cta": "Te dejamos el enlace directo de la tienda verificada en el primer comentario fijado. ¡Descubre lo que oculta la noche!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "tactical night vision monocular lens glowing infrared emitter dark",
+          "flux_prompt": "Cinematic product photograph of a rugged matte black night vision monocular, large coated optical objective lens, subtle deep red glow from infrared illuminator, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "night vision point of view forest wildlife deer illuminated night",
+          "flux_prompt": "High-definition night vision point-of-view display showing a wild stag standing among forest trees in sharp contrast under infrared illumination, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "tactical operator holding night vision outdoors night expedition",
+          "flux_prompt": "Outdoor night photography of an adventurer holding the compact night vision monocular to their eye, starry night sky overhead, tactical gear, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "tactical molle carrying case night vision kit accessories strap",
+          "flux_prompt": "Commercial product shot of military MOLLE olive drab pouch with the night vision device, neck strap, rechargeable battery and lens cloth laid out, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/364218901234?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "364218901234"
+    },
+    {
+      "id": "tech_005",
+      "categoria": "tecnologia",
+      "subcategoria": "Energía y Carga Rápida",
+      "nombre": "Batería Portátil GaN 140W con Pantalla OLED de Telemetría",
+      "precio_aprox": "$79.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.6% positivo)",
+      "garantia_ebay": "Protocolo Power Delivery 3.1 • Garantía Oficial eBay",
+      "ebay_query": "140w gan power bank oled display 25000mah laptop fast charge",
+      "gancho_viral": "La batería futurista de 140 Watts que carga tu laptop y celular al 100% en tiempo récord.",
+      "historia": {
+        "gancho": "La mayoría de las baterías portátiles tardan horas en cargar y apenas dan para revivir tu teléfono. Pero esta bestia de nitruro de galio entrega 140 Watts de potencia pura con una pantalla de telemetría en tiempo real.",
+        "ingenieria": "Gracias a su protocolo Power Delivery 3.1, es capaz de alimentar una MacBook Pro o laptop gamer a máxima velocidad mientras carga tu teléfono simultáneamente. Su pantalla OLED muestra el voltaje exacto, los Watts de salida y la temperatura en tiempo real.",
+        "antifraude": "En baterías portátiles la seguridad es vital: jamás compres marcas falsas que pueden incendiarse. Este modelo verificado en eBay cuenta con celdas certificadas grado automotriz y vendedor Top-Rated Plus con miles de compras seguras.",
+        "cta": "El enlace directo de la oferta oficial con envío asegurado está en el primer comentario fijado. ¡Consigue la tuya antes de que suba de precio!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "futuristic power bank high contrast oled screen wattage readout",
+          "flux_prompt": "Cyberpunk-inspired commercial photograph of a sleek gunmetal grey 140W power bank, sharp OLED display glowing with real-time battery percentage and wattage graphs, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "fast charging laptop smartphone braided cable power bank desk",
+          "flux_prompt": "Close-up macro of premium USB-C ports with orange accents, braided nylon cables plugged in powering a modern laptop, cool studio accent lighting, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "modern traveler airport lounge charging devices sleek tech gadget",
+          "flux_prompt": "Modern airport lounge lifestyle photo of a traveler working on a laptop with the compact 140W power bank resting beside it, sleek aluminum desk, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "power bank premium packaging velvet pouch 240w cable unboxing",
+          "flux_prompt": "Commercial product layout of the 140W GaN power bank on a matte black presentation box with embossed silver logo, velvet travel pouch and 240W cable, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/195827341234?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "195827341234"
+    },
+    {
+      "id": "tech_006",
+      "categoria": "tecnologia",
+      "subcategoria": "Proyectores y Cine en Casa",
+      "nombre": "Mini Proyector Láser de Bolsillo 4K Portátil con Android TV",
+      "precio_aprox": "$165.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.5% positivo)",
+      "garantia_ebay": "Lente Láser 50.000h • Garantía Oficial de Reembolso eBay",
+      "ebay_query": "mini laser projector 4k smart portable android home theater",
+      "gancho_viral": "Este mini proyector cabe en tu bolsillo y convierte cualquier pared en un cine de 150 pulgadas.",
+      "historia": {
+        "gancho": "¿Por qué gastar miles en un televisor gigante cuando puedes llevar una pantalla de cine de 150 pulgadas en el bolsillo de tu chaqueta? Este proyector láser portátil es increíble.",
+        "ingenieria": "Usa una fuente de luz láser ultra brillante con resolución 4K y enfoque automático inteligente por IA en 2 segundos. Tiene altavoces Hi-Fi integrados, batería recargable de 4 horas y sistema Android con Netflix y YouTube directamente en el dispositivo.",
+        "antifraude": "Cuidado con los proyectores de juguete con bombillos incandescentes tenues. Este modelo oficial en eBay fue seleccionado de un vendedor Top-Rated Plus con más de 10.000 valoraciones positivas y garantía de devolución garantizada.",
+        "cta": "El enlace directo de la tienda con envío rápido lo tienes en el primer comentario fijado. ¡Crea tu propio cine hoy mismo!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "compact laser projector lens autofocus sensor studio product",
+          "flux_prompt": "Futuristic commercial product shot of a sleek aluminum portable laser mini projector, glowing coated glass lens, illuminated touch controls on top, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "laser projector beam projecting colorful 4k movie dark room",
+          "flux_prompt": "Cinematic shot of a laser beam projecting a vivid colorful movie onto a dark room wall, crisp atmospheric light beam cutting through shadows, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "friends watching movie outdoors camping projector tent night",
+          "flux_prompt": "Lifestyle photograph of friends watching a movie on a camping tent wall illuminated by the mini projector under a starry night sky, cozy campfire ambiance, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "smart projector travel box remote tripod power adapter",
+          "flux_prompt": "Commercial product unboxing of the portable projector with metal desktop tripod, bluetooth remote and power adapter neatly arranged in packaging, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/385619283746?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "385619283746"
+    },
+    {
+      "id": "tech_007",
+      "categoria": "tecnologia",
+      "subcategoria": "Óptica y Ciencia Portátil",
+      "nombre": "Microscopio Digital 2000x USB con Pantalla IPS de 7 Pulgadas",
+      "precio_aprox": "$92.00 USD",
+      "calificacion": "4.8/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.3% positivo)",
+      "garantia_ebay": "Sensor Óptico HD • Garantía de Reembolso eBay 30 Días",
+      "ebay_query": "digital microscope 2000x 7 inch ips screen soldering coin",
+      "gancho_viral": "Este microscopio digital revela un universo microscópico invisible con zoom de 2.000 aumentos.",
+      "historia": {
+        "gancho": "A simple vista no puedes ver las células de una hoja, los detalles ocultos de una moneda antigua o las pistas microscópicas de un chip electrónico. Pero con este dispositivo, todo se vuelve visible al instante.",
+        "ingenieria": "Monta una pantalla IPS Full HD de 7 pulgadas y doble lente con aumentos ópticos reales de hasta 2.000x. Cuenta con 10 luces LED regulables, base de aleación de aluminio maciza y ranura para tarjeta micro SD para capturar fotos y video en resolución 4K.",
+        "antifraude": "Muchas copias baratas usan sensores de 720p interpolados que se ven borrosos. Filtramos esta oferta genuina en eBay de un vendedor Top-Rated Plus con garantía de devolución oficial sin preguntas.",
+        "cta": "Te dejamos el enlace directo de la oferta en el primer comentario fijado. ¡Explora el micromundo antes de que se agote!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "digital microscope ips screen lens metal stand laboratory",
+          "flux_prompt": "Clean laboratory commercial photograph of a digital microscope with bright 7 inch IPS display showing microchip circuitry in extreme detail, illuminated LED ring, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "extreme macro circuit board microchip solder joints under microscope",
+          "flux_prompt": "Extreme high-magnification macro view of silicon microchip microscopic gold wire bonding and shiny solder joints, razor sharp 8k detail"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "technician examining circuit board soldering with digital microscope",
+          "flux_prompt": "Electronics technician in clean workshop using precision tweezers on a circuit board while looking at the digital microscope screen, professional studio lighting, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "digital microscope box packaging heavy aluminum base accessories",
+          "flux_prompt": "Commercial product packaging layout of the digital microscope disassembled with heavy aluminum stand, lenses and calibration ruler, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/266189234567?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "266189234567"
+    },
+    {
+      "id": "tech_008",
+      "categoria": "tecnologia",
+      "subcategoria": "Audio Hi-Fi para Audiófilos",
+      "nombre": "Amplificador de Tubos de Vacío Vintage Bluetooth con Vúmetro Analógico",
+      "precio_aprox": "$135.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.6% positivo)",
+      "garantia_ebay": "Válvulas de Vacío Genuinas • Garantía eBay Money Back",
+      "ebay_query": "tube amplifier bluetooth vu meter vacuum valve hifi stereo",
+      "gancho_viral": "El cálido sonido analógico de los años 70 combinado con Bluetooth 5.2 en un amplificador fascinante.",
+      "historia": {
+        "gancho": "La música digital comprimida de tu celular carece del calor, los graves ricos y la presencia espacial del sonido de la época dorada. Este amplificador de válvulas de vacío cambia por completo la forma en que escuchas música.",
+        "ingenieria": "Utiliza válvulas de vacío reales que colorean el sonido con armónicos pares cálidos, acompañadas por un vúmetro analógico vintage iluminado en ámbar cálido. Integra DAC de 24 bits, entradas ópticas y Bluetooth 5.2 de baja latencia con códec aptX HD.",
+        "antifraude": "Abundan amplificadores falsos con luces LED decorativas que no usan las válvulas en el circuito de audio. Este modelo en eBay es 100% auténtico de un vendedor Top-Rated Plus con miles de compras seguras.",
+        "cta": "El link directo con el mejor precio verificado está en el primer comentario fijado. ¡Lleva el sonido de estudio a tu casa!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "vacuum tube amplifier glowing orange valves retro vu meter",
+          "flux_prompt": "Close-up macro photography of glowing orange filament inside a glass vacuum tube on a brushed black aluminum amplifier, warm vintage analog glow, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "vintage analog vu meter needle bouncing warm amber lighting",
+          "flux_prompt": "Macro shot of a classic analog VU meter needle moving across decibel scale illuminated by warm amber incandescent backlight, high audio fidelity, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "audiophile listening headphones tube amplifier cozy wooden room",
+          "flux_prompt": "Lifestyle photograph of music lover wearing luxury open-back wooden headphones relaxing on a leather armchair next to the glowing tube amplifier, vinyl records shelf, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "hifi stereo tube amplifier box foam packaging extra tubes",
+          "flux_prompt": "Commercial presentation packaging of the tube amplifier seated in precision dense foam with pair of replacement vacuum tubes in white boxes, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/354718293041?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "354718293041"
+    },
+    {
+      "id": "tech_009",
+      "categoria": "tecnologia",
+      "subcategoria": "Herramientas de Precisión Maker",
+      "nombre": "Estación de Soldador Inteligente Portátil USB-C OLED 65W",
+      "precio_aprox": "$68.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.7% positivo)",
+      "garantia_ebay": "Calentamiento Rápido 8s • Garantía Oficial de Reembolso eBay",
+      "ebay_query": "ts101 smart soldering iron usb c oled portable 65w",
+      "gancho_viral": "Este cautín inteligente se calienta en 8 segundos con USB-C y cabe en tu bolsillo.",
+      "historia": {
+        "gancho": "Olvídate de las estaciones de soldadura pesadas que tardan 10 minutos en calentarse y ocupan medio escritorio. Esta herramienta de precisión del tamaño de un bolígrafo alcanza 300 grados en apenas 8 segundos.",
+        "ingenieria": "Funciona con un microprocesador integrado y pantalla OLED que muestra la temperatura exacta en tiempo real. Se alimenta mediante cualquier cargador o batería portátil USB-C Power Delivery de 65W, y cuenta con modo de reposo automático si lo dejas sobre la mesa.",
+        "antifraude": "En el mercado hay clones defectuosos que no regulan la temperatura y queman los componentes delicados. Nos aseguramos de seleccionar la versión original de un vendedor Top-Rated Plus en eBay con 99% de satisfacción.",
+        "cta": "Consigue el tuyo con descuento verificado en el enlace del primer comentario fijado. ¡La herramienta definitiva para cualquier creador!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "smart soldering iron oled screen temperature display precision tip",
+          "flux_prompt": "Product macro shot of a sleek CNC machined smart soldering iron, bright blue OLED screen displaying 320 degrees celsius, stainless steel precision tip, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "precision soldering smoke rising glowing flux circuit board macro",
+          "flux_prompt": "Extreme macro action photograph of a precision soldering iron tip melting shiny silver solder onto an electronics board, delicate smoke curl, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "maker soldering outdoor drone repair portable power bank",
+          "flux_prompt": "Maker outdoors repairing a racing drone frame with the portable USB-C soldering iron connected to a small battery bank, clean technical aesthetic, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "soldering iron kit silicone cable soldering tips portable pouch",
+          "flux_prompt": "Commercial product layout of the smart soldering tool with silicone heat-resistant cable, three interchangeable tips and compact zippered case, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/125890123456?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "125890123456"
+    },
+    {
+      "id": "tech_010",
+      "categoria": "tecnologia",
+      "subcategoria": "Fotografía Térmica y Diagnóstico",
+      "nombre": "Cámara Térmica Infrarroja de Bolsillo para Smartphone USB-C",
+      "precio_aprox": "$175.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.4% positivo)",
+      "garantia_ebay": "Resolución Térmica 256x192 • Garantía eBay Money Back",
+      "ebay_query": "thermal imaging camera usb c smartphone infrared 256x192",
+      "gancho_viral": "Este gadget convierte tu teléfono en una cámara térmica militar capaz de ver el calor a través de paredes.",
+      "historia": {
+        "gancho": "¿Te imaginas ver fugas de agua ocultas dentro de una pared, cables sobrecalentados antes de que provoquen un incendio o detectar animales en la noche absoluta? Conecta este pequeño módulo a tu móvil y ve lo invisible.",
+        "ingenieria": "Monta un sensor microbolómetro de 256x192 píxeles térmicos con refresco fluido de 25Hz y rango de temperatura de menos 20 hasta 550 grados Celsius. Pesa solo 9 gramos y no necesita batería: se alimenta directamente del puerto USB-C de tu teléfono.",
+        "antifraude": "Cuidado con aplicaciones falsas de la Play Store que solo aplican filtros de colores a la cámara normal. Este es un hardware térmico físico real verificado en eBay por un vendedor Top-Rated Plus con garantía oficial de satisfacción.",
+        "cta": "Enlace oficial con descuento directo disponible en el primer comentario fijado. ¡Descubre el mundo térmico hoy mismo!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "thermal camera module plugged into smartphone usb c close up",
+          "flux_prompt": "Industrial design photograph of an ultra-compact metal thermal camera dongle plugged into modern smartphone port, metallic bronze germanium lens, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "thermal image screen heat signature footprints electrical panel",
+          "flux_prompt": "Smartphone screen glowing in a dark room displaying a vibrant rainbow thermal image of warm footprints on floor tiles and hot electrical breaker switch, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "home inspector holding smartphone scanning room with thermal camera",
+          "flux_prompt": "Professional home inspector holding smartphone scanning interior wall showing blue insulation temperature differences on screen, professional work attire, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "thermal camera hard case cleaning cloth extension cable unboxing",
+          "flux_prompt": "Commercial presentation of the miniature thermal camera resting in a waterproof protective mini case with extension cable, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/285391029384?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "285391029384"
+    },
+    {
+      "id": "tech_011",
+      "categoria": "tecnologia",
+      "subcategoria": "Grabación Láser y Fabricación",
+      "nombre": "Grabadora Láser CNC Portátil de Alta Precisión para Metal y Madera",
+      "precio_aprox": "$198.00 USD",
+      "calificacion": "4.8/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.2% positivo)",
+      "garantia_ebay": "Diodo Láser de Punto Comprimido • Garantía de Reembolso eBay",
+      "ebay_query": "portable laser engraver cnc cutter compressed spot wood metal",
+      "gancho_viral": "Graba cualquier diseño en madera, cuero o metal desde tu teléfono con este grabador láser portátil.",
+      "historia": {
+        "gancho": "¿Quieres personalizar tus herramientas, crear regalos únicos en madera o marcar tu logo en metal sin gastar miles de dólares en maquinaria industrial? Este grabador láser portátil de escritorio lo hace posible.",
+        "ingenieria": "Incorpora un diodo láser semiconductor de punto comprimido ultra fino de 0.05 milímetros para grabados con nitidez fotográfica. Se controla por Bluetooth desde una app intuitiva en tu celular y cuenta con escudo protector y sensor de parada automática si se mueve.",
+        "antifraude": "Muchas máquinas chinas vienen sin calibrar o carecen de filtros protectores para los ojos. Esta unidad oficial en eBay incluye gafas de protección certificadas y respaldo de un vendedor Top-Rated Plus verificado.",
+        "cta": "El enlace directo de la tienda con envío garantizado está en el primer comentario fijado. ¡Comienza a crear tus propios proyectos personalizados!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "portable laser engraver blue laser beam focus module aluminum frame",
+          "flux_prompt": "Industrial product photograph of a compact desktop laser engraver with sleek anodized aluminum frame, orange protective shield, high-precision blue laser module, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "laser engraving intricate design onto dark walnut wood smoke sparks",
+          "flux_prompt": "Close-up action shot of a focused blue laser beam burning an intricate geometric mandala into polished dark walnut wood, delicate smoke wisp, sparks, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "craftsman examining custom laser engraved leather wallet workshop",
+          "flux_prompt": "Craftsman in rustic workshop holding a freshly engraved personalized brown leather wallet next to the laser machine, warm atmospheric workbench, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "laser engraver packaging laser safety glasses sample wood materials",
+          "flux_prompt": "Commercial product unboxing of the laser engraver with green safety goggles, power adapter, test wood and metal cards in foam casing, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/394628192038?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "394628192038"
+    },
+    {
+      "id": "reloj_006",
+      "categoria": "relojes",
+      "subcategoria": "Buceo Profesional Titanio",
+      "nombre": "Citizen Eco-Drive Promaster Diver Titanio 200M",
+      "precio_aprox": "$285.00 USD",
+      "calificacion": "5.0/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.8% positivo)",
+      "garantia_ebay": "Super Titanium Duratect • Autenticidad Garantizada eBay",
+      "ebay_query": "citizen promaster eco drive super titanium diver watch",
+      "gancho_viral": "Un reloj de buceo profesional hecho de titanio espacial que jamás necesitará un cambio de batería.",
+      "historia": {
+        "gancho": "¿Un reloj de buceo profesional de titanio aeroespacial que es un 40% más ligero que el acero y que jamás en la vida necesitará un cambio de pila? Este Citizen Promaster es una auténtica obra maestra de la ingeniería.",
+        "ingenieria": "Funciona con la legendaria tecnología Eco-Drive que absorbe cualquier fuente de luz, artificial o solar, para mantenerse cargado indefinidamente. Su caja en Super Titanium con tratamiento Duratect resiste arañazos profundos, agua salada y 200 metros bajo el mar.",
+        "antifraude": "En el mercado circulan réplicas de cuarzo genéricas que no son de titanio real. Este link verificado en eBay pertenece a un vendedor Top-Rated Plus con garantía de autenticidad y política de devolución completa de 30 días.",
+        "cta": "El enlace verificado con descuento exclusivo lo encuentras en el primer comentario fijado. ¡Hazte con el tuyo hoy!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "titanium diver watch textured dial luminous green hands bezel",
+          "flux_prompt": "Hyper-realistic macro photography of a titanium diver watch dial, luminous green hands glowing brightly in twilight, knurled rotating bezel, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "diver watch submerged in ocean water bubbles sea life reef",
+          "flux_prompt": "Underwater documentary photograph of a titanium watch submerged 10 meters deep on a tropical coral reef, crystal-clear water bubbles, sunlight rays, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "diver wrist wearing titanium dive watch wetsuit boat deck",
+          "flux_prompt": "Action lifestyle photograph of a scuba diver wrist wearing the titanium watch over black neoprene wetsuit cuff on a sunny dive boat deck, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "yellow scuba diving cylinder tank watch box packaging unboxing",
+          "flux_prompt": "Commercial product shot of the watch displayed inside its iconic yellow diving tank presentation case with international warranty papers, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/325619283745?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "325619283745"
+    },
+    {
+      "id": "reloj_007",
+      "categoria": "relojes",
+      "subcategoria": "Cronógrafos de Aviación Históricos",
+      "nombre": "Sugess Cronógrafo Mecánico Seagull 1963 Edición Piloto Zafiro",
+      "precio_aprox": "$179.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.7% positivo)",
+      "garantia_ebay": "Calibre Mecánico ST1901 • Garantía de Devolución eBay",
+      "ebay_query": "sugess seagull 1963 chronograph mechanical st1901 sapphire",
+      "gancho_viral": "El cronógrafo mecánico de rueda de pilares más asequible del mundo con historia militar real.",
+      "historia": {
+        "gancho": "Los cronógrafos mecánicos suizos con mecanismo de rueda de pilares suelen costar más de 3.000 dólares. Pero este reloj histórico de aviación monta ese mismo calibre legendario por una fracción del precio.",
+        "ingenieria": "En su interior late el calibre mecánico ST1901 de cuerda manual con rueda de pilares azulada, tornillos de acero templado y cuello de cisne para micro-ajuste. Su fondo de cristal de zafiro permite contemplar cada engranaje moviéndose con fascinante precisión.",
+        "antifraude": "Existen versiones de cristal mineral acrílico que se rayan con facilidad. Esta publicación oficial en eBay garantiza cristal de zafiro auténtico resistente a arañazos y vendedor Top-Rated Plus verificado.",
+        "cta": "Te dejamos el link directo con precio especial de liquidación en el primer comentario fijado. ¡Una joya mecánica que debes tener!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "vintage pilot chronograph cream dial golden markers red star",
+          "flux_prompt": "Macro product photograph of a vintage military pilot chronograph, warm champagne dial, golden applied hour numerals, blued steel hands, red second hand, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "column wheel chronograph movement st1901 blue screws macro exhibition back",
+          "flux_prompt": "High-magnification macro shot of a column-wheel manual wind mechanical chronograph movement, vivid blue screws, ruby jewels, polished brass gears, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "vintage leather jacket pilot wrist mechanical chronograph airplane",
+          "flux_prompt": "Aviation lifestyle photo of a pilot wrist with brown distressed leather strap chronograph inside an airplane cockpit, warm cockpit gauges glow, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "vintage leather watch case extra nato strap pilot watch unboxing",
+          "flux_prompt": "Commercial presentation of the pilot watch inside its retro travel case with additional olive green NATO strap and spring bar tool, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/275819203948?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "275819203948"
+    },
+    {
+      "id": "reloj_008",
+      "categoria": "relojes",
+      "subcategoria": "EDC y Táctica Militar",
+      "nombre": "Linterna Táctica Láser LEP de 1.200 Metros de Alcance con USB-C",
+      "precio_aprox": "$110.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.6% positivo)",
+      "garantia_ebay": "Diodo LEP de Fósforo Blanco • Garantía eBay Money Back",
+      "ebay_query": "lep flashlight 1000m throw tactical white laser torch 21700",
+      "gancho_viral": "Esta linterna de bolsillo proyecta un haz de luz como un sable láser capaz de iluminar a más de 1 kilómetro.",
+      "historia": {
+        "gancho": "Olvídate de las linternas comunes que dispersan la luz en todas direcciones y apenas llegan a 50 metros. Esta linterna de tecnología LEP militar concentra la luz en un rayo colimado que atraviesa la noche por más de mil metros.",
+        "ingenieria": "No usa un LED convencional: utiliza un diodo láser azul que excita un cristal de fósforo blanco para crear un haz de ultra alta intensidad de 120.000 candelas. Fabricada en aluminio aeroespacial anodizado grado militar, es sumergible y se recarga por USB-C con batería 21700 de larga duración.",
+        "antifraude": "En internet proliferan linternas baratas de 10 dólares que mienten en sus especificaciones. Esta unidad LEP original fue verificada en eBay con un vendedor Top-Rated Plus con garantía de devolución del 100%.",
+        "cta": "El enlace directo de la tienda oficial con envío asegurado está en el primer comentario fijado. ¡Ilumina la noche como un profesional!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "tactical lep flashlight convex lens blue emitter aluminum bezel",
+          "flux_prompt": "Extreme macro photograph of the coated convex glass lens of a matte black tactical LEP flashlight, intricate anti-roll bezel, brass contact springs, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "laser flashlight beam piercing pitch black night sky mountain",
+          "flux_prompt": "Spectacular night photograph of an ultra-tight intense white LEP light beam shooting straight into the starry dark sky from a mountain summit, razor sharp beam, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "tactical search and rescue operator holding flashlight outdoor night",
+          "flux_prompt": "Night outdoor lifestyle photo of an explorer holding the compact tactical flashlight illuminating a distant cliff face across a dark valley, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "tactical flashlight hard case 21700 battery holster lanyard",
+          "flux_prompt": "Commercial product layout of the tactical flashlight resting inside a rugged foam-padded case with 5000mAh battery, nylon holster and spare O-rings, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/314728192039?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "314728192039"
+    },
+    {
+      "id": "reloj_009",
+      "categoria": "relojes",
+      "subcategoria": "Herramientas de Precisión EDC",
+      "nombre": "Multiherramienta Plegable de Titanio Grado 5 con 18 Funciones y Bloqueo",
+      "precio_aprox": "$95.00 USD",
+      "calificacion": "4.9/5",
+      "vendedor_confianza": "Vendedor Top-Rated Plus (99.5% positivo)",
+      "garantia_ebay": "Acero D2 Tratado Criogénicamente • Garantía Oficial eBay",
+      "ebay_query": "titanium multitool pliers 18 in 1 d2 steel replaceable wire cutters",
+      "gancho_viral": "La multiherramienta ultraligera de titanio que reemplaza toda una caja de herramientas en tu bolsillo.",
+      "historia": {
+        "gancho": "¿Por qué cargar con una caja de herramientas pesada cuando puedes llevar 18 herramientas de precisión forjadas en titanio y acero D2 en un dispositivo que cabe en la palma de tu mano?",
+        "ingenieria": "Sus mangos de titanio grado 5 reducen el peso a casi la mitad sin perder resistencia. Incorpora alicates de punta de aguja con cortadores de alambre de carburo de tungsteno reemplazables, hoja de navaja en acero D2 ultra afilada y sistema de bloqueo de seguridad en todas las herramientas.",
+        "antifraude": "Cuidado con las copias baratas de acero blando que se doblan al primer esfuerzo. Esta versión auténtica en eBay cuenta con garantía de devolución completa y vendedor Top-Rated Plus con miles de clientes satisfechos.",
+        "cta": "Te dejamos el link directo con precio de oferta oficial en el primer comentario fijado. ¡La compañera indispensable para tu día a día!"
+      },
+      "escenas_visuales": [
+        {
+          "tipo": "macro_dial",
+          "query": "titanium multitool open pliers tungsten carbide cutters macro studio",
+          "flux_prompt": "Industrial studio photograph of an open titanium multitool, needle-nose pliers deployed, sharp replaceable tungsten wire cutters, stonewashed titanium handles, 8k"
+        },
+        {
+          "tipo": "mecanismo_rotor",
+          "query": "sharp d2 steel knife blade slicing rope wood shavings macro",
+          "flux_prompt": "Macro action photograph of the multitool D2 steel drop point blade cleanly slicing through tough nautical braided rope, razor sharp edge, 8k"
+        },
+        {
+          "tipo": "wrist_lifestyle",
+          "query": "man using multitool repairing offroad 4x4 overland vehicle outdoors",
+          "flux_prompt": "Overland adventure lifestyle photograph of a person using the multitool pliers under the hood of a 4x4 expedition truck in rugged wilderness, 8k"
+        },
+        {
+          "tipo": "packaging_box",
+          "query": "edc multitool molded kydex sheath bit kit presentation gift box",
+          "flux_prompt": "Commercial presentation packaging of the multitool alongside custom molded Kydex belt sheath and 10-piece screwdriver bit kit, 8k"
+        }
+      ],
+      "link_afiliado": "https://www.ebay.com/itm/166182930192?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253&customid=curiobot&toolid=10001&mkevt=1",
+      "ebay_item_id": "166182930192"
+    }
+  ]
+}

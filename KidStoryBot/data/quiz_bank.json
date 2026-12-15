@@ -1,0 +1,681 @@
+{
+  "version": "1.0",
+  "descripcion": "Banco de Preguntas y Desafíos Virales para CurioBot Quiz Shorts",
+  "preguntas": [
+    {
+      "id": "quiz_001",
+      "categoria": "Misterios Arqueológicos",
+      "pregunta": "¿Qué antigua civilización construyó la enigmática ciudad de Göbekli Tepe hace más de 11.000 años?",
+      "opciones": [
+        "Cazadores-recolectores desconocidos",
+        "Los antiguos egipcios",
+        "Los sumerios de Mesopotamia",
+        "El Imperio Romano"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Göbekli Tepe fue esculpido antes de la invención de la agricultura y la rueda por cazadores-recolectores cuya identidad sigue siendo un absoluto enigma.",
+      "visual_query": "Gobekli Tepe stone pillars Turkey ancient ruins",
+      "flux_prompt": "Authentic archaeological documentary photograph of Gobekli Tepe ancient megalithic stone pillars with carved animals, desert excavation site, dramatic golden hour lighting, sharp focus 8k"
+    },
+    {
+      "id": "quiz_002",
+      "categoria": "Ciencia y Astronomía",
+      "pregunta": "¿Cuál es el objeto con el campo magnético más poderoso y destructor descubierto en el universo?",
+      "opciones": [
+        "Un Magnetar",
+        "El Sol",
+        "Júpiter",
+        "Una Estrella Enana Blanca"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Un Magnetar posee un campo magnético mil billones de veces más fuerte que el de la Tierra, capaz de disolver la estructura atómica de cualquier materia a miles de kilómetros.",
+      "visual_query": "neutron star magnetar space cosmic magnetic field",
+      "flux_prompt": "Cinematic documentary visualization of a hyper-magnetic magnetar neutron star, intense electric blue and violet magnetic field lines warping space time, deep cosmic background, 8k render"
+    },
+    {
+      "id": "quiz_003",
+      "categoria": "Secretos de la Tierra",
+      "pregunta": "¿Qué porcentaje del fondo oceánico de nuestro propio planeta sigue totalmente inexplorado por la humanidad?",
+      "opciones": [
+        "Más del 80%",
+        "Alrededor del 40%",
+        "Menos del 15%",
+        "Aproximadamente el 50%"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Conocemos mejor la superficie de Marte y de la Luna que el fondo de nuestros propios océanos: más del 80% permanece en oscuridad total y sin cartografiar.",
+      "visual_query": "deep ocean abyss trench submarine underwater exploration",
+      "flux_prompt": "National Geographic documentary photograph of a deep sea exploration submarine diving into the pitch black Mariana Trench, powerful halogen beam illuminating underwater abyss, 8k resolution"
+    },
+    {
+      "id": "quiz_004",
+      "categoria": "Naturaleza Extrema",
+      "pregunta": "¿Qué colosal serpiente prehistórica de 14 metros de largo cazaba cocodrilos en las selvas de Sudamérica?",
+      "opciones": [
+        "Titanoboa",
+        "Megalodón",
+        "Pitón Reticulada",
+        "Anakonda Gigante"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Titanoboa cerrejonensis pesaba más de una tonelada y gobernó los pantanos del Paleoceno 60 millones de años atrás.",
+      "visual_query": "prehistoric giant snake fossil swamp rainforest",
+      "flux_prompt": "Photorealistic scientific documentary illustration of a colossal 14-meter Titanoboa resting by a prehistoric muddy tropical river, murky jungle vegetation, cinematic atmospheric lighting, 8k"
+    },
+    {
+      "id": "quiz_005",
+      "categoria": "Fenómenos Inexplicables",
+      "pregunta": "¿En qué lugar del mundo caen relámpagos casi continuos hasta 300 noches al año?",
+      "opciones": [
+        "El Relámpago del Catatumbo",
+        "El Triángulo de las Bermudas",
+        "El Cañón del Colorado",
+        "El Desierto de Atacama"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El Lago de Maracaibo en Venezuela ostenta el récord Guinness del Relámpago del Catatumbo, con hasta 250 descargas eléctricas por kilómetro cuadrado al año.",
+      "visual_query": "Catatumbo lightning night thunderstorm lake Venezuela",
+      "flux_prompt": "Long exposure dramatic documentary photograph of multiple purple and electric blue lightning bolts striking Lake Maracaibo Catatumbo at night, thunderstorm clouds, water reflections, sharp 8k"
+    },
+    {
+      "id": "quiz_006",
+      "categoria": "Secretos y Misterios",
+      "pregunta": "¿Qué famoso artefacto de bronce de 2.000 años de antigüedad es considerado la primera computadora analógica del mundo?",
+      "opciones": [
+        "El Mecanismo de Anticitera",
+        "El Disco de Festo",
+        "El Astrolabio de Alejandría",
+        "La Piedra de Rosetta"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El Mecanismo de Anticitera, hallado en un naufragio en Grecia, usaba más de 30 engranajes de bronce para predecir eclipses y posiciones astronómicas con siglos de adelanto.",
+      "visual_query": "Antikythera mechanism gears ancient Greece shipwreck",
+      "flux_prompt": "Museum archival documentary photograph of the ancient bronze Antikythera mechanism with calcified bronze gears and ancient Greek inscriptions, dramatic studio lighting, 8k macro"
+    },
+    {
+      "id": "quiz_007",
+      "categoria": "Animales Asombrosos",
+      "pregunta": "¿Qué animal marino posee tres corazones, sangre azul basada en cobre y neuronas en cada uno de sus tentáculos?",
+      "opciones": [
+        "El Pulpo",
+        "El Calamar Gigante",
+        "La Medusa Melena de León",
+        "El Cangrejo Herradura"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Los pulpos tienen dos tercios de sus neuronas en sus tentáculos, permitiéndoles resolver problemas complejos y alterar su textura y camuflaje en milisegundos.",
+      "visual_query": "octopus underwater camouflage coral reef ocean",
+      "flux_prompt": "Close-up authentic wildlife photograph of a deep sea octopus changing skin texture on a coral reef, intelligent glowing eye, sharp focus, 8k macro underwater photography"
+    },
+    {
+      "id": "quiz_008",
+      "categoria": "Lugares Prohibidos",
+      "pregunta": "¿Cuál es el lugar habitado más inaccesible y solitario de todo el planeta Tierra?",
+      "opciones": [
+        "Tristán de Acuña",
+        "Isla de Pascua",
+        "Svalbard",
+        "Las Islas Malvinas"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Tristán de Acuña está a más de 2.400 kilómetros de la costa habitada más cercana en Sudáfrica, sin aeropuerto y accesible solo tras una semana en barco por mares turbulentos.",
+      "visual_query": "Tristan da Cunha island remote volcanic Atlantic ocean",
+      "flux_prompt": "Aerial documentary shot of Tristan da Cunha isolated volcanic island peak rising from rough stormy Atlantic ocean waves, mist and dramatic clouds, sharp photorealistic 8k"
+    },
+    {
+      "id": "quiz_009",
+      "categoria": "Ciencia Extrema",
+      "pregunta": "¿A qué temperatura se encuentra el llamado Cero Absoluto, donde todo movimiento atómico se detiene por completo?",
+      "opciones": [
+        "-273.15 °C",
+        "-150.00 °C",
+        "-500.00 °C",
+        "-100.00 °C"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "A -273.15 grados Celsius (cero Kelvin), la entropía alcanza su valor mínimo y las leyes de la física clásica dan paso a extraños fenómenos cuánticos.",
+      "visual_query": "quantum cryogenics absolute zero frozen physics laboratory",
+      "flux_prompt": "Cinematic documentary photograph inside a state-of-the-art cryogenic physics laboratory, ultra cold quantum dilution refrigerator glowing with frost, laser optics, high-tech 8k"
+    },
+    {
+      "id": "quiz_010",
+      "categoria": "Misterios Arqueológicos",
+      "pregunta": "¿Qué colosales figuras talladas en el suelo del desierto solo pueden apreciarse en su totalidad desde el aire?",
+      "opciones": [
+        "Las Líneas de Nazca",
+        "Los Gigantes de Mont’e Prama",
+        "Los Geoglifos de Carnac",
+        "El Círculo de Avebury"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Las Líneas de Nazca en el desierto peruano fueron trazadas hace más de 2.000 años y representan animales colosales de hasta 300 metros cuyo propósito exacto sigue sin resolverse.",
+      "visual_query": "Nazca lines desert Peru aerial view hummingbird",
+      "flux_prompt": "Aerial authentic documentary photograph of the Nazca lines hummingbird geoglyph etched into the reddish arid Peruvian desert plateau, morning sunlight casting subtle shadows, 8k"
+    },
+    {
+      "id": "quiz_011",
+      "categoria": "Secretos de la Tierra",
+      "pregunta": "¿Qué cueva mexicana subterránea alberga los cristales de yeso naturales más grandes jamás hallados en el planeta?",
+      "opciones": [
+        "La Cueva de los Cristales de Naica",
+        "La Cueva de Son Doong",
+        "La Gruta de Fingal",
+        "La Cueva de Postojna"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "A 300 metros bajo tierra en Naica, vigas de cristal de hasta 12 metros de largo crecieron a temperaturas de 58 °C y 99% de humedad, un entorno mortal para los exploradores.",
+      "visual_query": "Naica crystal cave giant gypsum crystals subterranean",
+      "flux_prompt": "National Geographic documentary photograph of an explorer in an orange protective suit standing among colossal luminous gypsum crystals inside the Cave of the Crystals Naica, 8k"
+    },
+    {
+      "id": "quiz_012",
+      "categoria": "Animales Asombrosos",
+      "pregunta": "¿Qué vertebrado ostenta el récord de la criatura más longeva del mundo, capaz de vivir más de 400 años?",
+      "opciones": [
+        "El Tiburón de Groenlandia",
+        "La Tortuga Gigante de Galápagos",
+        "La Ballena de Groenlandia",
+        "El Celacanto"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El tiburón de Groenlandia nada a paso lento en las gélidas aguas del Ártico y alcanza la madurez sexual recién a los 150 años.",
+      "visual_query": "Greenland shark Arctic deep icy ocean swimming",
+      "flux_prompt": "Authentic underwater documentary photography of a massive ancient Greenland shark swimming through icy Arctic turquoise water, scarred textured skin, ethereal ambient lighting, 8k"
+    },
+    {
+      "id": "quiz_013",
+      "categoria": "Ciencia y Astronomía",
+      "pregunta": "¿Qué es el Punto Nemo en el Océano Pacífico?",
+      "opciones": [
+        "El lugar más alejado de cualquier tierra firme",
+        "La fosa marina más profunda",
+        "Un volcán submarino activo",
+        "El origen de las mareas"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El Punto Nemo es el polo de inaccesibilidad oceánico; los seres humanos más cercanos a menudo son los astronautas a bordo de la Estación Espacial Internacional a 400 km de altura.",
+      "visual_query": "ocean point nemo isolated open sea calm blue endless",
+      "flux_prompt": "Dramatic aerial view of the endless open Pacific Ocean at Point Nemo, deep blue calm water extending to the curved horizon, dramatic sunset sky, solitary vastness, photorealistic 8k"
+    },
+    {
+      "id": "quiz_014",
+      "categoria": "Misterios de la Historia",
+      "pregunta": "¿Qué manuscrito medieval del siglo XV está escrito en un idioma desconocido que ningún criptógrafo del mundo ha podido descifrar?",
+      "opciones": [
+        "El Manuscrito Voynich",
+        "El Códice Rohonc",
+        "El Códice Gigas",
+        "El Papiro de Turín"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El Manuscrito Voynich contiene cientos de páginas con plantas fantásticas, diagramas celestes y un texto indescifrable que ha derrotado incluso a supercomputadoras de inteligencia artificial.",
+      "visual_query": "Voynich manuscript ancient book cipher parchment drawings",
+      "flux_prompt": "Archival macro photograph of the open Voynich manuscript, showing bizarre botanical illustrations and undeciphered handwritten calligraphy on aged vellum parchment, dramatic lighting, 8k"
+    },
+    {
+      "id": "quiz_015",
+      "categoria": "Naturaleza Extrema",
+      "pregunta": "¿Qué volcán de Indonesia es célebre en todo el mundo por expulsar fascinante lava y fuego de color azul eléctrico brillante?",
+      "opciones": [
+        "El Volcán Kawah Ijen",
+        "El Monte Krakatoa",
+        "El Monte Tambora",
+        "El Monte Vesubio"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "En el cráter de Kawah Ijen, gases sulfúricos a altísima presión emergen a más de 600 °C y entran en combustión al contacto con el aire, tiñendo la noche de azul cobalto.",
+      "visual_query": "Kawah Ijen electric blue fire volcano sulfur night",
+      "flux_prompt": "Spectacular nighttime documentary photograph of glowing electric-blue liquid sulfur flames pouring down the dark rocky slopes of Kawah Ijen volcano, sulfur fumes, sharp 8k"
+    },
+    {
+      "id": "quiz_016",
+      "categoria": "Ciencia y Universo",
+      "pregunta": "¿Cuánto tiempo tarda la luz del Sol en viajar a través del vacío espacial y llegar a la superficie terrestre?",
+      "opciones": [
+        "Aproximadamente 8 minutos y 20 segundos",
+        "Instantáneamente en 0 segundos",
+        "Exactamente 1 hora",
+        "Alrededor de 24 horas"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Viajando a casi 300.000 kilómetros por segundo, los fotones solares tardan unos 500 segundos en recorrer los 150 millones de kilómetros hasta la Tierra.",
+      "visual_query": "sun sunlight space earth orbit solar rays cosmos",
+      "flux_prompt": "Cinematic documentary view from low Earth orbit, blinding golden solar rays bursting over the blue curved horizon of the Earth atmosphere, cosmic space background, photorealistic 8k"
+    },
+    {
+      "id": "quiz_017",
+      "categoria": "Misterios Arqueológicos",
+      "pregunta": "¿Cuántas colosales estatuas monolíticas conocidas como Moái fueron talladas por los Rapa Nui en la Isla de Pascua?",
+      "opciones": [
+        "Cerca de 1.000 estatuas",
+        "Exactamente 50 estatuas",
+        "Menos de 200 estatuas",
+        "Más de 10.000 estatuas"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Existen cerca de 900 estatuas Moái repartidas por la isla, muchas de las cuales poseen enormes cuerpos completos enterrados bajo toneladas de sedimentos volcánicos.",
+      "visual_query": "Easter Island Moai statues Rapa Nui volcanic stone",
+      "flux_prompt": "Dramatic documentary photograph of the giant stone Moai statues of Easter Island Rapa Nui standing on green grassy volcanic slopes against a brooding ocean sky, 8k photography"
+    },
+    {
+      "id": "quiz_018",
+      "categoria": "Secretos Ocultos",
+      "pregunta": "¿Cuál es la perforación artificial más profunda jamás excavada por el ser humano hacia el interior de la Tierra?",
+      "opciones": [
+        "El Pozo Superprofundo de Kola",
+        "La Mina de Diamantes Mir",
+        "El Pozo de TauTona",
+        "El Cañón de Bingham"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El Pozo de Kola en Rusia alcanzó los 12.262 metros de profundidad en 1989, donde las temperaturas superaron los 180 °C y obligaron a sellar el proyecto con una pesada tapa de metal.",
+      "visual_query": "Kola superdeep borehole Arctic abandoned drilling rig",
+      "flux_prompt": "Archival documentary photo of the rusted heavy steel cap sealing the Kola Superdeep Borehole 12262 meters deep in the desolate Arctic tundra, Soviet industrial remnants, sharp 8k"
+    },
+    {
+      "id": "quiz_019",
+      "categoria": "Animales Asombrosos",
+      "pregunta": "¿Qué diminuta criatura marina de menos de un milímetro es capaz de sobrevivir al vacío del espacio y a la radiación cósmica?",
+      "opciones": [
+        "El Tardígrado (Oso de agua)",
+        "El Krill Antártico",
+        "La Pulga de Agua",
+        "El Rotífero"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Los tardígrados entran en un estado de criptobiosis donde expulsan el 99% de su agua corporal y pueden resistir temperaturas desde -200 °C hasta el vacío cósmico.",
+      "visual_query": "tardigrade water bear scanning electron microscope microscopic",
+      "flux_prompt": "Scanning electron microscope high-resolution 3D photograph of a tardigrade water bear walking on green moss, microscopic details, scientific documentary macro lighting, 8k"
+    },
+    {
+      "id": "quiz_020",
+      "categoria": "Fenómenos Geológicos",
+      "pregunta": "¿Qué extraño lago africano tiene niveles de sal y pH tan extremos que calcifica y preserva casi como estatuas a los animales que perecen en sus aguas?",
+      "opciones": [
+        "El Lago Natrón",
+        "El Lago Victoria",
+        "El Lago Tanganica",
+        "El Lago Turkana"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El Lago Natrón en Tanzania tiene aguas cargadas de carbonato de sodio proveniente del volcán Ol Doinyo Lengai, preservando con aspecto pétreo a las aves que caen en él.",
+      "visual_query": "Lake Natron Tanzania red water calcified mineral crust",
+      "flux_prompt": "National Geographic aerial landscape photograph of Lake Natron Tanzania, striking crimson blood-red mineral waters patterned with white salt crusts, flamingos flying above, 8k"
+    },
+    {
+      "id": "quiz_021",
+      "categoria": "Misterios Arqueológicos",
+      "pregunta": "¿Qué famosa estructura megalítica británica está alineada con precisión milimétrica al solsticio de verano?",
+      "opciones": [
+        "Stonehenge",
+        "Newgrange",
+        "Avebury",
+        "Los Menhires de Carnac"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Stonehenge fue erigido hace más de 4.500 años con piedras azules traídas desde más de 200 kilómetros de distancia.",
+      "visual_query": "Stonehenge sunrise solstice megalith ancient England",
+      "flux_prompt": "Atmospheric documentary photograph of Stonehenge megalith stone circle at dawn, golden sunrise beams piercing through the stones, morning dew, 8k photography"
+    },
+    {
+      "id": "quiz_022",
+      "categoria": "Ciencia y Astronomía",
+      "pregunta": "¿Qué planeta de nuestro Sistema Solar posee vientos supersónicos de más de 2.000 kilómetros por hora?",
+      "opciones": [
+        "Neptuno",
+        "Júpiter",
+        "Venus",
+        "Urano"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "A pesar de ser el gigante de hielo más lejano del Sol, Neptuno desata los vientos más feroces y destructores de todo el Sistema Solar.",
+      "visual_query": "Neptune planet space dark blue atmosphere storm",
+      "flux_prompt": "Photorealistic cinematic space view of planet Neptune, vibrant azure blue clouds with high-speed white storm streaks, dramatic ring shadow, deep cosmos background, 8k"
+    },
+    {
+      "id": "quiz_023",
+      "categoria": "Criaturas Prehistóricas",
+      "pregunta": "¿Qué temible tiburón prehistórico de 18 metros de longitud poseía dientes del tamaño de una mano humana?",
+      "opciones": [
+        "Megalodón",
+        "Livyatan",
+        "Mosasaurus",
+        "Dunkleosteus"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Otodus megalodon tenía una fuerza de mordida de casi 20 toneladas, suficiente para triturar los huesos de grandes ballenas prehistóricas.",
+      "visual_query": "Megalodon giant prehistoric shark ocean fossil tooth",
+      "flux_prompt": "Scientific photorealistic illustration of a colossal Megalodon shark swimming through prehistoric turquoise ocean depths, massive serrated teeth visible, sunlight rays, 8k"
+    },
+    {
+      "id": "quiz_024",
+      "categoria": "Secretos de la Tierra",
+      "pregunta": "¿Qué desierto es el lugar no polar más árido del planeta, donde existen zonas donde nunca se ha registrado lluvia?",
+      "opciones": [
+        "El Desierto de Atacama",
+        "El Desierto del Sahara",
+        "El Desierto de Gobi",
+        "El Valle de la Muerte"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El Desierto de Atacama en Chile es tan seco y hostil que la NASA lo utiliza para probar vehículos y sensores destinados a explorar Marte.",
+      "visual_query": "Atacama desert salt flat Valle de la Luna landscape",
+      "flux_prompt": "National Geographic landscape photograph of the Atacama desert Valle de la Luna, extreme arid red rock formations and dry white salt crusts, crystal clear blue sky, sharp 8k"
+    },
+    {
+      "id": "quiz_025",
+      "categoria": "Animales Asombrosos",
+      "pregunta": "¿Qué diminuta medusa marina es biológicamente inmortal gracias a su capacidad de revertir su envejecimiento celular?",
+      "opciones": [
+        "Turritopsis dohrnii",
+        "Avispa de Mar",
+        "Carabela Portuguesa",
+        "Medusa Luna"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Turritopsis dohrnii puede regresar de su estado adulto al estado de pólipo juvenil cuando sufre estrés o daño, reiniciando su ciclo biológico indefinidamente.",
+      "visual_query": "immortal jellyfish Turritopsis dohrnii underwater glowing",
+      "flux_prompt": "Macro underwater photograph of the tiny translucent Turritopsis dohrnii immortal jellyfish floating in deep blue water, delicate red bell visible, glowing bioluminescent rim, 8k"
+    },
+    {
+      "id": "quiz_026",
+      "categoria": "Secretos y Misterios",
+      "pregunta": "¿En qué remota isla del Ártico se encuentra la Bóveda del Fin del Mundo con millones de semillas protegidas?",
+      "opciones": [
+        "Svalbard (Noruega)",
+        "Groenlandia",
+        "Islandia",
+        "Nueva Zembla"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Excavada a 120 metros dentro de una montaña congelada en el permafrost, la Bóveda Global de Semillas de Svalbard resguarda la biodiversidad agrícola mundial ante cualquier catástrofe.",
+      "visual_query": "Svalbard global seed vault entrance snowy mountain Arctic",
+      "flux_prompt": "Documentary photograph of the angular concrete entrance of the Svalbard Global Seed Vault glowing with turquoise light in the snowy Arctic mountain wilderness at twilight, 8k"
+    },
+    {
+      "id": "quiz_027",
+      "categoria": "Ciencia Extrema",
+      "pregunta": "¿Qué colosal acelerador de partículas subterráneo de 27 kilómetros recrea las condiciones iniciales del Big Bang?",
+      "opciones": [
+        "El Gran Colisionador de Hadrones (LHC)",
+        "Tevatron",
+        "Fermilab",
+        "SLAC"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Ubicado a 100 metros bajo la frontera franco-suiza, el Gran Colisionador de Hadrones del CERN hace chocar protones casi a la velocidad de la luz y descubrió el Bosón de Higgs.",
+      "visual_query": "CERN Large Hadron Collider particle accelerator tunnel technology",
+      "flux_prompt": "Cinematic documentary photograph inside the circular tunnel of the CERN Large Hadron Collider, blue cryogenic magnets curving into the distance, high-tech research facility, 8k"
+    },
+    {
+      "id": "quiz_028",
+      "categoria": "Lugares Misteriosos",
+      "pregunta": "¿Qué enorme cráter ardiente en el desierto de Turkmenistán lleva más de 50 años ardiendo ininterrumpidamente?",
+      "opciones": [
+        "Las Puertas del Infierno (Darvaza)",
+        "El Cráter de Batagaika",
+        "El Pozo de Caldera",
+        "El Cráter de Chicxulub"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "En 1971, geólogos soviéticos prendieron fuego a una bolsa de gas metano subterránea pensando que se extinguiría en días, pero el cráter de 70 metros sigue rugiendo con fuego hasta hoy.",
+      "visual_query": "Darvaza gas crater door to hell fire burning night Turkmenistan",
+      "flux_prompt": "Nighttime wide documentary shot of the burning Darvaza gas crater Gates of Hell in the Karakum desert, roaring orange flames illuminating dark sands under a starry sky, 8k"
+    },
+    {
+      "id": "quiz_029",
+      "categoria": "Animales Asombrosos",
+      "pregunta": "¿Qué criatura marina posee la mordida más rápida del reino animal, impactando a la velocidad de una bala calibre 22?",
+      "opciones": [
+        "El Camarón Mantis",
+        "El Tiburón Toro",
+        "La Piraña Roja",
+        "La Anguila Eléctrica"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El camarón mantis golpea con una aceleración de 10.000 veces la gravedad, generando burbujas de cavitación que alcanzan temperaturas casi tan calientes como la superficie del Sol.",
+      "visual_query": "mantis shrimp colorful underwater punch coral reef",
+      "flux_prompt": "Macro wildlife photography of a peacock mantis shrimp on a tropical coral reef, vibrant rainbow colored shell and complex compound eyes, striking ready posture, sharp focus 8k"
+    },
+    {
+      "id": "quiz_030",
+      "categoria": "Ciencia y Universo",
+      "pregunta": "¿Cuál es la distancia aproximada a la que se encuentra la estrella más cercana a nuestro Sol, Próxima Centauri?",
+      "opciones": [
+        "4.2 años luz",
+        "1 año luz",
+        "100 años luz",
+        "50.000 kilómetros"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Incluso viajando a la velocidad de la nave Voyager 1 (más de 60.000 km/h), la humanidad tardaría unos 70.000 años en alcanzar Próxima Centauri.",
+      "visual_query": "Proxima Centauri red dwarf star space deep cosmos alpha centauri",
+      "flux_prompt": "Cinematic space documentary visual of the red dwarf star Proxima Centauri with an exoplanet orbiting nearby, glowing red atmosphere, deep star field background, photorealistic 8k"
+    },
+    {
+      "id": "quiz_031",
+      "categoria": "Misterios de la Historia",
+      "pregunta": "¿Qué legendaria biblioteca de la antigüedad albergaba el mayor conocimiento del mundo helenístico antes de su trágica desaparición?",
+      "opciones": [
+        "La Biblioteca de Alejandría",
+        "La Biblioteca de Pérgamo",
+        "La Biblioteca de Celso",
+        "La Casa de la Sabiduría"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "La Real Biblioteca de Alejandría en Egipto llegó a reunir más de 400.000 rollos de papiro que contenían siglos de matemáticas, ciencia y filosofía.",
+      "visual_query": "ancient library of Alexandria scrolls pillars grand hall Egypt",
+      "flux_prompt": "Historical architectural recreation documentary still of the Great Library of Alexandria, massive stone colonnades, thousands of papyrus scrolls in cedar niches, sunbeams, 8k"
+    },
+    {
+      "id": "quiz_032",
+      "categoria": "Secretos Ocultos",
+      "pregunta": "¿Qué famoso submarino de exploración tripulado descendió por primera vez al fondo de la Fosa de las Marianas en 1960?",
+      "opciones": [
+        "El Batiscafo Trieste",
+        "El Alvin",
+        "El Nautile",
+        "El Shinkai 6500"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Don Walsh y Jacques Piccard soportaron más de 1.000 atmósferas de presión en el Batiscafo Trieste, alcanzando los 10.916 metros en el Abismo de Challenger.",
+      "visual_query": "Trieste bathyscaphe Mariana Trench exploration submarine deep sea",
+      "flux_prompt": "Historical restored documentary photograph of the Trieste bathyscaphe submarine in ocean waters before descending into the Mariana Trench, naval crew on deck, 35mm film grain, 8k"
+    },
+    {
+      "id": "quiz_033",
+      "categoria": "Fenómenos Inexplicables",
+      "pregunta": "¿En qué lugar del mundo las rocas se desplazan solas sobre el suelo arcilloso dejando largos surcos sin intervención humana?",
+      "opciones": [
+        "Racetrack Playa (Valle de la Muerte)",
+        "El Salar de Uyuni",
+        "El Desierto de Sonora",
+        "El Badwater Basin"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "En Racetrack Playa, finísimas placas de hielo impulsadas por vientos helados empujan rocas de más de 300 kilos sobre el barro resbaladizo, un misterio que desconcertó a la ciencia por décadas.",
+      "visual_query": "Racetrack Playa sailing stones Death Valley desert track",
+      "flux_prompt": "National Geographic landscape photograph of a heavy dolomite sailing stone on the cracked dry mud surface of Racetrack Playa Death Valley, showing its long curved track trail, 8k"
+    },
+    {
+      "id": "quiz_034",
+      "categoria": "Ciencia y Astronomía",
+      "pregunta": "¿Qué luna helada de Júpiter posee un gigantesco océano subterráneo líquido que contiene el doble de agua que todos los océanos de la Tierra juntos?",
+      "opciones": [
+        "Europa",
+        "Ganimedes",
+        "Ío",
+        "Calisto"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Bajo una corteza de hielo de 20 km de grosor, la luna Europa esconde un océano global caliente por mareas gravitacionales, uno de los candidatos más prometedores para albergar vida extraterrestre.",
+      "visual_query": "Europa moon Jupiter ice cracked surface ocean space",
+      "flux_prompt": "Photorealistic space visualization of Jupiter icy moon Europa, showing reddish fractures and linear ridges on its white frozen crust, massive banded Jupiter looming in the background, 8k"
+    },
+    {
+      "id": "quiz_035",
+      "categoria": "Naturaleza Extrema",
+      "pregunta": "¿Qué árbol en las montañas de California es considerado uno de los seres vivos individuales más antiguos de la Tierra, con más de 4.800 años?",
+      "opciones": [
+        "Matusalén (Pino longevo)",
+        "El General Sherman",
+        "El Árbol del Tule",
+        "El Castaño de los Cien Caballos"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El pino bristlecone Matusalén ya germinaba antes de que se construyeran las pirámides de Egipto y su ubicación exacta se mantiene en estricto secreto para protegerlo.",
+      "visual_query": "ancient bristlecone pine tree Methuselah California twisted wood",
+      "flux_prompt": "Documentary photograph of an ancient gnarled bristlecone pine tree high in the White Mountains of California, twisted weathered golden wood, starry Milky Way night sky, sharp 8k"
+    },
+    {
+      "id": "quiz_036",
+      "categoria": "Animales Asombrosos",
+      "pregunta": "¿Qué pez abisal de las profundidades marinas posee una cabeza completamente transparente con ojos tubulares que rotan dentro de su cráneo?",
+      "opciones": [
+        "El Pez Duende (Macropinna microstoma)",
+        "El Rape Abisal",
+        "El Pez Víbora",
+        "El Pez Dragón Negro"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Macropinna microstoma vive a más de 600 metros de profundidad; sus dos cúpulas verdes brillantes son sus verdaderos ojos sensibles a la bioluminiscencia.",
+      "visual_query": "barreleye fish transparent head deep ocean Macropinna microstoma",
+      "flux_prompt": "High-resolution deep sea underwater documentary photograph of a Barreleye fish Macropinna microstoma, glowing green tubular eyes clearly visible inside its transparent fluid-filled dome, 8k"
+    },
+    {
+      "id": "quiz_037",
+      "categoria": "Secretos y Misterios",
+      "pregunta": "¿Qué milagroso río amazónico en Perú alcanza temperaturas de casi 100 °C, hirviendo a cualquier pequeño animal que caiga en él?",
+      "opciones": [
+        "El Río Shanay-Timpishka",
+        "El Río Negro",
+        "El Río Marañón",
+        "El Río Ucayali"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Shanay-Timpishka fluye durante más de 6 kilómetros con aguas que superan los 90 °C, calentadas por sistemas geotérmicos profundos bajo la selva peruana.",
+      "visual_query": "boiling river Peru Amazon jungle steaming hot thermal water",
+      "flux_prompt": "National Geographic documentary photograph of the Boiling River Shanay-Timpishka in the lush Peruvian Amazon, thick thermal steam rising from clear turquoise boiling rapids, 8k"
+    },
+    {
+      "id": "quiz_038",
+      "categoria": "Ciencia y Universo",
+      "pregunta": "¿Cómo se denomina la famosa frontera alrededor de un agujero negro de la cual nada, ni siquiera la luz, puede escapar jamás?",
+      "opciones": [
+        "El Horizonte de Sucesos",
+        "La Singularidad",
+        "La Esfera de Fotones",
+        "La Ergosfera"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El Horizonte de Sucesos marca el punto de no retorno gravitacional; cruzarlo significa que todas las trayectorias espaciotemporales conducen inevitablemente hacia la singularidad central.",
+      "visual_query": "black hole event horizon accretion disk gravitational lensing",
+      "flux_prompt": "Astrophysical scientific simulation of a supermassive black hole with a glowing golden accretion disk, extreme gravitational light bending around the black event horizon, 8k render"
+    },
+    {
+      "id": "quiz_039",
+      "categoria": "Misterios Arqueológicos",
+      "pregunta": "¿Qué ejército subterráneo de más de 8.000 soldados de terracota a tamaño real fue descubierto accidentalmente por campesinos en China en 1974?",
+      "opciones": [
+        "Los Guerreros de Terracota de Xi’an",
+        "La Guardia de Dunhuang",
+        "Los Soldados de Luoyang",
+        "La Legión de Han"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "Construido para proteger la tumba del primer emperador Qin Shi Huang, cada uno de los 8.000 guerreros tiene rasgos faciales, peinados y armaduras completamente únicos.",
+      "visual_query": "Terracotta Army Xian China warriors clay statues excavation",
+      "flux_prompt": "Museum archival documentary photograph of the Terracotta Army soldiers standing in rows inside the excavation pit in Xian China, authentic clay textures and ancient armor, 8k"
+    },
+    {
+      "id": "quiz_040",
+      "categoria": "Animales Extintos",
+      "pregunta": "¿Qué icónico marsupial carnívoro rayado, conocido como el Lobo de Tasmania, se extinguió oficialmente en cautiverio en 1936?",
+      "opciones": [
+        "El Tilacino",
+        "El León Marsupial",
+        "El Diprotoodón",
+        "El Demonio de Tasmania"
+      ],
+      "indice_correcto": 0,
+      "explicacion": "El último ejemplar conocido de tilacino llamado Benjamin murió en el zoológico de Hobart en 1936, aunque existen cientos de supuestos avistamientos no confirmados en los densos bosques australianos.",
+      "visual_query": "Thylacine Tasmanian tiger archival photograph wildlife",
+      "flux_prompt": "Authentic historical restored documentary photograph of a Tasmanian Tiger Thylacine standing in natural bushland, striped lower back, authentic biology, 35mm archival film still, 8k"
+    },
+    {
+      "categoria": "Animales Asombrosos",
+      "pregunta": "¿Qué animal posee un veneno tan potente que una sola gota podría matar a 26 humanos adultos?",
+      "opciones": [
+        "La serpiente taipán",
+        "La rana dardo dorada",
+        "El pulpo de anillos azules",
+        "El caracol cono"
+      ],
+      "indice_correcto": 1,
+      "explicacion": "La rana dardo dorada (Phyllobates terribilis) secreta batracotoxina a través de su piel, suficiente para causar la muerte instantánea por paro cardíaco.",
+      "visual_query": "bright yellow poison dart frog",
+      "flux_prompt": "Cinematic macro documentary photograph of a vibrant neon yellow poison dart frog sitting on a dark green rainforest leaf, wet skin reflecting light, highly detailed 8k resolution, National Geographic style.",
+      "id": "quiz_ai_1789927143_01"
+    },
+    {
+      "categoria": "Ciencia Extrema",
+      "pregunta": "¿Cuál es el punto más caliente conocido en el universo observable superando por mucho al Sol?",
+      "opciones": [
+        "El interior de una supernova",
+        "El núcleo de una estrella de neutrones",
+        "El Gran Colisionador de Hadrones",
+        "Un agujero negro supermasivo"
+      ],
+      "indice_correcto": 2,
+      "explicacion": "Durante experimentos en el Gran Colisionador de Hadrones (CERN), los científicos lograron recrear un plasma de quarks-gluones que alcanzó los 5.5 billones de grados Celsius.",
+      "visual_query": "particle accelerator glowing tunnel",
+      "flux_prompt": "Cinematic wide angle documentary photograph of the inner mechanics of the Large Hadron Collider with glowing blue laser beams and quantum particles colliding, dark futuristic laboratory background, 8k, photorealistic.",
+      "id": "quiz_ai_1789927143_02"
+    },
+    {
+      "categoria": "Misterios de la Tierra",
+      "pregunta": "¿Qué hay oculto bajo la gruesa capa de hielo de la Antártida que desafía toda lógica?",
+      "opciones": [
+        "Un volcán activo gigante",
+        "Un lago de agua líquida a 4km de profundidad",
+        "Una red de cañones más grande que el Gran Cañón",
+        "Restos de un meteorito colosal"
+      ],
+      "indice_correcto": 2,
+      "explicacion": "El sistema de cañones subglaciales de la Tierra de la Princesa Isabel es más extenso y profundo que el Gran Cañón de EE.UU., totalmente esculpido antes de que el hielo cubriera el continente.",
+      "visual_query": "Antarctica frozen landscape drone",
+      "flux_prompt": "Cinematic epic drone shot of massive endless Antarctic ice sheets glowing under a dramatic purple twilight sky, 8k resolution, National Geographic style documentary photography, highly detailed.",
+      "id": "quiz_ai_1789927143_03"
+    },
+    {
+      "categoria": "Enigmas Arqueológicos",
+      "pregunta": "¿Cómo lograron los constructores de Sacsayhuamán en Perú encajar piedras de 128 toneladas sin usar cemento?",
+      "opciones": [
+        "Fundiendo la roca con calor extremo",
+        "Tallándolas con precisión milimétrica en ángulo",
+        "Usando una savia de planta ácida",
+        "Mediante levitación acústica ancestral"
+      ],
+      "indice_correcto": 1,
+      "explicacion": "Las piedras poligonales están talladas con tanta precisión que es imposible pasar ni una hoja de papel entre ellas, soportando incluso terremotos devastadores.",
+      "visual_query": "Sacsayhuamán massive stone walls",
+      "flux_prompt": "Cinematic documentary photograph of the massive ancient Incan stone walls at Sacsayhuamán in Peru, massive megalithic polygonal blocks fitting perfectly together, dramatic sunlight casting deep shadows, 8k.",
+      "id": "quiz_ai_1789927143_04"
+    },
+    {
+      "categoria": "Ciencia Extrema",
+      "pregunta": "¿Qué le ocurriría instantáneamente a tu cuerpo si te vieras expuesto al vacío del espacio sin traje espacial?",
+      "opciones": [
+        "Te congelarías al instante",
+        "Tus pulmones explotarían de inmediato",
+        "Tu sangre comenzaría a hervir por la falta de presión",
+        "Perderías el conocimiento en 10 segundos"
+      ],
+      "indice_correcto": 3,
+      "explicacion": "Al no haber presión atmosférica, el oxígeno disuelto en la sangre se expande rápidamente, provocando desmayos por falta de oxígeno en segundos antes de asfixiarte.",
+      "visual_query": "astronaut in deep space",
+      "flux_prompt": "Cinematic high contrast photograph of a lone astronaut floating in the infinite dark void of deep space, distant glowing nebula and bright stars reflecting on the golden visor, photorealistic 8k.",
+      "id": "quiz_ai_1789927143_05"
+    }
+  ]
+}

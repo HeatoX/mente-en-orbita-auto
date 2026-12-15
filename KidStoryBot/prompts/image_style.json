@@ -1,0 +1,24 @@
+{
+  "style_prefix": "award-winning nature and science documentary photography, hyperrealistic 8k, cinematic dramatic lighting, sharp focus, real life photographic textures, intense authentic natural colors, 35mm film still, photojournalism, stunning realism, highly engaging cinematic composition, masterpiece, no logo, no watermark, no text, no words, no letters, no cartoon, no 3d render, no illustration, no drawing",
+  "negative_prompt": "cartoon, 3d render, illustration, drawing, painting, anime, cgi, doll, fake, pink tint, purple tint, magenta tint, oversaturated pink, monochrome pink, violet wash, blurry, deformed, ugly, bad anatomy, watermark, text, signature, letters, low quality",
+  "thumbnail_prefix": "YouTube documentary thumbnail, hyperrealistic, eye-catching, dramatic cinematic lighting, high contrast, intense mystery atmosphere, 8k documentary photography, sharp focus, no logo, no watermark",
+  "styles": {
+    "documental_8k": {
+      "suffix": "authentic National Geographic documentary photograph, razor sharp 8k, natural light, real world biology and physics, 35mm film grain",
+      "description": "Fotografía documental hiperrealista 8K estilo National Geographic"
+    },
+    "archivo_historico": {
+      "suffix": "authentic historical archival photograph, restored high resolution, vintage 35mm film, documentary still, realistic grain",
+      "description": "Fotografía histórica de archivo restaurada"
+    },
+    "macro_cientifico": {
+      "suffix": "extreme scientific macro photography, electron microscope detail, razor sharp focus, volumetric depth of field, stunning organic textures",
+      "description": "Fotografía macro de alta precisión científica"
+    },
+    "cosmico_astronomico": {
+      "suffix": "cinematic realistic deep space astrophysical render, NASA Hubble and James Webb aesthetic, cosmic gas, realistic gravitational lensing, 8k",
+      "description": "Astrofotografía y render astrofísico profundo"
+    }
+  },
+  "default_style": "documental_8k"
+}

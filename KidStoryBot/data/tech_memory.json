@@ -1,0 +1,172 @@
+{
+  "temas_usados": {
+    "CRISPR: Las Tijeras Moleculares que Reescriben la Vida": 1,
+    "Hacia la Superinteligencia (AGI): El Punto de No Retorno": 1,
+    "This Stock May Be the Best Artificial Intelligence (AI) and Quantum Computing Investment": 1,
+    "Neuralink y la Conexión Cerebro-Máquina": 1,
+    "Fusión Nuclear: El Sol Artificial en la Tierra": 1,
+    "Quandela Seeks South Korean Partners for Photonic Quantum Computing": 1,
+    "La Muerte de las Cámaras de Cine: Video Generativo": 1,
+    "Robotaxis y la Revolución del Transporte Autónomo": 1,
+    "From Prototype to National Security Capability: The New Federal Innovation Imperative": 1,
+    "Nvidia Blackwell y la Guerra del Silicio": 1,
+    "El Fin de las Pantallas: Gafas Holográficas Orion": 1,
+    "SpaceX Starship y la Era Multiplanetaria": 1,
+    "Three new research initiatives for artificial intelligence and quantum": 1,
+    "La Era de los Agentes Autónomos de IA": 1
+  },
+  "categorias_usadas": {
+    "ciencia_futuro": 3,
+    "ia_modelos": 4,
+    "noticias_adelantos": 4,
+    "robotica_gadgets": 3
+  },
+  "noticias_usadas": [
+    "Quantum computing could help US reduce reliance on China's rare earth supply chain, tech CEO says",
+    "This Stock May Be the Best Artificial Intelligence (AI) and Quantum Computing Investment",
+    "Quandela Seeks South Korean Partners for Photonic Quantum Computing",
+    "From Prototype to National Security Capability: The New Federal Innovation Imperative",
+    "Three new research initiatives for artificial intelligence and quantum"
+  ],
+  "videos_generados": [
+    {
+      "fecha": "2026-09-27 23:49:40",
+      "tema": "CRISPR: Las Tijeras Moleculares que Reescriben la Vida",
+      "titulo": "El Error de Código de 3.000 Millones de Letras Que la Ciencia Acaba de Hackear",
+      "categoria": "ciencia_futuro",
+      "tipo": "LARGO",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-27_LARGO_tech_crispr-las-tijeras-moleculares-que-"
+    },
+    {
+      "fecha": "2026-09-27 23:52:40",
+      "tema": "Hacia la Superinteligencia (AGI): El Punto de No Retorno",
+      "titulo": "El Momento Exacto en que la IA se Rediseñe a Sí Misma Cambiará Todo",
+      "categoria": "ia_modelos",
+      "tipo": "LARGO",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-27_LARGO_tech_hacia-la-superinteligencia-agi-el-p"
+    },
+    {
+      "fecha": "2026-09-27 23:54:12",
+      "tema": "This Stock May Be the Best Artificial Intelligence (AI) and Quantum Computing Investment",
+      "titulo": "El Gigante Tecnológico Que Fusionará la IA y la Computación Cuántica",
+      "categoria": "noticias_adelantos",
+      "tipo": "SHORT",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-27_SHORT_tech_this-stock-may-be-the-best-artifici"
+    },
+    {
+      "fecha": "2026-09-27 23:55:07",
+      "tema": "Neuralink y la Conexión Cerebro-Máquina",
+      "titulo": "Un Hombre Paralizado Movió Esta Pantalla Solo con su Mente",
+      "categoria": "robotica_gadgets",
+      "tipo": "SHORT",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-27_SHORT_tech_neuralink-y-la-conexión-cerebro-máq"
+    },
+    {
+      "fecha": "2026-09-28 07:36:02",
+      "tema": "Fusión Nuclear: El Sol Artificial en la Tierra",
+      "titulo": "El Experimento Que Encerró a un Sol Verdadero en una Jaula de Imanes",
+      "categoria": "ciencia_futuro",
+      "tipo": "SHORT",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-28_SHORT_tech_fusión-nuclear-el-sol-artificial-en",
+      "fuente": "Curada"
+    },
+    {
+      "fecha": "2026-09-28 19:59:37",
+      "tema": "Quandela Seeks South Korean Partners for Photonic Quantum Computing",
+      "titulo": "El Chip Cuántico de Luz Que Unirá a Francia y Corea Para Cambiarlo Todo",
+      "categoria": "noticias_adelantos",
+      "tipo": "SHORT",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-28_SHORT_tech_quandela-seeks-south-korean-partner",
+      "fuente": "En Vivo (Live News)"
+    },
+    {
+      "fecha": "2026-09-29 11:32:37",
+      "tema": "La Muerte de las Cámaras de Cine: Video Generativo",
+      "titulo": "La Muerte de las Cámaras de Cine: Video Generativo: La Revolución Que Nadie Vio Venir",
+      "categoria": "ia_modelos",
+      "tipo": "LARGO",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-29_LARGO_tech_la-muerte-de-las-cámaras-de-cine-vi",
+      "fuente": "Curada"
+    },
+    {
+      "fecha": "2026-09-29 11:37:42",
+      "tema": "Robotaxis y la Revolución del Transporte Autónomo",
+      "titulo": "Robotaxis y la Revolución del Transporte Autónomo: La Revolución Que Nadie Vio Venir",
+      "categoria": "robotica_gadgets",
+      "tipo": "LARGO",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-29_LARGO_tech_robotaxis-y-la-revolución-del-trans",
+      "fuente": "Curada"
+    },
+    {
+      "fecha": "2026-09-29 11:41:58",
+      "tema": "From Prototype to National Security Capability: The New Federal Innovation Imperative",
+      "titulo": "From Prototype to National Security Capability: The New Federal Innovation Imperative: El Gran Salto Tecnológico",
+      "categoria": "noticias_adelantos",
+      "tipo": "SHORT",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-29_SHORT_tech_from-prototype-to-national-security",
+      "fuente": "En Vivo (Live News)"
+    },
+    {
+      "fecha": "2026-09-29 11:46:22",
+      "tema": "Nvidia Blackwell y la Guerra del Silicio",
+      "titulo": "Nvidia Blackwell y la Guerra del Silicio: La Revolución Que Nadie Vio Venir",
+      "categoria": "ia_modelos",
+      "tipo": "SHORT",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-29_SHORT_tech_nvidia-blackwell-y-la-guerra-del-si",
+      "fuente": "Curada"
+    },
+    {
+      "fecha": "2026-09-30 09:40:10",
+      "tema": "El Fin de las Pantallas: Gafas Holográficas Orion",
+      "titulo": "El Fin de las Pantallas: Gafas Holográficas Orion: La Revolución Que Nadie Vio Venir",
+      "categoria": "robotica_gadgets",
+      "tipo": "LARGO",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-30_LARGO_tech_el-fin-de-las-pantallas-gafas-holog",
+      "fuente": "Curada"
+    },
+    {
+      "fecha": "2026-09-30 09:44:29",
+      "tema": "SpaceX Starship y la Era Multiplanetaria",
+      "titulo": "SpaceX Starship y la Era Multiplanetaria: La Revolución Que Nadie Vio Venir",
+      "categoria": "ciencia_futuro",
+      "tipo": "LARGO",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-30_LARGO_tech_spacex-starship-y-la-era-multiplane",
+      "fuente": "Curada"
+    },
+    {
+      "fecha": "2026-09-30 09:46:19",
+      "tema": "Three new research initiatives for artificial intelligence and quantum",
+      "titulo": "La Fusión Cuántica e IA que los Cientificos Acaban de Confirmar",
+      "categoria": "noticias_adelantos",
+      "tipo": "SHORT",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-30_SHORT_tech_three-new-research-initiatives-for-",
+      "fuente": "En Vivo (Live News)"
+    },
+    {
+      "fecha": "2026-09-30 09:49:30",
+      "tema": "La Era de los Agentes Autónomos de IA",
+      "titulo": "La Era de los Agentes Autónomos de IA: La Revolución Que Nadie Vio Venir",
+      "categoria": "ia_modelos",
+      "tipo": "SHORT",
+      "carpeta": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\KidStoryBot\\output\\2026-09-30_SHORT_tech_la-era-de-los-agentes-autónomos-de-",
+      "fuente": "Curada"
+    }
+  ],
+  "total_videos": 14,
+  "temas_recientes": [
+    "CRISPR: Las Tijeras Moleculares que Reescriben la Vida",
+    "Hacia la Superinteligencia (AGI): El Punto de No Retorno",
+    "This Stock May Be the Best Artificial Intelligence (AI) and Quantum Computing Investment",
+    "Neuralink y la Conexión Cerebro-Máquina",
+    "Fusión Nuclear: El Sol Artificial en la Tierra",
+    "Quandela Seeks South Korean Partners for Photonic Quantum Computing",
+    "La Muerte de las Cámaras de Cine: Video Generativo",
+    "Robotaxis y la Revolución del Transporte Autónomo",
+    "From Prototype to National Security Capability: The New Federal Innovation Imperative",
+    "Nvidia Blackwell y la Guerra del Silicio",
+    "El Fin de las Pantallas: Gafas Holográficas Orion",
+    "SpaceX Starship y la Era Multiplanetaria",
+    "Three new research initiatives for artificial intelligence and quantum",
+    "La Era de los Agentes Autónomos de IA"
+  ]
+}

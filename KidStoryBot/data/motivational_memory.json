@@ -1,0 +1,284 @@
+{
+  "version": "1.0",
+  "stats": {
+    "total_generados": 27,
+    "estoicismo_disciplina": 7,
+    "mentalidad_elite": 7,
+    "leyes_del_poder_exito": 7,
+    "historias_resiliencia": 6,
+    "shorts": 22,
+    "largos": 5
+  },
+  "history": [
+    {
+      "topic_id": "marco_aurelio_control_mental",
+      "title": "Tienes poder sobre tu mente, no sobre los acontecimient ⚔️ #Shorts #Estoicismo",
+      "category": "estoicismo_disciplina",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-29_SHORT_motivacion_marco-aurelio-el-dominio-absol",
+      "timestamp": "2026-09-29T12:47:34.920217",
+      "date": "2026-09-29 12:47",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "destruir_dopamina_barata",
+      "title": "No eres perezoso: tienes el cerebro secuestrado por rec ⚔️ #Shorts #Estoicismo",
+      "category": "mentalidad_elite",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-29_SHORT_motivacion_destruye-la-dopamina-barata-el",
+      "timestamp": "2026-09-29T15:14:18.404976",
+      "date": "2026-09-29 15:14",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "ganar_en_silencio",
+      "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
+      "category": "leyes_del_poder_exito",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-29_SHORT_motivacion_la-ley-del-silencio-nunca-mues",
+      "timestamp": "2026-09-29T15:34:18.187605",
+      "date": "2026-09-29 15:34",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "el_lobo_solitario",
+      "title": "La Sabiduría del Lobo Solitario: Cómo Forjar una Mente Indestructible | Estoicismo y Disciplina",
+      "category": "historias_resiliencia",
+      "is_short": false,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-29_LARGO_motivacion_la-sabiduría-del-lobo-solitari",
+      "timestamp": "2026-09-29T15:38:08.202882",
+      "date": "2026-09-29 15:38",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "seneca_tiempo_vida",
+      "title": "No tenemos poco tiempo, sino que perdemos mucho. La vid ⚔️ #Shorts #Estoicismo",
+      "category": "estoicismo_disciplina",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-29_SHORT_motivacion_séneca-y-la-brevedad-de-la-vid",
+      "timestamp": "2026-09-29T15:39:28.354635",
+      "date": "2026-09-29 15:39",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "aislamiento_seis_meses",
+      "title": "Dame 6 meses de silencio absoluto y dedicación ciega, y ⚔️ #Shorts #Estoicismo",
+      "category": "mentalidad_elite",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-29_SHORT_motivacion_el-modo-monje-6-meses-de-aisla",
+      "timestamp": "2026-09-29T15:40:12.666585",
+      "date": "2026-09-29 15:40",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "nadie_vendra_salvarte",
+      "title": "El momento más liberador de tu vida es cuando aceptas q ⚔️ #Shorts #Estoicismo",
+      "category": "mentalidad_elite",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-29_SHORT_motivacion_nadie-vendrá-a-salvarte-respon",
+      "timestamp": "2026-09-29T19:19:10.369964",
+      "date": "2026-09-29 19:19",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "poder_del_no",
+      "title": "El Poder de Decir 'No' Sin Titubear | Filosofía Estoica y Disciplina",
+      "category": "leyes_del_poder_exito",
+      "is_short": false,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-30_LARGO_motivacion_el-poder-de-decir-no-sin-titub",
+      "timestamp": "2026-09-30T09:17:13.389477",
+      "date": "2026-09-30 09:17",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "resistencia_espartana",
+      "title": "Esparta y las Termópilas: Morir de Pie | Filosofía Estoica y Disciplina",
+      "category": "historias_resiliencia",
+      "is_short": false,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-30_LARGO_motivacion_esparta-y-las-termópilas-morir",
+      "timestamp": "2026-09-30T09:21:49.687953",
+      "date": "2026-09-30 09:21",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "memento_mori_foco",
+      "title": "Memento Mori: La Muerte como Motor del Éxito | Filosofía Estoica y Disciplina",
+      "category": "estoicismo_disciplina",
+      "is_short": false,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-30_LARGO_motivacion_memento-mori-la-muerte-como-mo",
+      "timestamp": "2026-09-30T09:24:36.212764",
+      "date": "2026-09-30 09:24",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "construye_tu_imperio",
+      "title": "Si tú no construyes tus propios sueños, alguien te cont ⚔️ #Shorts #Estoicismo",
+      "category": "leyes_del_poder_exito",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-30_SHORT_motivacion_construye-tu-imperio-o-serás-e",
+      "timestamp": "2026-09-30T09:27:21.636097",
+      "date": "2026-09-30 09:27",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "el_lobo_solitario",
+      "title": "El león y el tigre pueden ser más fuertes, pero el lobo ⚔️ #Shorts #Estoicismo",
+      "category": "historias_resiliencia",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-30_SHORT_motivacion_la-sabiduría-del-lobo-solitari",
+      "timestamp": "2026-09-30T09:29:00.544537",
+      "date": "2026-09-30 09:29",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "forja_del_caracter",
+      "title": "El roble más fuerte no crece al abrigo de un invernader ⚔️ #Shorts #Estoicismo",
+      "category": "estoicismo_disciplina",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-30_SHORT_motivacion_la-forja-del-carácter-en-el-si",
+      "timestamp": "2026-09-30T13:16:44.531215",
+      "date": "2026-09-30 13:16",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "dolor_disciplina_arrepentimiento",
+      "title": "Todos debemos sufrir uno de dos dolores: el dolor de la ⚔️ #Shorts #Estoicismo",
+      "category": "mentalidad_elite",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-09-30_SHORT_motivacion_elige-tu-dolor-disciplina-o-ar",
+      "timestamp": "2026-09-30T13:43:06.486281",
+      "date": "2026-09-30 13:43",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "destruir_dopamina_barata",
+      "title": "No eres perezoso: tienes el cerebro secuestrado por rec ⚔️ #Shorts #Estoicismo",
+      "category": "mentalidad_elite",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-01_SHORT_motivacion_destruye-la-dopamina-barata-el",
+      "timestamp": "2026-10-01T12:26:10.519023",
+      "date": "2026-10-01 12:26",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "ganar_en_silencio",
+      "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
+      "category": "leyes_del_poder_exito",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-01_SHORT_motivacion_la-ley-del-silencio-nunca-mues",
+      "timestamp": "2026-10-01T13:36:32.257766",
+      "date": "2026-10-01 13:36",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "poder_del_no",
+      "title": "La Ley del Rechazo: El Poder Implacable de Decir NO | Filosofía Estoica y Disciplina",
+      "category": "leyes_del_poder_exito",
+      "is_short": false,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-01_LARGO_motivacion_el-poder-de-decir-no-sin-titub",
+      "timestamp": "2026-10-01T19:02:05.367981",
+      "date": "2026-10-01 19:02",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "resistencia_espartana",
+      "title": "Cuando el enemigo amenazó con que sus flechas taparían  ⚔️ #Shorts #Estoicismo",
+      "category": "historias_resiliencia",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-01_SHORT_motivacion_esparta-y-las-termópilas-morir",
+      "timestamp": "2026-10-01T19:04:34.409343",
+      "date": "2026-10-01 19:04",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "epicteto_dicotomia_control",
+      "title": "No te hace daño lo que te ocurre, sino lo que te dices  ⚔️ #Shorts #Estoicismo",
+      "category": "estoicismo_disciplina",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-01_SHORT_motivacion_epicteto-la-dicotomía-del-cont",
+      "timestamp": "2026-10-01T19:06:46.873495",
+      "date": "2026-10-01 19:06",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "el_lobo_solitario",
+      "title": "El león y el tigre pueden ser más fuertes, pero el lobo ⚔️ #Shorts #Estoicismo",
+      "category": "historias_resiliencia",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-01_SHORT_motivacion_la-sabiduría-del-lobo-solitari",
+      "timestamp": "2026-10-01T19:32:44.936724",
+      "date": "2026-10-01 19:32",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "marco_aurelio_control_mental",
+      "title": "Tienes poder sobre tu mente, no sobre los acontecimient ⚔️ #Shorts #Estoicismo",
+      "category": "estoicismo_disciplina",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-01_SHORT_motivacion_marco-aurelio-el-dominio-absol",
+      "timestamp": "2026-10-01T19:38:33.924381",
+      "date": "2026-10-01 19:38",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "aislamiento_seis_meses",
+      "title": "Dame 6 meses de silencio absoluto y dedicación ciega, y ⚔️ #Shorts #Estoicismo",
+      "category": "mentalidad_elite",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-02_SHORT_motivacion_el-modo-monje-6-meses-de-aisla",
+      "timestamp": "2026-10-02T13:38:49.396926",
+      "date": "2026-10-02 13:38",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "construye_tu_imperio",
+      "title": "Si tú no construyes tus propios sueños, alguien te cont ⚔️ #Shorts #Estoicismo",
+      "category": "leyes_del_poder_exito",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-02_SHORT_motivacion_construye-tu-imperio-o-serás-e",
+      "timestamp": "2026-10-02T13:47:22.924896",
+      "date": "2026-10-02 13:47",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "sun_tzu_el_arte_de_la_guerra",
+      "title": "El guerrero victorioso gana primero y luego va a la gue ⚔️ #Shorts #Estoicismo",
+      "category": "historias_resiliencia",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-02_SHORT_motivacion_sun-tzu-ganar-la-batalla-antes",
+      "timestamp": "2026-10-02T13:56:37.681322",
+      "date": "2026-10-02 13:56",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "frio_incomodidad_voluntaria",
+      "title": "El hombre que teme al frio se convertira en esclavo del ⚔️ #Shorts #Estoicismo",
+      "category": "estoicismo_disciplina",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-02_SHORT_motivacion_la-incomodidad-voluntaria-el-e",
+      "timestamp": "2026-10-02T14:04:28.904562",
+      "date": "2026-10-02 14:04",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "foco_laser_deep_work",
+      "title": "El ser humano promedio no puede concentrarse por 10 min ⚔️ #Shorts #Estoicismo",
+      "category": "mentalidad_elite",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-17_SHORT_motivacion_deep-work-como-superar-al-99-c",
+      "timestamp": "2026-10-17T20:56:34.084673",
+      "date": "2026-10-17 20:56",
+      "fuente": "Enjambre Motivacional"
+    },
+    {
+      "topic_id": "domina_tu_ira_poder",
+      "title": "Quien te hace enojar, te conquista. La ira es una confe ⚔️ #Shorts #Estoicismo",
+      "category": "leyes_del_poder_exito",
+      "is_short": true,
+      "folder": "C:\\Users\\PABLO\\Desktop\\CANALYOUTUBE\\videos_para_subir\\2026-10-18_SHORT_motivacion_la-ira-destruye-al-impulsivo-e",
+      "timestamp": "2026-10-18T22:54:06.171425",
+      "date": "2026-10-18 22:54",
+      "fuente": "Enjambre Motivacional"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "destinos_usados": {
+    "Zermatt - Chalets Alpinos": 1,
+    "Deadvlei - El Valle de la Muerte": 1,
+    "Amsterdam - Canales y Libertad": 1,
+    "Dubai - Burj Al Arab": 1,
+    "Ha Long Bay - Islas Flotantes": 1,
+    "Petra - La Ciudad Perdida": 1,
+    "Estambul - Donde se Unen Dos Mundos": 1,
+    "Praga - La Ciudad Gótica": 1,
+    "Capadocia - Hoteles Cueva": 1,
+    "Queenstown - Lodges de Montaña": 1,
+    "Lago Hillier - El Lago Rosa": 1,
+    "París - La Ciudad Luz": 1,
+    "Santorini - Hoteles Cueva": 1,
+    "Dubrovnik - La Ciudad de Juego de Tronos": 1,
+    "Zhangjiajie - Montañas Avatar": 1,
+    "Huacachina - Oasis del Desierto": 1,
+    "Antelope Canyon - Cañón de Luz": 1,
+    "Barcelona - La Ciudad de Gaudí": 1,
+    "Marrakech - Riads Imperiales": 1,
+    "Nueva York - La Ciudad que Nunca Duerme": 1,
+    "Seychelles - Isla Privada": 1,
+    "Salar de Uyuni - Espejo del Cielo": 1,
+    "Fairy Pools - Piscinas de Hadas": 1,
+    "Maldivas - Villas Sobre el Agua": 1,
+    "Singapur - La Ciudad del Futuro": 1,
+    "Costa Amalfitana - Hoteles Acantilado": 1,
+    "Cartagena - La Joya del Caribe": 1,
+    "Isla de Pascua - Los Moáis": 1,
+    "Cenotes de Yucatán": 1,
+    "Hitachi Seaside Park": 1,
+    "Tunnel of Love": 1,
+    "Islandia - Hoteles Aurora Boreal": 1,
+    "Tokio - La Ciudad del Futuro": 1,
+    "Tulum - Eco-Lujo Maya": 1,
+    "Cusco y Machu Picchu": 1,
+    "Lago Como": 1,
+    "Omán": 1,
+    "Toscana": 1,
+    "Safari Kenia": 1,
+    "Fiordos Noruega": 1,
+    "Bora Bora": 1,
+    "La Habana - La Cápsula del Tiempo": 1,
+    "Lisboa - La Ciudad de las Siete Colinas": 1,
+    "Bangkok - El Caos Organizado": 1,
+    "Colchani - Hotel de Sal": 1,
+    "Lagos de Plitvice": 1,
+    "Socotra": 1
+  },
+  "categorias_usadas": {
+    "hoteles_lujo": 17,
+    "destinos_secretos": 16,
+    "guias_viaje": 14
+  },
+  "videos_generados": [
+    {
+      "destination": "Zermatt - Chalets Alpinos",
+      "title": "Los Secretos de Zermatt - Chalets Alpinos que Nadie Te Cuenta",
+      "category": "hoteles_lujo",
+      "is_short": false,
+      "date": "2026-09-22 16:04:23"
+    },
+    {
+      "destination": "Deadvlei - El Valle de la Muerte",
+      "title": "Los Secretos de Deadvlei - El Valle de la Muerte que Nadie Te Cuenta",
+      "category": "destinos_secretos",
+      "is_short": false,
+      "date": "2026-09-22 16:06:48"
+    },
+    {
+      "destination": "Amsterdam - Canales y Libertad",
+      "title": "Los Secretos de Amsterdam - Canales y Libertad que Nadie Te Cuenta",
+      "category": "guias_viaje",
+      "is_short": true,
+      "date": "2026-09-22 16:07:50"
+    },
+    {
+      "destination": "Dubai - Burj Al Arab",
+      "title": "Los Secretos de Dubai - Burj Al Arab que Nadie Te Cuenta",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-22 16:08:54"
+    },
+    {
+      "destination": "Ha Long Bay - Islas Flotantes",
+      "title": "Lo Más Impresionante de Ha Long Bay, Vietnam",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-22 16:54:23"
+    },
+    {
+      "destination": "Petra - La Ciudad Perdida",
+      "title": "Los Secretos de Petra",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-22 17:26:18"
+    },
+    {
+      "destination": "Estambul - Donde se Unen Dos Mundos",
+      "title": "Lo Más Impresionante de Estambul, Turquía",
+      "category": "guias_viaje",
+      "is_short": false,
+      "date": "2026-09-22 17:31:01"
+    },
+    {
+      "destination": "Praga - La Ciudad Gótica",
+      "title": "Lo Más Impresionante de Praga, República Checa",
+      "category": "guias_viaje",
+      "is_short": false,
+      "date": "2026-09-22 17:33:06"
+    },
+    {
+      "destination": "Capadocia - Hoteles Cueva",
+      "title": "Los Secretos de Capadocia",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-22 17:34:52"
+    },
+    {
+      "destination": "Queenstown - Lodges de Montaña",
+      "title": "Los Secretos de Queenstown",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-22 17:36:02"
+    },
+    {
+      "destination": "Lago Hillier - El Lago Rosa",
+      "title": "Lo Más Impresionante de Lago Hillier, Australia",
+      "category": "destinos_secretos",
+      "is_short": false,
+      "date": "2026-09-22 17:58:45"
+    },
+    {
+      "destination": "París - La Ciudad Luz",
+      "title": "Lo Más Impresionante de París, Francia",
+      "category": "guias_viaje",
+      "is_short": false,
+      "date": "2026-09-22 18:00:06"
+    },
+    {
+      "destination": "Santorini - Hoteles Cueva",
+      "title": "Los Secretos de Santorini",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-22 18:01:23"
+    },
+    {
+      "destination": "Dubrovnik - La Ciudad de Juego de Tronos",
+      "title": "Los Secretos de Dubrovnik",
+      "category": "guias_viaje",
+      "is_short": true,
+      "date": "2026-09-22 18:02:32"
+    },
+    {
+      "destination": "Zhangjiajie - Montañas Avatar",
+      "title": "Los Secretos de Zhangjiajie",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-22 18:03:52"
+    },
+    {
+      "destination": "Huacachina - Oasis del Desierto",
+      "title": "Los Secretos de Huacachina",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-22 18:05:13"
+    },
+    {
+      "destination": "Antelope Canyon - Cañón de Luz",
+      "title": "El Misterio Óptico de Antelope Canyon",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-22 23:56:17"
+    },
+    {
+      "destination": "Barcelona - La Ciudad de Gaudí",
+      "title": "Barcelona: El Legado Geométrico de la Costa Catalana",
+      "category": "guias_viaje",
+      "is_short": false,
+      "date": "2026-09-23 20:13:01"
+    },
+    {
+      "destination": "Marrakech - Riads Imperiales",
+      "title": "Marrakech: Los Palacios Ocultos tras los Muros de la Medina",
+      "category": "hoteles_lujo",
+      "is_short": false,
+      "date": "2026-09-23 20:16:23"
+    },
+    {
+      "destination": "Nueva York - La Ciudad que Nunca Duerme",
+      "title": "La Maquinaria Imparable de Nueva York",
+      "category": "guias_viaje",
+      "is_short": true,
+      "date": "2026-09-23 20:18:00"
+    },
+    {
+      "destination": "Seychelles - Isla Privada",
+      "title": "El Secreto de 15.000 Dólares la Noche en las Islas de Seychelles",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-23 20:19:09"
+    },
+    {
+      "destination": "Salar de Uyuni - Espejo del Cielo",
+      "title": "El espejo gigante de 10.582 kilómetros cuadrados en Bolivia",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-24 14:11:47"
+    },
+    {
+      "destination": "Fairy Pools - Piscinas de Hadas",
+      "title": "El misterio de las aguas turquesas en la Isla de Skye",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-24 14:15:34"
+    },
+    {
+      "destination": "Maldivas - Villas Sobre el Agua",
+      "title": "La Ingeniería Extrema de las Villas Flotantes en Maldivas",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-24 14:28:19"
+    },
+    {
+      "destination": "Singapur - La Ciudad del Futuro",
+      "title": "Lo Más Impresionante de Singapur, Singapur",
+      "category": "guias_viaje",
+      "is_short": false,
+      "date": "2026-09-25 10:34:05"
+    },
+    {
+      "destination": "Costa Amalfitana - Hoteles Acantilado",
+      "title": "Lo Más Impresionante de Costa Amalfitana, Italia",
+      "category": "hoteles_lujo",
+      "is_short": false,
+      "date": "2026-09-25 10:36:41"
+    },
+    {
+      "destination": "Cartagena - La Joya del Caribe",
+      "title": "Los Secretos de Cartagena",
+      "category": "guias_viaje",
+      "is_short": true,
+      "date": "2026-09-25 10:38:36"
+    },
+    {
+      "destination": "Isla de Pascua - Los Moáis",
+      "title": "Los Secretos de Isla de Pascua",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-25 10:40:50"
+    },
+    {
+      "destination": "Cenotes de Yucatán",
+      "title": "El impacto cósmico que creó los cenotes de Yucatán",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-25 18:45:25"
+    },
+    {
+      "destination": "Hitachi Seaside Park",
+      "title": "El parque japonés que muta de color con millones de flores",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-26 13:51:42"
+    },
+    {
+      "destination": "Tunnel of Love",
+      "title": "El túnel de árboles ucraniano de 4 kilómetros formado por el paso de un tren industrial",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-27 18:57:40"
+    },
+    {
+      "destination": "Islandia - Hoteles Aurora Boreal",
+      "title": "Lo Más Impresionante de Islandia, Islandia",
+      "category": "hoteles_lujo",
+      "is_short": false,
+      "date": "2026-09-28 08:34:02"
+    },
+    {
+      "destination": "Tokio - La Ciudad del Futuro",
+      "title": "Lo Más Impresionante de Tokio, Japón",
+      "category": "guias_viaje",
+      "is_short": false,
+      "date": "2026-09-28 08:40:39"
+    },
+    {
+      "destination": "Tulum - Eco-Lujo Maya",
+      "title": "Los Secretos de Tulum",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-28 08:46:20"
+    },
+    {
+      "destination": "Cusco y Machu Picchu",
+      "title": "Los Secretos de Cusco y Machu Picchu",
+      "category": "guias_viaje",
+      "is_short": true,
+      "date": "2026-09-28 08:51:44"
+    },
+    {
+      "destination": "Lago Como",
+      "title": "Lago Como feels timeless in every season 🇮🇹 #Shorts #Travel",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-29 11:59:04"
+    },
+    {
+      "destination": "Omán",
+      "title": "Omán feels timeless in every season ✨ #Shorts #Travel",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-29 12:06:39"
+    },
+    {
+      "destination": "Toscana",
+      "title": "Toscana feels timeless in every season 🇮🇹 #Shorts #Travel",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-29 16:06:59"
+    },
+    {
+      "destination": "Safari Kenia",
+      "title": "Safari Kenia feels timeless in every season ✨ #Shorts #Travel",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-29 16:31:01"
+    },
+    {
+      "destination": "Fiordos Noruega",
+      "title": "Fiordos Noruega feels timeless in every season ✨ #Shorts #Travel",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-30 09:53:43"
+    },
+    {
+      "destination": "Bora Bora",
+      "title": "Bora Bora feels timeless in every season ✨ #Shorts #Travel",
+      "category": "hoteles_lujo",
+      "is_short": true,
+      "date": "2026-09-30 09:59:47"
+    },
+    {
+      "destination": "La Habana - La Cápsula del Tiempo",
+      "title": "La Habana: La Cápsula del Tiempo del Caribe",
+      "category": "guias_viaje",
+      "is_short": false,
+      "date": "2026-09-30 10:03:22"
+    },
+    {
+      "destination": "Lisboa - La Ciudad de las Siete Colinas",
+      "title": "Lisboa: El Latido de las Siete Colinas",
+      "category": "guias_viaje",
+      "is_short": false,
+      "date": "2026-09-30 10:09:27"
+    },
+    {
+      "destination": "Bangkok - El Caos Organizado",
+      "title": "Bangkok: Comida callejera de clase mundial por menos de 2 dólares",
+      "category": "guias_viaje",
+      "is_short": true,
+      "date": "2026-09-30 10:13:02"
+    },
+    {
+      "destination": "Colchani - Hotel de Sal",
+      "title": "El hotel en Bolivia construido 100% con bloques de sal pura",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-09-30 10:17:52"
+    },
+    {
+      "destination": "Lagos de Plitvice",
+      "title": "Descubre Lagos de Plitvice: El Paraíso Oculto de Croacia ✨ #Shorts #Viajes",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-10-01 13:54:40"
+    },
+    {
+      "destination": "Socotra",
+      "title": "Descubre Socotra: El Paraíso Oculto de Yemen ✨ #Shorts #Viajes",
+      "category": "destinos_secretos",
+      "is_short": true,
+      "date": "2026-10-01 19:35:16"
+    }
+  ],
+  "total_videos": 47,
+  "temas_recientes": [
+    "Praga - La Ciudad Gótica",
+    "Capadocia - Hoteles Cueva",
+    "Queenstown - Lodges de Montaña",
+    "Lago Hillier - El Lago Rosa",
+    "París - La Ciudad Luz",
+    "Santorini - Hoteles Cueva",
+    "Dubrovnik - La Ciudad de Juego de Tronos",
+    "Zhangjiajie - Montañas Avatar",
+    "Huacachina - Oasis del Desierto",
+    "Antelope Canyon - Cañón de Luz",
+    "Barcelona - La Ciudad de Gaudí",
+    "Marrakech - Riads Imperiales",
+    "Nueva York - La Ciudad que Nunca Duerme",
+    "Seychelles - Isla Privada",
+    "Salar de Uyuni - Espejo del Cielo",
+    "Fairy Pools - Piscinas de Hadas",
+    "Maldivas - Villas Sobre el Agua",
+    "Singapur - La Ciudad del Futuro",
+    "Costa Amalfitana - Hoteles Acantilado",
+    "Cartagena - La Joya del Caribe",
+    "Isla de Pascua - Los Moáis",
+    "Cenotes de Yucatán",
+    "Hitachi Seaside Park",
+    "Tunnel of Love",
+    "Islandia - Hoteles Aurora Boreal",
+    "Tokio - La Ciudad del Futuro",
+    "Tulum - Eco-Lujo Maya",
+    "Cusco y Machu Picchu",
+    "Lago Como",
+    "Omán",
+    "Toscana",
+    "Safari Kenia",
+    "Fiordos Noruega",
+    "Bora Bora",
+    "La Habana - La Cápsula del Tiempo",
+    "Lisboa - La Ciudad de las Siete Colinas",
+    "Bangkok - El Caos Organizado",
+    "Colchani - Hotel de Sal",
+    "Lagos de Plitvice",
+    "Socotra"
+  ]
+}

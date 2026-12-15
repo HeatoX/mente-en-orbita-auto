@@ -1,0 +1,1033 @@
+{
+  "estoicismo_disciplina": [
+    {
+      "id": "marco_aurelio_control_mental",
+      "name": "Marco Aurelio: El Dominio Absoluto de la Mente",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Marco Aurelio",
+      "hook": "Tienes poder sobre tu mente, no sobre los acontecimientos. Comprende esto y encontrarás una fuerza invencible.",
+      "description": "El emperador filósofo gobernó el mayor imperio de la Tierra en medio de traiciones y plagas, manteniendo una serenidad indestructible mediante el autodominio estoico.",
+      "keywords_en": [
+        "marcus aurelius marble statue dark dramatic lighting",
+        "ancient roman columns ruins dark sky cinematic",
+        "lone man standing mountain summit dark storm fog",
+        "chess master pieces dark moody intense lighting"
+      ],
+      "escenarios": [
+        "estatua de mármol de Marco Aurelio iluminada con claroscuro dramático",
+        "ruinas del foro romano bajo un cielo de tormenta oscura",
+        "silueta de un hombre firme en la cima de una montaña azotada por el viento",
+        "partida de ajedrez en penumbra con piezas talladas en piedra"
+      ],
+      "narracion_short": [
+        "Tienes poder sobre tu mente, no sobre los acontecimientos externos. Comprende esto y serás invencible. Marco Aurelio gobernó el imperio más poderoso de la historia, pero su mayor batalla fue contra su propio ego.",
+        "Cuando el mundo a tu alrededor sea caos, no busques calmar la tormenta exterior: conviértete tú en el faro inamovible. Quien domina sus impulsos en silencio, ya ganó cualquier guerra antes de empezar.",
+        "Deja de esperar circunstancias perfectas. Lo que obstaculiza el camino se convierte en el camino. Entrena tu mente hoy, porque..."
+      ],
+      "narracion_largo": [
+        "Hace dos mil años, en una tienda militar a orillas del río Danubio, el hombre más poderoso de la Tierra escribía en su diario personal no para la gloria pública, sino para recordarse su propia fragilidad.",
+        "Marco Aurelio enfrentó pandemias, traiciones de sus generales más cercanos y la presión incesante de gobernar Roma. Jamás se quejó. Su principio maestro era implacable: las cosas externas no tienen acceso al alma.",
+        "Vivimos en una época enferma de reacciones instantáneas, donde cualquier crítica o revés derrumba el ánimo. Pero el estoico comprende la dicotomía del control: el clima, las opiniones ajenas y la fortuna están fuera de ti; tu juicio, tu esfuerzo y tu temple son tu territorio sagrado.",
+        "Observa la piedra que lanzas al aire: no gana nada al subir, ni pierde nada al caer. Así debe ser tu carácter frente al aplauso o al rechazo. Cuando alguien te ataque con insultos o desprecio, recuerda que solo te herirá si tú decides darle validez a su ofensa.",
+        "El autodominio no es frialdad ni insensibilidad; es la máxima forma de libertad humana. Es la capacidad de mirar la adversidad a los ojos, sonreír y avanzar con paso firme sin importar el dolor del momento.",
+        "Esta noche, antes de dormir, pregúntate qué batalla interior evitaste pelear hoy. El imperio más grande que jamás conquistarás se encuentra exactamente entre tus dos sienes."
+      ]
+    },
+    {
+      "id": "seneca_tiempo_vida",
+      "name": "Séneca y la Brevedad de la Vida",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Séneca",
+      "hook": "No tenemos poco tiempo, sino que perdemos mucho. La vida es lo bastante larga si sabes cómo usarla.",
+      "description": "Las cartas de Séneca revelan cómo el ser humano regala sus horas a vanidades y distracciones, viviendo como si fuera inmortal hasta que es demasiado tarde.",
+      "keywords_en": [
+        "hourglass sand falling macro dark slow motion",
+        "old vintage clock gears ticking dark moody",
+        "dark rainy city street silhouette walking fast",
+        "man looking window skyscraper night contemplative"
+      ],
+      "escenarios": [
+        "primer plano de un reloj de arena de cristal con la arena cayendo en cámara lenta",
+        "engranajes de bronce de un reloj antiguo moviéndose entre sombras",
+        "ciudad moderna lluviosa con multitudes apresuradas como sombras borrosas",
+        "hombre solo mirando el horizonte nocturno desde lo alto de un rascacielos"
+      ],
+      "narracion_short": [
+        "No tenemos poco tiempo: perdemos demasiado. Eres tacaño con tu dinero, pero regalas tus horas más valiosas a cualquiera que te distraiga.",
+        "Séneca lo advirtió hace siglos: vivimos como si fuéramos inmortales para procrastinar, y morimos aterrados por no haber empezado jamás lo que importaba.",
+        "El tiempo es la única moneda que nunca podrás recuperar. Cierra las distracciones, enfócate en tu obra maestra y recuerda que..."
+      ],
+      "narracion_largo": [
+        "Si alguien intentara robarte una sola moneda de tu bolsillo, te defenderías con furia. Sin embargo, permites que ladrones invisibles te arrebaten horas, días y años enteros sin protestar.",
+        "El filósofo cordobés Séneca escribió en su tratado Sobre la Brevedad de la Vida una de las verdades más incómodas jamás pronunciadas: no recibimos una vida corta, somos nosotros quienes la acortamos con la mediocridad y la dispersión.",
+        "Observa cómo la mayoría vive postergando su verdadera existencia: 'A los cincuenta descansaré, a los sesenta me dedicaré a lo que amo'. ¿Quién te ha firmado una póliza que garantice que llegarás a mañana?",
+        "Gastamos energía en disputas triviales, en complacer a desconocidos que no nos respetan y en consumir entretenimiento efímero que no deja rastro alguno en nuestro espíritu.",
+        "Estar ocupado no es lo mismo que estar viviendo. El navegante cuya barca es arrastrada en círculos por la tormenta no ha hecho un gran viaje: simplemente ha sido sacudido por las olas.",
+        "Recupera la soberanía sobre tus días. Cada amanecer es una vida completa en miniatura. Trata cada hora como si fuera el último capítulo de tu biografía."
+      ]
+    },
+    {
+      "id": "epicteto_dicotomia_control",
+      "name": "Epicteto: La Dicotomía del Control",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Epicteto",
+      "hook": "No te hace daño lo que te ocurre, sino lo que te dices a ti mismo sobre lo que te ocurre.",
+      "description": "Nacido esclavo y lisiado, Epicteto fundó la escuela estoica más influyente demostrando que la verdadera libertad es mental y nada externo puede encadenar la voluntad.",
+      "keywords_en": [
+        "broken metal chains dark dramatic lighting freedom",
+        "calm water reflection stormy dark clouds above",
+        "lone warrior statue shield spear dark ancient",
+        "man standing strong against ocean storm waves"
+      ],
+      "escenarios": [
+        "cadenas de hierro forjado rompiéndose con chispas en la oscuridad",
+        "lago de aguas perfectamente serenas bajo un cielo cargado de rayos",
+        "escultura de guerrero con escudo aguantando el embate del viento",
+        "figura solitaria sobre un acantilado resistiendo las olas furiosas del mar"
+      ],
+      "narracion_short": [
+        "Epicteto nació esclavo, pero murió más libre que cualquier emperador. Su secreto fue una sola regla: divide el mundo en dos listas.",
+        "En la primera lista pon lo que no depende de ti: la opinión ajena, la suerte y el pasado. En la segunda lista, pon lo único que te pertenece: tus decisiones, tu disciplina y tu reacción.",
+        "Deja de sufrir por lo que no controlas. Enfoca toda tu energía en tu propia respuesta y te volverás mentalmente indestructible."
+      ],
+      "narracion_largo": [
+        "Imagina nacer como esclavo en las provincias romanas, sufrir maltrato físico hasta quedar cojo de por vida y, a pesar de todo, convertirte en el maestro de los hombres más ilustres de la época.",
+        "Esa fue la vida de Epicteto. Jamás culpó a sus amos, ni al destino, ni a su pierna rota. En lugar de eso, forjó el manual definitivo de la fortaleza psicológica humana.",
+        "Su enseñanza central es devastadoramente simple: solo hay dos categorías de cosas en el universo: las que dependen de nosotros y las que no. El cuerpo, las riquezas, la reputación y los cargos públicos no dependen de nosotros. Nuestros deseos, aversiones y opiniones sí.",
+        "Cuando sufres, cuando sientes ansiedad o rabia, es porque estás intentando controlar algo que pertenece al mundo exterior. Estás entregando las llaves de tu paz mental a extraños.",
+        "Nadie puede encarcelar tu libre albedrío a menos que tú decidas claudicar. Incluso en la celda más oscura, tu mente sigue siendo tuya.",
+        "Practica hoy el desapego radical. Cuando llegue el golpe inesperado, respira hondo y declara: 'Esto no me concierne, porque no está bajo mi mando. Mi único deber es responder con virtud'."
+      ]
+    },
+    {
+      "id": "memento_mori_foco",
+      "name": "Memento Mori: La Muerte como Motor del Éxito",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Tradición Estoica",
+      "hook": "Podrías dejar la vida ahora mismo. Deja que eso determine lo que haces, dices y piensas.",
+      "description": "La práctica estoica de recordar la propia mortalidad no es pesimismo, sino la herramienta definitiva para eliminar el miedo al fracaso, el ego y las pequeñeces.",
+      "keywords_en": [
+        "skull candle flame dark moody still life dramatic",
+        "stars night sky milky way desert mountains silhouette",
+        "lone runner marathon night dark street rain sweat",
+        "sand falling through fingers close up cinematic"
+      ],
+      "escenarios": [
+        "calavera antigua y vela parpadeante en penumbra con humo tenue",
+        "bóveda celeste infinita con millones de estrellas sobre un desierto frío",
+        "atleta corriendo en soledad por una carretera nocturna bajo la lluvia",
+        "arena fina deslizándose entre los dedos de una mano en cámara lenta"
+      ],
+      "narracion_short": [
+        "Recuerda que vas a morir. No para deprimirte, sino para despertar de la pesadilla de vivir a medias.",
+        "Cuando recuerdas que tu tiempo en esta tierra tiene fecha de caducidad, el miedo al qué dirán desaparece, el orgullo se derrumba y la pereza se extingue de golpe.",
+        "No dejes tu mejor versión para un futuro que tal vez nunca llegue. Ataca tus metas hoy, porque..."
+      ],
+      "narracion_largo": [
+        "En la antigua Roma, cuando un general victorioso desfilaba en su carro de oro entre los vítores ensordecedores del pueblo, un siervo detrás de él le susurraba al oído: 'Recuerda que eres solo un hombre. Recuerda que vas a morir'.",
+        "Esta práctica, llamada Memento Mori, es la purga más potente contra el veneno del ego y la procrastinación. La sociedad moderna intenta esconder la muerte bajo una alfombra de distracciones y juventud artificial.",
+        "Pero la muerte no es tu enemiga: es tu consejera más honesta. Pone cada problema en su justa proporción. Aquella discusión que te quitó el sueño, aquel rechazo que te avergonzó... en cien años nada de eso existirá.",
+        "Steve Jobs lo resumió magistralmente: recordar que vas a morir es la mejor manera de evitar la trampa de pensar que tienes algo que perder. Ya estás desnudo ante el destino.",
+        "Usa esta perspectiva como un cincel para cortar todo lo innecesario de tu rutina. No desperdicies una sola mañana alimentando rencores o postergando el trabajo que sabes que debes hacer.",
+        "Vive con urgencia serena. Abraza cada respiración como un regalo irrepetible y convierte cada jornada en una obra de arte innegociable."
+      ]
+    },
+    {
+      "id": "forja_del_caracter",
+      "name": "La Forja del Carácter en el Silencio",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Cleantes & Crisipo",
+      "hook": "El roble más fuerte no crece al abrigo de un invernadero, sino en la ladera azotada por los vientos.",
+      "description": "El dolor y la incomodidad deliberada no son castigos, sino el yunque donde se templa la voluntad inquebrantable de los líderes.",
+      "keywords_en": [
+        "blacksmith glowing hot steel hammer anvil sparks",
+        "ancient giant oak tree storm dark sky cinematic",
+        "athlete heavy lifting barbell dark gym dramatic",
+        "mountain climber snow blizzard summit ridge"
+      ],
+      "escenarios": [
+        "herrero golpeando acero al rojo vivo sobre un yunque con lluvia de chispas",
+        "roble centenario solitario resistiendo vientos huracanados en un acantilado",
+        "atleta en sombras levantando una barra pesada con gotas de sudor cayendo",
+        "alpinista desafiando una ventisca de nieve para alcanzar la cumbre"
+      ],
+      "narracion_short": [
+        "El acero no se forja con caricias: se forja en el fuego más ardiente y bajo los golpes más pesados del martillo.",
+        "Si buscas una vida cómoda y sin fricción, estás eligiendo la mediocridad voluntaria. Cada dificultad que enfrentas es el entrenamiento que forja tu carácter.",
+        "No pidas cargas más ligeras; pide hombros más anchos. Resiste el golpe, mantén la postura y continúa."
+      ],
+      "narracion_largo": [
+        "Existe una ley biológica y espiritual de la que nadie escapa: lo que no se somete a tensión, se atrofia y muere. Los músculos necesitan microroturas para crecer; el carácter necesita adversidad para templarse.",
+        "Los antiguos filósofos no solo hablaban de templanza; la practicaban deliberadamente. Pasaban días vistiendo ropas ásperas, comiendo alimentos sencillos y caminando descalzos bajo el frío para recordarle a su cuerpo quién era el amo.",
+        "Hoy el confort nos rodea por todas partes, y con él ha llegado una epidemia de fragilidad emocional. Cualquier pequeña incomodidad es tratada como una catástrofe.",
+        "Cuando el dolor toque a tu puerta, no te comportes como una víctima. Di para tus adentros: 'Este es mi gimnasio espiritual. Esta es la prueba que me separa de la multitud que se rinde al primer obstáculo'.",
+        "Agradece los periodos de oscuridad y de trabajo no reconocido. Es en ese silencio subterráneo donde las raíces crecen más hondas para sostener los árboles gigantes.",
+        "Sé como el acantilado contra el que las olas rompen continuamente: él permanece inmóvil y apacigua la furia de las aguas a su alrededor."
+      ]
+    },
+    {
+      "id": "miyamoto_musashi_dokkodo",
+      "name": "Miyamoto Musashi: Las 21 Leyes del Guerrero Solitario",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Miyamoto Musashi",
+      "hook": "Acepta todo tal como es. No busques el placer por el placer. No dependas de nadie.",
+      "description": "El legendario samurai invicto plasmo en el Dokkodo su filosofia de vida: desapego absoluto, autarquia y devocion total a la maestria.",
+      "keywords_en": [
+        "samurai holding katana dark misty bamboo forest",
+        "japanese zen garden stone path fog dramatic",
+        "lone swordsman standing mountain edge silhouette dark",
+        "water droplet falling still pond ripple macro"
+      ],
+      "escenarios": [
+        "samurai empuñando una katana en medio de un bosque de bambu cubierto de niebla",
+        "jardin zen japones con piedras talladas y musgo bajo la lluvia tenue",
+        "silueta de un espadachin en el borde de un acantilado contemplando el vacio",
+        "gota de agua cayendo en un estanque sereno creando ondas perfectas"
+      ],
+      "narracion_short": [
+        "Miyamoto Musashi libro mas de sesenta duelos a muerte y jamas fue derrotado. Su secreto no estaba en el filo de su acero, sino en su desapego radical.",
+        "En sus ultimos dias escribio el Dokkodo: no persigas el placer vacio, no te lamentes por el pasado y jamas dependas del aplauso ajeno.",
+        "Camina solo si es necesario, pero camina con la espalda recta. Quien no necesita nada de nadie, es dueño de todo."
+      ],
+      "narracion_largo": [
+        "A los sesenta años, viviendo como un ermitaño en la cueva de Reigando, Miyamoto Musashi sintio la cercania de la muerte y regalo todas sus pertenencias materiales.",
+        "Habia caminado por todo Japon, enfrentando a los maestros mas letales de su era. Jamas busco riqueza ni cargos nobiliarios.",
+        "Su texto cumbre, el Dokkodo, contiene veintiun preceptos implacables: jamas resentirse por el propio destino y pensar poco en uno mismo y mucho en el mundo.",
+        "La soledad del guerrero no es castigo, es fortaleza. Cuando aprendes a estar en paz con tu propia mente en el silencio absoluto, el miedo desaparece.",
+        "La espada corta el acero exterior, pero la disciplina interna corta la debilidad del alma. Entrena hasta que el esfuerzo se vuelva naturaleza.",
+        "Hoy, cuando sientas que el mundo te exige encajar, recuerda al samurai solitario: la verdadera maestria nace cuando decides forjar tu propio camino sin pedir permiso."
+      ]
+    },
+    {
+      "id": "frio_incomodidad_voluntaria",
+      "name": "La Incomodidad Voluntaria: El Entrenamiento de los Fuertes",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Musonio Rufo & Seneca",
+      "hook": "El hombre que teme al frio se convertira en esclavo del abrigo. Entrena la incomodidad.",
+      "description": "Seneca aconsejaba pasar dias comiendo poco y soportando el rigor para demostrarse que la adversidad no tiene poder sobre un espiritu templado.",
+      "keywords_en": [
+        "man running barefoot snow dark winter forest",
+        "ice cold water splash face dark dramatic lighting",
+        "athlete breathing heavy steam cold morning dark",
+        "heavy iron chains resting rustic dark concrete"
+      ],
+      "escenarios": [
+        "hombre corriendo sobre la nieve en un bosque invernal oscuro",
+        "agua helada salpicando el rostro en primer plano con iluminacion tenue",
+        "atleta exhalando vapor en el aire frio de la madrugada",
+        "cadenas pesadas de hierro sobre un suelo de piedra fria"
+      ],
+      "narracion_short": [
+        "Si solo eres capaz de funcionar cuando la habitacion esta templada y la comida es deliciosa, eres un rehen del confort.",
+        "Los antiguos estoicos practicaban la incomodidad voluntaria: ayunaban, vestian con austeridad y caminaban bajo la lluvia.",
+        "El objetivo es saber con certeza que si lo pierdes todo mañana, seguiras siendo indestructible. Busca la friccion hoy."
+      ],
+      "narracion_largo": [
+        "El confort moderno es una trampa silenciosa. Te adormece, ablanda tu cuerpo y hace que cualquier imprevisto te parezca una tragedia insuperable.",
+        "Seneca le recomendaba a su amigo Lucilio separar unos dias cada mes para comer poco y vestir con aspereza, para preguntarse si eso era lo que tanto temia.",
+        "Cuando eliges voluntariamente pasar frio o empujar tu cuerpo al agotamiento, le quitas al destino su poder para asustarte.",
+        "La mente humana necesita recordar que el dolor es un visitante pasajero, no un tirano permanente.",
+        "No esperes a que una crisis te quite tus comodidades para descubrir tu temple. Entrena tu resistencia todos los dias en las pequeñas decisiones.",
+        "Quien domina lo dificil por eleccion propia, jamas sera sorprendido por la crudeza del mundo."
+      ]
+    },
+    {
+      "id": "amor_fati_nietzsche",
+      "name": "Amor Fati: Ama tu Destino, Incluso el Fuego",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Friedrich Nietzsche & Epicteto",
+      "hook": "No desees que las cosas ocurran como tu quieres; desea que ocurran tal como ocurren.",
+      "description": "La suprema postura ante la vida: no conformarse ni resignarse con el dolor, sino amarlo como el combustible indispensable de la grandeza.",
+      "keywords_en": [
+        "roaring fire flames slow motion dark embers",
+        "man standing cliff edge looking storm sea dark",
+        "golden kintsugi cracked bowl gold repair dramatic",
+        "dark stormy clouds moving fast sunset dramatic"
+      ],
+      "escenarios": [
+        "fuego ardiente con brasas doradas flotando en la oscuridad en camara lenta",
+        "silueta de un hombre firme en el borde de un acantilado mirando un mar tempestuoso",
+        "cuenco de ceramica negra reparado con cicatrices de oro puro kintsugi",
+        "nubes oscuras de tormenta abriendose con un rayo de sol dorado al atardecer"
+      ],
+      "narracion_short": [
+        "Resignarse es de debiles. Quejarse es de perdedores. El guerrero hace algo mucho mas radical: ama cada herida del camino.",
+        "Amor Fati: no desees una vida sin cicatrices. Cada traicion, cada fracaso y cada caida fue el cincel que esculpio tu fuerza.",
+        "Abraza el fuego. Conviertete en el combustible que transforma cualquier tormenta en victoria."
+      ],
+      "narracion_largo": [
+        "Friedrich Nietzsche formulo su formula para la grandeza humana en dos palabras latinas: Amor Fati, amar el destino.",
+        "No se trata de tolerar los golpes de la vida con amargura, ni de lamentarse por lo que pudo haber sido.",
+        "Se trata de mirar hacia atras a tus peores noches y decir: no cambiaria ni un solo segundo, porque me convirtieron en quien soy hoy.",
+        "El fuego consume la madera debil, pero aviva la llama del gran incendio. Todo lo que te sucede es material de combustion para tu caracter.",
+        "Deja de pelear contra la realidad. Lo que ya ocurrio no puede cambiarse; tu actitud frente al presente lo es todo.",
+        "Ama tu dolor, ama tu esfuerzo y ama tu lucha. Eres el heroe de tu propia epopeya."
+      ]
+    },
+    {
+      "id": "el_arte_de_no_reaccionar",
+      "name": "El Arte de la No Reaccion: Nada Puede Ofenderte",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Epicteto",
+      "hook": "Si alguien logra hacerte perder la calma, te acaba de convertir en su prisionero.",
+      "description": "El autodominio estoico ante los insultos y provocaciones: la distancia de tres segundos entre el estimulo y la respuesta.",
+      "keywords_en": [
+        "stoic roman marble face dark shadow lighting",
+        "water surface perfectly still droplet ripple dark",
+        "man walking through crowded busy street unbothered dark",
+        "deep dark ocean abyss calm depths"
+      ],
+      "escenarios": [
+        "rostro sereno de estatua romana de marmol con sombras dramaticas",
+        "superficie de agua completamente calma sin una sola turbulencia",
+        "hombre caminando con calma imperturbable en medio de una multitud caotica",
+        "profundidades oscuras de un oceano inmovil y majestuoso"
+      ],
+      "narracion_short": [
+        "Cualquier idiota puede enfadarse y gritar. Mantenerse en silencio y responder con calma es el mayor superpoder del mundo.",
+        "Epicteto decia: si un hombre te insulta, recuerda que solo te daña si tu decides aceptar la ofensa como tuya.",
+        "No reacciones. Analiza, respira y manten tu corona en alto. Quien domina sus emociones, gobierna a los demas."
+      ],
+      "narracion_largo": [
+        "Observa como vive la mayoria de la gente: como marionetas emocionales cuyos hilos son jalados por cualquier comentario ajeno.",
+        "Basta una palabra despectiva para arruinarles el dia entero. Han entregado la llave de su paz mental a completos extraños.",
+        "El sabio estoico construye un castillo interior inexpugnable. Entre el insulto y tu respuesta existe un espacio sagrado de libertad.",
+        "Cuando un perro ladra al pasar una caravana, la caravana no se detiene; continua su marcha hacia su destino.",
+        "Tu tiempo y tu energia son demasiado sagrados para malgastarlos en confrontaciones mediocres que no construyen nada.",
+        "Aprende a sonreir ante el ataque, a guardar silencio ante la provocacion y a dejar que tus acciones demuestren tu temple."
+      ]
+    },
+    {
+      "id": "cleantes_la_fuerza_de_la_voluntad",
+      "name": "Cleantes: La Fuerza de Cargar Agua en la Noche",
+      "category": "estoicismo_disciplina",
+      "filosofo_figura": "Cleantes de Aso",
+      "hook": "El destino guia a quien lo sigue con voluntad, y arrastra a quien se resiste.",
+      "description": "El pugilista que acarreaba agua en pozos durante la noche para poder estudiar filosofia durante el dia sin depender de nadie.",
+      "keywords_en": [
+        "heavy bucket water well stone dark night",
+        "ancient greek parchment scroll candle shadow",
+        "man carrying heavy stone block dark dramatic",
+        "starry night sky milky way dark silhouette"
+      ],
+      "escenarios": [
+        "cubo pesado sacando agua de un pozo de piedra en noche oscura",
+        "manuscrito antiguo a la luz de una vela tenue",
+        "hombre cargando un bloque de piedra con postura firme",
+        "cielo estrellado infinito sobre silueta de ruinas griegas"
+      ],
+      "narracion_short": [
+        "Cleantes no tenia dinero ni privilegios. Trabajaba cargando agua toda la noche en Atenas solo para poder estudiar de dia.",
+        "Cuando le preguntaron por que no elegia un camino mas facil, respondio: quien domina su propio cuerpo jamas sera esclavo de un amo.",
+        "No busques atajos. Abraza el esfuerzo silencioso que nadie aplaude, porque ahi se forja la grandeza."
+      ],
+      "narracion_largo": [
+        "Cleantes llego a Atenas con solo cuatro dracmas en el bolsillo y las manos callosas de un boxeador.",
+        "Para ganarse el sustento sin pedir limosna, pasaba las noches extrayendo agua de los pozos de los jardineros.",
+        "Durante el dia, con los ojos cansados pero el espiritu encendido, escuchaba a Zenon de Citio y escribia notas sobre conchas de ostras porque no podia pagar pergamino.",
+        "Llego a ser el segundo lider de la escuela estoica, respetado por reyes y emperadores por su integridad absoluta.",
+        "Nos sobran quejas y nos falta hambre de superacion. Si Cleantes forjo su sabiduria cargando agua en la noche, tu puedes conquistar tus metas hoy.",
+        "El destino guia al que quiere, y arrastra al que se resiste. Elige marchar con orgullo."
+      ]
+    }
+  ],
+  "mentalidad_elite": [
+    {
+      "id": "aislamiento_seis_meses",
+      "name": "El Modo Monje: 6 Meses de Aislamiento y Foco",
+      "category": "mentalidad_elite",
+      "filosofo_figura": "David Goggins & Nikola Tesla",
+      "hook": "Dame 6 meses de silencio absoluto y dedicación ciega, y no reconocerás a la persona que eras.",
+      "description": "El protocolo de enfoque extremo donde eliminas el ruido exterior, las fiestas y la validación social para reconstruir tu cuerpo, tu mente y tus finanzas.",
+      "keywords_en": [
+        "lone man hood dark study laptop intense focus",
+        "boxing gym heavy bag silhouette sweat dark",
+        "alarm clock 4am dark morning bedroom shadows",
+        "dark staircase leading up to single light beam"
+      ],
+      "escenarios": [
+        "hombre con capucha trabajando concentrado frente a pantallas en cuarto oscuro",
+        "boxeador golpeando saco pesado en gimnasio solitario a oscuras",
+        "reloj digital marcando las cuatro de la madrugada mientras se enciende una luz",
+        "escalera de caracol de hormigón en penumbra con un rayo de luz en la cima"
+      ],
+      "narracion_short": [
+        "Dame seis meses de desaparición total: cero fiestas, cero distracciones y foco obsesivo en tu meta.",
+        "La gente promedio necesita validación constante cada semana. La mente de élite sabe trabajar en la oscuridad durante meses sabiendo que la luz llegará sola.",
+        "Sacrifica lo que eres por lo que quieres llegar a ser. Enciérrate, paga el precio y deja que tus resultados hagan todo el ruido."
+      ],
+      "narracion_largo": [
+        "Nikola Tesla solía decir: 'Sé solitario, ese es el secreto de la invención; sé solitario, ahí es cuando nacen las grandes ideas'. La historia no la escriben quienes buscan encajar en el rebaño.",
+        "Vivimos intoxicados de ruido, de vidas ajenas vistas a través de pantallas brillantes y de la necesidad compulsiva de demostrarle a desconocidos que estamos teniendo éxito.",
+        "El Modo Monje es una ruptura radical con esa farsa. Es un pacto privado contigo mismo: durante seis meses eliminas el alcohol, el azúcar de la dopamina digital, las conversaciones vacías y el victimismo.",
+        "Al principio dolerá. Tu cerebro exigirá la dosis barata de estímulos a la que lo acostumbraste. Te sentirás solo, y tus conocidos se preguntarán qué te ha pasado. Deja que sospechen.",
+        "En ese periodo de aparente silencio, vas a leer los libros que otros abandonan, vas a entrenar cuando el resto duerme y vas a construir las bases de tu independencia económica.",
+        "Cuando finalmente salgas de ese túnel, no tendrás que decir una sola palabra. Tu mirada, tu postura y tu realidad habrán cambiado para siempre."
+      ]
+    },
+    {
+      "id": "destruir_dopamina_barata",
+      "name": "Destruye la Dopamina Barata: El Secreto del Enfoque",
+      "category": "mentalidad_elite",
+      "filosofo_figura": "Andrew Huberman & Neurociencia",
+      "hook": "No eres perezoso: tienes el cerebro secuestrado por recompensas que no te has ganado.",
+      "description": "Cómo los algoritmos de redes sociales y el consumo pasivo destruyen tus receptores de dopamina, impidiendo que puedas concentrarte en tus verdaderas metas.",
+      "keywords_en": [
+        "smartphone screen glowing face dark room empty gaze",
+        "brain neural synapses firing electric pulses dark",
+        "man splashing cold water face mirror morning",
+        "writing notebook fountain pen clean minimalist desk"
+      ],
+      "escenarios": [
+        "rostro iluminado solo por la luz azul de un teléfono en una habitación oscura",
+        "sinapsis neuronales disparando impulsos eléctricos en un fondo negro",
+        "hombre salpicándose agua fría en la cara frente al espejo al amanecer",
+        "escritorio minimalista con libreta y pluma estilográfica bajo luz natural"
+      ],
+      "narracion_short": [
+        "No eres vago ni te falta fuerza de voluntad: tienes los receptores de dopamina completamente quemados.",
+        "Cada vez que deslizas la pantalla sin rumbo, tu cerebro recibe placer gratis sin esfuerzo alguno. Por eso sentarte a estudiar o trabajar te parece una tortura insoportable.",
+        "Reinaicia tu sistema hoy mismo. Elimina el estímulo basura, recupera tu atención y verás cómo tu ambición vuelve a arder."
+      ],
+      "narracion_largo": [
+        "La dopamina no es la molécula del placer; es la molécula de la anticipación, del deseo y de la búsqueda implacable. Es el motor biológico que impulsó a nuestros antepasados a cazar, explorar y construir civilizaciones.",
+        "Pero en el siglo veintiuno, ingenieros de software millonarios han diseñado algoritmos cuyo único objetivo es hackear ese circuito biológico para mantenerte pasivo frente a una pantalla.",
+        "Recibes la gratificación de un cazador exitoso simplemente moviendo el pulgar sobre un cristal mientras estás tumbado en un sofá. El resultado es devastador: apatía, niebla mental y parálisis por análisis.",
+        "Para recuperar el control, debes someterte a un ayuno de dopamina barata. Deja el teléfono en otra habitación durante las primeras dos horas del día. Abraza el aburrimiento: es en el silencio donde tu mente vuelve a ser creativa.",
+        "Aprende a encontrar placer en la fricción del esfuerzo genuino. Cuando el camino es difícil, la recompensa no solo es dulce: es duradera y no te deja un vacío en el estómago.",
+        "Quien controla su foco de atención en un mundo hiperdistraído tiene un superpoder equivalente a la magia. Protege tu mente como la fortaleza más preciada."
+      ]
+    },
+    {
+      "id": "nadie_vendra_salvarte",
+      "name": "Nadie Vendrá a Salvarte: Responsabilidad Radical",
+      "category": "mentalidad_elite",
+      "filosofo_figura": "Jocko Willink",
+      "hook": "El momento más liberador de tu vida es cuando aceptas que nadie vendrá a rescatarte.",
+      "description": "El principio de la responsabilidad extrema: ni el gobierno, ni tus padres, ni la suerte te deben nada. Tu destino depende exclusivamente de lo que hagas hoy.",
+      "keywords_en": [
+        "lone soldier walking through smoke battlefield silhouette",
+        "determined man running uphill rain dark storm",
+        "mirror reflection intense eye contact serious look",
+        "lion staring calmly into distance savanna golden hour"
+      ],
+      "escenarios": [
+        "soldado en soledad cruzando un campo de niebla y humo con paso firme",
+        "atleta corriendo cuesta arriba bajo una lluvia torrencial sin vacilar",
+        "primer plano de ojos determinados mirándose fijamente en el espejo",
+        "león macho observando el horizonte con calma serena y poder contenido"
+      ],
+      "narracion_short": [
+        "Nadie vendrá a salvarte. Ningún político, ninguna pareja ideal ni ningún golpe de suerte resolverá tus problemas por ti.",
+        "El día que dejas de culpar a tu pasado, a tu familia o a la economía, es el día en que recuperas las riendas de tu destino.",
+        "Todo lo que tienes hoy es resultado de tus decisiones. Si no te gusta, cámbialas ahora mismo."
+      ],
+      "narracion_largo": [
+        "Durante años nos han vendido el mito del salvador: la fantasía infantil de que tarde o temprano alguien reconocerá nuestro talento oculto y nos sacará del pozo sin que tengamos que sangrar.",
+        "Es una mentira cómoda que adormece a millones de personas. La realidad es mucho más cruda, pero infinitamente más hermosa: a nadie le importa tu sufrimiento tanto como a ti.",
+        "El concepto de Responsabilidad Extrema no significa que todo lo malo que te ocurre sea tu culpa; significa que cómo respondes a lo que te ocurre es cien por ciento tu responsabilidad.",
+        "Si naciste en la pobreza, no fue tu elección; pero si mueres en la mediocridad sin haber luchado cada día por salir de ella, esa sí habrá sido tu sentencia.",
+        "Mírate al espejo esta noche. La única persona capaz de transformar tu realidad, de sanar tus heridas y de construir tu libertad financiera está parada exactamente al otro lado del cristal.",
+        "Deja las quejas para los débiles. Carga tu peso, ajusta la mochila y da el siguiente paso sin esperar aplausos."
+      ]
+    },
+    {
+      "id": "dolor_disciplina_arrepentimiento",
+      "name": "Elige tu Dolor: Disciplina o Arrepentimiento",
+      "category": "mentalidad_elite",
+      "filosofo_figura": "Jim Rohn",
+      "hook": "Todos debemos sufrir uno de dos dolores: el dolor de la disciplina o el dolor del arrepentimiento.",
+      "description": "La disciplina pesa onzas, pero el arrepentimiento pesa toneladas. Una reflexión sobre el precio innegociable del éxito frente al costo devastador de la pereza.",
+      "keywords_en": [
+        "old man sitting bench looking distance regretful",
+        "young athlete training hard shadow boxing dark",
+        "crossroads sign fog two paths dark moody cinematic",
+        "mountain peak sunrise golden light glorious achievement"
+      ],
+      "escenarios": [
+        "anciano solitario en un banco mirando hacia la nada con nostalgia",
+        "joven boxeador entrenando con sombra en un sótano iluminado por una bombilla",
+        "encrucijada de dos caminos envuelta en niebla con señales antiguas",
+        "cumbre de montaña dorada por los primeros rayos del sol al amanecer"
+      ],
+      "narracion_short": [
+        "La vida te va a hacer sufrir, quieras o no. La única decisión que tienes es elegir qué dolor estás dispuesto a soportar.",
+        "El dolor de la disciplina pesa unos gramos al día: levantarse temprano, comer limpio y entrenar. El dolor del arrepentimiento pesa toneladas y dura toda la vida.",
+        "Paga el precio ahora o paga los intereses después con lágrimas. La elección es tuya."
+      ],
+      "narracion_largo": [
+        "No existe la opción indolora en este mundo. Creer que evitando el esfuerzo estás evitando el sufrimiento es la ilusión más peligrosa de la mente humana.",
+        "El dolor de la disciplina es temporal. Dura la hora que pasas en el gimnasio, los minutos que resistes el impulso de procrastinar o el sudor de terminar un proyecto difícil.",
+        "En cambio, el dolor del arrepentimiento es un veneno lento y silencioso. Llega a los cuarenta, a los sesenta o en tu lecho de muerte, cuando mires atrás y te des cuenta de todo lo que pudiste haber sido pero nunca te atreviste a intentar.",
+        "Ese dolor no quema los músculos: corroe el alma. Te susurra al oído cada noche: '¿Y si lo hubieras intentado de verdad? ¿Y si no te hubieras rendido tan fácil?'.",
+        "No permitas que ese fantasma habite en tu vejez. Abraza la incomodidad del día a día como el mejor de tus amigos. Cada gota de sudor hoy es un escudo contra el remordimiento de mañana.",
+        "Levántate con convicción inquebrantable. Cuando el cuerpo te pida parar, recuérdale quién manda y da una repetición más."
+      ]
+    },
+    {
+      "id": "goggins_mente_callosa",
+      "name": "Mente Callosa: Destruyendo el Limite del 40%",
+      "category": "mentalidad_elite",
+      "filosofo_figura": "David Goggins",
+      "hook": "Cuando tu mente te grita que ya no puedes mas, solo has llegado al 40% de tu capacidad real.",
+      "description": "La regla del 40 por ciento y la forja de una mente callosa mediante la repeticion implacable de lo que odias hacer.",
+      "keywords_en": [
+        "athlete running alone dark rain night asphalt",
+        "pullup bar silhouette man training dark gritty",
+        "boxing fighter wrapped hands looking mirror intense",
+        "dark mountain path fog steep incline rocks"
+      ],
+      "escenarios": [
+        "atleta solitario corriendo bajo la lluvia torrencial en carretera oscura",
+        "silueta de hombre haciendo dominadas en barra de hierro en sombras",
+        "peleador vendandose las manos frente a un espejo gastado con mirada de acero",
+        "sendero empinado de montaña rocosa perdiendose entre la niebla densa"
+      ],
+      "narracion_short": [
+        "Tu cerebro no fue diseñado para hacerte exitoso: fue diseñado para mantenerte comodo y a salvo.",
+        "Por eso, al primer rastro de dolor o fatiga, te manda la orden de parar. Ignoralo. En ese exacto momento apenas estas al cuarenta por ciento.",
+        "Forja callos en tu mente. Haz justo lo que no quieres hacer, y romperas todos tus limites."
+      ],
+      "narracion_largo": [
+        "Las manos de un obrero se llenan de callos gruesos para protegerse del roce constante de las herramientas pesadas.",
+        "Tu mente funciona exactamente igual. Si la proteges en una burbuja de sabanas suaves y comodidad facil, cualquier problema la destrozara.",
+        "Para forjar una mente callosa tienes que llevarla deliberadamente a la incomodidad todos los dias: el entrenamiento duro, la lectura densa, la disciplina silenciosa.",
+        "La voz de la mediocridad siempre te susurrara que descanses hoy. Esa voz es tu mayor enemigo.",
+        "Aprende a amar el esfuerzo incomodo. Ahi es donde se mueren las dudas y donde nace el respeto por ti mismo.",
+        "No compitas contra nadie mas alla de la persona que viste en el espejo esta mañana. Vence a tu version debil."
+      ]
+    },
+    {
+      "id": "la_hora_de_la_victoria_4am",
+      "name": "El Club de las 4 AM: Ganar la Batalla en Penumbra",
+      "category": "mentalidad_elite",
+      "filosofo_figura": "Jocko Willink & Kobe Bryant",
+      "hook": "Mientras el mundo duerme, los imperios se construyen en silencio.",
+      "description": "Levantarse antes del amanecer no es una rutina matutina: es una declaracion de guerra contra la pereza y la primera victoria psicologica del dia.",
+      "keywords_en": [
+        "digital clock 04 00 dark room neon glow",
+        "running shoes tying laces dark floor morning",
+        "empty dark city streets dawn mist silent",
+        "sunrise mountain silhouette gold light horizon"
+      ],
+      "escenarios": [
+        "reloj digital marcando exactamente las 04:00 en una habitacion en penumbra",
+        "manos atando los cordones de zapatillas deportivas sobre suelo rustico",
+        "calles desiertas de una ciudad iluminadas solo por farolas bajo la niebla matutina",
+        "primer destello dorado del amanecer cortando la silueta de los picos montañosos"
+      ],
+      "narracion_short": [
+        "Son las cuatro de la mañana. Tu cama esta tibia, el mundo duerme y nadie te esta mirando.",
+        "En ese segundo exacto decides si eres el arquitecto de tu vida o un espectador de las vidas ajenas.",
+        "Vence a tu propia mente antes de que salga el sol. Quien gana la madrugada, gana el dia."
+      ],
+      "narracion_largo": [
+        "Hay una magia implacable en las horas en que el resto de la humanidad descansa. Cero llamadas, cero notificaciones, cero ruido social.",
+        "Ese es tu laboratorio sagrado. Cuando te levantas mientras los demas sueñan, ya vas con horas de ventaja psicologica sobre tu competencia.",
+        "No se trata simplemente de dormir menos; se trata de vivir con proposito y urgencia.",
+        "Kobe Bryant no llegaba al gimnasio a las cuatro de la mañana por talento: llegaba porque su hambre de grandeza no le permitia ser segundo.",
+        "La primera decision de tu jornada es si pospones la alarma o si saltas al combate. Si pierdes la batalla contra tu despertador, ya perdiste el dia entero.",
+        "Domina tu cuerpo, forja tu rutina y levantate a conquistar tus sueños."
+      ]
+    },
+    {
+      "id": "foco_laser_deep_work",
+      "name": "Deep Work: Como Superar al 99% con Enfoque Radical",
+      "category": "mentalidad_elite",
+      "filosofo_figura": "Cal Newport & Carl Jung",
+      "hook": "El ser humano promedio no puede concentrarse por 10 minutos. Quien domina el foco domina el mundo.",
+      "description": "En una economia de distraccion hiperactiva, la habilidad de sumergirse durante horas en trabajo profundo es el mayor multiplicador de riqueza.",
+      "keywords_en": [
+        "macro human eye pupil dilating intense focus dark",
+        "man writing notes dark wooden desk library lamp",
+        "chess board pieces dark moody shallow depth of field",
+        "fiber optic cables glowing data light streams dark"
+      ],
+      "escenarios": [
+        "primer plano extremo del iris humano dilatandose con concentracion intensa",
+        "hombre anotando bocetos en un escritorio de madera maciza bajo una lampara calida",
+        "tablero de ajedrez con el rey en foco y el resto del fondo desenfocado en penumbra",
+        "corrientes de luz dorada fluyendo a traves de cables opticos en la oscuridad"
+      ],
+      "narracion_short": [
+        "Estamos viviendo en la era de los cerebros fragmentados. La gente cambia de pantalla cada diez segundos y se pregunta por que no avanza.",
+        "Si logras sentarte tres horas seguidas sin tocar tu telefono, enfocado en una sola tarea dificil, estas en la elite.",
+        "Apaga el ruido. Entra en profundidad. La maestria exige devocion absoluta."
+      ],
+      "narracion_largo": [
+        "Carl Jung se retiraba a una torre de piedra sin telefono para escribir las obras que transformaron la psicologia moderna.",
+        "Comprendia que las ideas trascendentales no nacen en medio del bullicio de los pasillos ni en la urgencia de responder mensajes vacios.",
+        "Hoy la distraccion es un negocio de billones de dolares diseñado para monetizar tu falta de autocontrol.",
+        "El trabajo profundo es la habilidad de concentrarte sin distracciones en una tarea cognitivamente exigente hasta alcanzar el flujo total.",
+        "Una hora de trabajo profundo vale mas que ocho horas de fingir que trabajas mientras miras redes sociales.",
+        "Cierra la puerta, silencia el mundo exterior y sumergete en tu obra maestra. Ahi radica tu ventaja."
+      ]
+    },
+    {
+      "id": "hambre_insaciable_confort",
+      "name": "El Hambre Insaciable: Por Que el Confort te Destruye",
+      "category": "mentalidad_elite",
+      "filosofo_figura": "Mike Tyson & Cus D'Amato",
+      "hook": "El confort es el cementerio donde van a morir los mejores talentos de la historia.",
+      "description": "Como la comodidad prematura debilita el espiritu de lucha y por que los mas grandes mantienen siempre la mentalidad del primer dia.",
+      "keywords_en": [
+        "wolf howling snowy mountain summit dark storm",
+        "young boxer shadowboxing dark industrial warehouse",
+        "roaring lion face close up dark moody golden eyes",
+        "iron anvil hammer sparks flying dark workshop"
+      ],
+      "escenarios": [
+        "lobo solitario aullando en la cima de un pico nevado bajo cielo de tormenta",
+        "boxeador tirando golpes de sombra en un almacen industrial abandonado",
+        "rostro de leon de perfil en la oscuridad con ojos dorados intensos",
+        "chispas incandescentes saltando al golpear un yunque de hierro con martillo"
+      ],
+      "narracion_short": [
+        "El mayor peligro no es fracasar: el mayor peligro es tener un pequeño exito y acomodarte en el sillon de los satisfechos.",
+        "El hambre de cuando no tenias nada era tu mayor arma. No la pierdas cuando empieces a ganar.",
+        "Sigue entrenando como si fueras el retador, no el campeon. El confort ablanda al lobo."
+      ],
+      "narracion_largo": [
+        "Cus D'Amato le repetia a un joven Mike Tyson: 'El heroe y el cobarde sienten exactamente el mismo miedo. La unica diferencia es lo que hacen con el'.",
+        "Cuando tienes hambre y la espalda contra la pared, tu enfoque es letal. Pero en cuanto llegan los primeros aplausos, la tentacion de relajarse es inmensa.",
+        "La historia esta repleta de guerreros invencibles que fueron derrotados no en el campo de batalla, sino en los banquetes del palacio.",
+        "El confort te hace creer que ya pagaste tu cuota, pero el exito nunca se compra: solo se alquila, y el alquiler se paga todos los dias.",
+        "Manten la sencillez en tus habitos, el rigor en tu cuerpo y la ferocidad en tus proyectos.",
+        "Permanece hambriento. Permanece despierto. La complacencia es el veneno de los grandes."
+      ]
+    }
+  ],
+  "leyes_del_poder_exito": [
+    {
+      "id": "ganar_en_silencio",
+      "name": "La Ley del Silencio: Nunca Muestres Tus Cartas",
+      "category": "leyes_del_poder_exito",
+      "filosofo_figura": "Robert Greene & Sun Tzu",
+      "hook": "Trabaja en silencio. Que el éxito haga todo el ruido.",
+      "description": "Por qué contar tus metas antes de tiempo libera dopamina prematura y atrae la envidia de los mediocres. Las grandes conquistas se planifican en las sombras.",
+      "keywords_en": [
+        "man in elegant dark suit fixing cufflinks shadow",
+        "luxury chess board dark lighting strategic move",
+        "wolf walking silently dark forest night eyes glowing",
+        "skyscraper top floor window city lights reflections"
+      ],
+      "escenarios": [
+        "hombre en traje oscuro ajustándose los gemelos en penumbra elegante",
+        "tablero de ajedrez con mano moviendo una pieza reina con precisión",
+        "lobo solitario caminando sin hacer ruido por un bosque nevado nocturno",
+        "vista panorámica de una metrópolis desde el piso más alto de un rascacielos"
+      ],
+      "narracion_short": [
+        "El mayor error de los novatos es anunciar sus planes al mundo antes de haber puesto la primera piedra.",
+        "Cuando cuentas tus metas, tu cerebro libera dopamina como si ya las hubieras conseguido, y además alertarás a quienes no quieren verte triunfar.",
+        "Mueve tus fichas en la oscuridad. Sonríe, mantén el perfil bajo y deja que tus resultados hablen por ti."
+      ],
+      "narracion_largo": [
+        "En El Arte de la Guerra, Sun Tzu dictó una máxima que los estrategas han seguido durante milenios: 'Que tus planes sean tan oscuros e impenetrables como la noche, y cuando te muevas, cae como un rayo'.",
+        "Vivimos en una cultura de ostentación prematura, donde la gente publica fotos de libros que no ha leído y anuncia negocios que aún no han facturado un solo centavo.",
+        "La ciencia moderna ha demostrado que cuando revelas un objetivo ambicioso a tus amigos, los elogios que recibes engañan a tu subconsciente haciéndole creer que ya completaste la tarea, reduciendo drásticamente tu impulso real.",
+        "Además, el mundo está lleno de personas mediocres que no toleran ver a otros escapar de la jaula. Al compartir tus proyectos, solo invitas a la duda ajena y al sabotaje encubierto.",
+        "Adopta la elegancia del silencio. No discutas tus ambiciones con mentes pequeñas. Construye tus imperios ladrillo a ladrillo, en soledad y sin alardes.",
+        "Llegará el día en que tu impacto sea tan monumental que nadie podrá ignorarlo. Hasta entonces, que tu firma sea la discreción absoluta."
+      ]
+    },
+    {
+      "id": "poder_del_no",
+      "name": "El Poder de Decir 'No' Sin Titubear",
+      "category": "leyes_del_poder_exito",
+      "filosofo_figura": "Steve Jobs & Derek Sivers",
+      "hook": "Cada vez que dices 'sí' por compromiso a otros, te estás diciendo 'no' a ti mismo.",
+      "description": "Aprender a rechazar compromisos banales, amistades improductivas y favores que drenan tu energía es el filtro definitivo para proteger tu grandeza.",
+      "keywords_en": [
+        "confident businessman walking away from meeting room",
+        "closed heavy iron gate locked chains dark moody",
+        "man standing solitary ocean cliff wind blowing coat",
+        "lion turning head ignoring hyenas savanna dust"
+      ],
+      "escenarios": [
+        "ejecutivo seguro cerrando la puerta y alejándose con paso firme",
+        "portón de hierro forjado cerrándose con cerrojo pesado",
+        "silueta solitaria en lo alto de un acantilado mirando al horizonte",
+        "león imponente que gira la cabeza ignorando a los carroñeros"
+      ],
+      "narracion_short": [
+        "Decir que sí a todo no te hace una buena persona: te convierte en un esclavo de las prioridades ajenas.",
+        "Los hombres y mujeres más influyentes del mundo son obsesivamente selectivos con su tiempo. Si algo no es un '¡Rotundamente sí!', entonces debe ser un no.",
+        "Aprende a decir no sin pedir disculpas. Tu futuro te agradecerá el coraje de haber puesto límites hoy."
+      ],
+      "narracion_largo": [
+        "Steve Jobs solía recordar que la innovación no consiste en decir sí a todo, sino en decir no a cientos de buenas ideas para poder concentrarse en la única que cambiará las reglas del juego.",
+        "El miedo al rechazo y la necesidad de complacer son las cadenas más comunes que atan al ser humano a vidas mediocres. Decimos que sí a invitaciones aburridas, a favores abusivos y a reuniones que pudieron ser un mensaje.",
+        "Cada vez que cedes a la presión social por no incomodar a alguien, estás hipotecando los minutos que debiste dedicar a tus hijos, a tu salud o a tu proyecto más sagrado.",
+        "El respeto no se gana estando siempre disponible para todos; se gana demostrando que tu tiempo tiene un valor incalculable y que no permites intrusos en tu santuario de trabajo.",
+        "No necesitas inventar excusas elaboradas ni pedir perdón por proteger tu energía. Un 'no puedo en este momento' firme y cortés es suficiente para cualquier persona madura.",
+        "Filtra tu círculo con rigor espartano. Quien se ofenda por tus límites saludables demuestra que solo te quería por lo que podía extraer de ti."
+      ]
+    },
+    {
+      "id": "construye_tu_imperio",
+      "name": "Construye tu Imperio o Serás Empleado del de Otro",
+      "category": "leyes_del_poder_exito",
+      "filosofo_figura": "Farrah Gray & Naval Ravikant",
+      "hook": "Si tú no construyes tus propios sueños, alguien te contratará para construir los suyos.",
+      "description": "La realidad económica del apalancamiento: el verdadero valor está en la propiedad, los activos y la creación de sistemas que trabajen por ti.",
+      "keywords_en": [
+        "modern architectural glass skyscraper rising to sky",
+        "entrepreneur analyzing stock charts multiple screens dark",
+        "hands rolling blueprints on wooden table vintage lights",
+        "gold coins stacks glowing light financial freedom"
+      ],
+      "escenarios": [
+        "rascacielos futurista de cristal elevándose imponente hacia las nubes",
+        "analista financiero frente a múltiples monitores en la noche",
+        "manos desenrollando planos arquitectónicos sobre mesa de roble",
+        "lingotes de oro y monedas brillando bajo una luz focal en la oscuridad"
+      ],
+      "narracion_short": [
+        "Cambiar tu tiempo por dinero tiene un límite biológico estricto: solo tienes 24 horas al día.",
+        "La verdadera riqueza no se mide por lo que gastas, sino por la cantidad de días que puedes vivir libremente sin tener que pedir permiso a un jefe.",
+        "Aprende a crear activos, a dominar la tecnología y a construir tu propio barco antes de que el muelle se hunda."
+      ],
+      "narracion_largo": [
+        "La escuela tradicional nos educó para ser piezas intercambiables en una maquinaria gigantesca: llegar a tiempo, obedecer órdenes y conformarnos con una jubilación incierta.",
+        "Pero las reglas de la economía han cambiado radicalmente. En la era digital, un solo individuo con una computadora y mentalidad estratégica puede construir lo que antes requería fábricas enteras.",
+        "El concepto de apalancamiento es la palanca que mueve el mundo moderno: código que corre sin dormir, contenido que educa a millones y capital que genera intereses mientras descansas.",
+        "No desprecies tu empleo actual si lo tienes; úsalo como el inversor principal de tu propio imperio. Cada sueldo que cobres debe tener una misión: financiar tu libertad a largo plazo.",
+        "Deja de gastar en apariencias para impresionar a gente que no te importa. Compra activos, adquiere habilidades de alto valor y vuélvete insustituible.",
+        "El camino del creador está lleno de incertidumbre, pero la recompensa es la posesión más valiosa que existe sobre la Tierra: la soberanía total sobre tu vida."
+      ]
+    },
+    {
+      "id": "ley_de_la_escasez",
+      "name": "Hazte Desear: La Ley de la Escasez y el Respeto",
+      "category": "leyes_del_poder_exito",
+      "filosofo_figura": "Robert Greene (Las 48 Leyes del Poder)",
+      "hook": "Demasiada presencia genera vulgaridad. Retirate a tiempo y tu valor se disparara.",
+      "description": "La decimosexta ley del poder: como la disponibilidad excesiva destruye el aura de respeto, mientras que la ausencia estrategica crea fascinacion.",
+      "keywords_en": [
+        "diamond glowing in dark black background macro",
+        "silhouette man walking away down dark corridor",
+        "ancient crown gold velvet shadows dramatic",
+        "luxury mechanical watch gears ticking dark macro"
+      ],
+      "escenarios": [
+        "diamante solitario brillando sobre terciopelo negro con reflejos nitidos",
+        "silueta de un hombre alejandose con paso firme por un pasillo en penumbra",
+        "corona de oro antigua reposando sobre cojin oscuro iluminada por un rayo de luz",
+        "engranajes de reloj suizo de alta gama moviendose con precision impecable"
+      ],
+      "narracion_short": [
+        "Lo que abunda en todas partes no vale nada. El agua es vital, pero se regala; el diamante no sirve para nada, pero cuesta una fortuna.",
+        "Si estas disponible para todo el mundo a cualquier hora, te trataran como a un objeto comun.",
+        "Aprende a retirarte. Que sientan tu ausencia, y entenderan tu verdadero valor."
+      ],
+      "narracion_largo": [
+        "En las cortes renacentistas, los nobles que se mostraban demasiado complacientes perdian rapidamente la consideracion del rey.",
+        "El ser humano desprecia inconscientemente aquello que tiene garantizado sin ningun esfuerzo.",
+        "La Ley de la Escasez rige en las finanzas y en la reputacion: cuanto mas dificil es acceder a ti, mayor es el respeto que generas.",
+        "Deja de responder mensajes al segundo. Deja de asistir a reuniones que no te aportan nada solo por compromiso.",
+        "Crea un aura de misterio alrededor de tu vida. Nadie necesita saber exactamente que estas tramando hasta que vean los resultados terminados.",
+        "Haz que tu presencia sea un honor y que tu silencio imponga respeto. El poder ama la sobriedad."
+      ]
+    },
+    {
+      "id": "oculta_tus_intenciones",
+      "name": "Oculta Tus Intenciones: La Estrategia del Silencio",
+      "category": "leyes_del_poder_exito",
+      "filosofo_figura": "Nicolas Maquiavelo",
+      "hook": "Nunca dejes que nadie sepa hacia donde apuntas hasta que la flecha haya dado en el blanco.",
+      "description": "Por que divulgar tus proyectos antes de tiempo agota tu energia psicologica y despierta la envidia de quienes buscaran sabotearte.",
+      "keywords_en": [
+        "chess game checkmate move dark dramatic light",
+        "shadow of man on stone wall mysterious dark",
+        "fox walking quietly through dark forest snow",
+        "archery bow being drawn slow motion dark"
+      ],
+      "escenarios": [
+        "mano moviendo una pieza de ajedrez en jaque mate con luz cenital",
+        "sombra de un hombre proyectada sobre una muralla de piedra en penumbra",
+        "zorro caminando con sigilo absoluto sobre la nieve en un bosque oscuro",
+        "arco tensandose en camara lenta a punto de soltar la flecha en la oscuridad"
+      ],
+      "narracion_short": [
+        "El novato cuenta sus planes a todo el mundo buscando aprobacion barata. El estratega trabaja en las sombras.",
+        "Cuando hablas de tus metas antes de lograrlas, tu cerebro libera dopamina falsa y despiertas a los envidiosos.",
+        "Cierra la boca. Afina tu punteria. Que se enteren de lo que estabas construyendo cuando ya sea imposible detenerte."
+      ],
+      "narracion_largo": [
+        "Maquiavelo advertia que el mayor error de un lider es revelar sus cartas antes de haber asegurado su posicion.",
+        "Vivimos en una cultura de sobreexposicion donde la gente anuncia en internet cada proyecto antes de haber puesto el primer ladrillo.",
+        "La psicologia ha demostrado que cuando cuentas una meta a otros, tu mente experimenta una satisfaccion prematura que reduce tu motivacion real.",
+        "Ademas, el mundo esta lleno de personas que intentaran sembrar dudas en tu camino.",
+        "Aprende a ser hermetico. Muestra amabilidad en el trato, pero guarda tus ambiciones bajo llave.",
+        "El arbol mas fuerte es aquel cuyas raices crecen en la oscuridad mas profunda antes de que su copa toque el cielo."
+      ]
+    },
+    {
+      "id": "juega_a_largo_plazo",
+      "name": "El Juego Infinito: Por Que la Paciencia Destruye la Impaciencia",
+      "category": "leyes_del_poder_exito",
+      "filosofo_figura": "Warren Buffett & Sun Tzu",
+      "hook": "La mayoria quiere hacerse rica en 3 meses y por eso siguen en el mismo lugar 10 años despues.",
+      "description": "El poder devastador del interes compuesto en la disciplina, el aprendizaje y los negocios: como los planes a largo plazo eliminan a toda tu competencia.",
+      "keywords_en": [
+        "giant ancient redwood tree majestic low angle dark",
+        "bricklayer laying bricks stone wall slow motion",
+        "water carving through stone rock canyon macro",
+        "gold bars stacked dark luxury vault lighting"
+      ],
+      "escenarios": [
+        "secuoya gigante centenaria elevandose majestuosa hacia el cielo nublado",
+        "albañil colocando ladrillos perfectos uno a uno con mortero en penumbra",
+        "corriente de agua erosionando una roca solida a lo largo del tiempo",
+        "lingotes de oro macizo apilados en una boveda de alta seguridad iluminada"
+      ],
+      "narracion_short": [
+        "La gente sobreestima lo que puede lograr en una semana y subestima radicalmente lo que puede construir en cinco años.",
+        "La impaciencia es la trampa de los mediocres: buscan atajos rapidos y terminan en el mismo pozo.",
+        "Elige un juego que valga la pena y juegalo durante una decada. La constancia diaria es una fuerza imparable."
+      ],
+      "narracion_largo": [
+        "La gota de agua no rompe la piedra por su fuerza, sino por su implacable constancia.",
+        "Vivimos en un mundo adicto a los resultados express: queremos perder peso en siete dias y ser sabios en una tarde.",
+        "Pero las cosas que verdaderamente importan solo se forjan con el interes compuesto del esfuerzo silencioso.",
+        "Cuando decides comprometerte con una vision a largo plazo, tu competencia desaparece, porque casi nadie tiene la paciencia para seguir cuando no hay aplausos.",
+        "No te desesperes si los resultados tardan en asomar. Debajo de la tierra, la semilla esta echando raices gigantescas.",
+        "Manten el rumbo, haz tu trabajo cada dia con devocion y deja que el tiempo trabaje a tu favor."
+      ]
+    },
+    {
+      "id": "domina_tu_ira_poder",
+      "name": "La Ira Destruye al Impulsivo: El Poder de la Frialdad",
+      "category": "leyes_del_poder_exito",
+      "filosofo_figura": "Julio Cesar & Marco Aurelio",
+      "hook": "Quien te hace enojar, te conquista. La ira es una confesion publica de debilidad.",
+      "description": "Como los grandes estrategas utilizan la calma glacial para desarmar a sus oponentes y tomar decisiones impecables bajo presion extrema.",
+      "keywords_en": [
+        "calm eye of tiger dark jungle shadows intense",
+        "iceberg submerged underwater deep blue dark cold",
+        "gladiator sword in stone ground battlefield smoke",
+        "chess clock ticking slow motion dark tournament"
+      ],
+      "escenarios": [
+        "mirada fija y serena de un tigre en penumbra entre follaje oscuro",
+        "masivo iceberg sumergido en aguas profundas y heladas",
+        "espada clavada firmemente en el suelo humeante tras la batalla",
+        "reloj de ajedrez marcando los segundos con precision inexorable"
+      ],
+      "narracion_short": [
+        "El hombre que estalla en gritos pierde el respeto al instante. El hombre que responde con una mirada fria y serena domina la sala.",
+        "La ira nubla el juicio y te hace cometer errores mortales. Conviertete en un bloque de hielo ante las provocaciones.",
+        "Respira, sonrie y mantente impenetrable. Tu calma es tu mayor armadura."
+      ],
+      "narracion_largo": [
+        "Julio Cesar era famoso por su capacidad de mantener una compostura serena incluso cuando sus legiones estaban al borde del colapso.",
+        "Comprendia que un general que pierde los estribos transmite panico a sus tropas y entrega la ventaja al enemigo.",
+        "En los negocios y en las relaciones cotidianas ocurre exactamente lo mismo: quien pierde los nervios, pierde el control de la situacion.",
+        "Cuando sientas que la sangre te hierve ante una injusticia o un insulto, date cuenta de que reaccionar con rabia es morder el anzuelo.",
+        "La verdadera fuerza no se manifiesta con golpes ni con gritos; se demuestra con la capacidad de sonreir ante la estupidez y seguir ejecutando tu plan.",
+        "Se frio en el juicio, calido en el trato y letal en la ejecucion."
+      ]
+    }
+  ],
+  "historias_resiliencia": [
+    {
+      "id": "resistencia_espartana",
+      "name": "Esparta y las Termópilas: Morir de Pie",
+      "category": "historias_resiliencia",
+      "filosofo_figura": "Leónidas I",
+      "hook": "Cuando el enemigo amenazó con que sus flechas taparían el sol, los espartanos respondieron: 'Mejor, pelearemos en la sombra'.",
+      "description": "La legendaria batalla donde 300 guerreros contuvieron a un ejército de cientos de miles mediante una disciplina inquebrantable y hermandad de hierro.",
+      "keywords_en": [
+        "spartan shield helmet bronze spear dark cinematic",
+        "ancient narrow gorge canyon stormy clouds dramatic",
+        "fire torches burning night ancient stone fortress",
+        "soldiers standing in phalanx wall shields bronze"
+      ],
+      "escenarios": [
+        "casco espartano de bronce y escudo abollado iluminados por antorchas",
+        "desfiladero rocoso estrecho bajo un cielo tormentoso cargado de relámpagos",
+        "fuego de antorchas en una muralla de piedra milenaria en la noche",
+        "falange de guerreros cerrando escudos codo a codo sin dar un paso atrás"
+      ],
+      "narracion_short": [
+        "En el paso de las Termópilas, trescientos hombres enfrentaron a un imperio colosal que amenazaba con devorar su patria.",
+        "No tenían superioridad numérica ni armas secretas: solo tenían una lealtad inquebrantable a su disciplina y la promesa de no retroceder jamás.",
+        "Cuando tus problemas parezcan abrumadores, recuerda la sangre de los guerreros: no te rindas, mantén tu línea y pelea."
+      ],
+      "narracion_largo": [
+        "En el año 480 antes de Cristo, el rey persa Jerjes marchó sobre Grecia con el ejército más numeroso que el mundo antiguo había presenciado. Reyes y ciudades enteras claudicaron aterrorizados.",
+        "Pero en Esparta la rendición no formaba parte del vocabulario. El rey Leónidas seleccionó únicamente a trescientos hombres, todos ellos padres con hijos varones para que su linaje continuara, y marchó hacia el estrecho paso de las Termópilas.",
+        "Cuando los heraldos persas exigieron que entregaran sus armas, Leónidas pronunció las inmortales palabras: 'Molon Labe': 'Ven y tómalas tú mismo'.",
+        "Durante tres días y tres noches, contra olas interminables de soldados de élite, la falange espartana resistió como una muralla de bronce inexpugnable. No peleaban por gloria individual; peleaban por el hermano que cubrían con su escudo.",
+        "Fueron traicionados por la espalda, pero su sacrificio encendió una llama que liberó a su pueblo y demostró para la eternidad que un puñado de hombres decididos puede desafiar al destino.",
+        "En tu vida diaria habrá momentos en que todo esté en tu contra. Cuando sientas que te acorralan, saca tu escudo espartano, planta los pies en la tierra y resiste."
+      ]
+    },
+    {
+      "id": "el_lobo_solitario",
+      "name": "La Sabiduría del Lobo Solitario",
+      "category": "historias_resiliencia",
+      "filosofo_figura": "Metáfora de la Naturaleza",
+      "hook": "El león y el tigre pueden ser más fuertes, pero el lobo nunca actúa en el circo.",
+      "description": "La lección de supervivencia, lealtad y paciencia del animal que sabe soportar los inviernos más crudos sin vender su libertad por migajas.",
+      "keywords_en": [
+        "lone wolf snow blizzard majestic eyes intense close up",
+        "wolf howling moon dark snowy mountain cliff",
+        "dense dark pine forest fog morning sunlight beams",
+        "wolf pack running through deep winter snow"
+      ],
+      "escenarios": [
+        "primer plano de lobo blanco y gris soportando ventisca de nieve con mirada firme",
+        "silueta de lobo aullando en lo alto de un risco helado bajo la luna llena",
+        "bosque tupido de pinos envuelto en niebla con haces de luz dorada",
+        "manada de lobos cruzando la nieve virgen en formación impecable"
+      ],
+      "narracion_short": [
+        "El lobo solitario no camina solo porque no pueda estar con otros: camina solo porque se niega a someterse a manadas cobardes.",
+        "Sabe que el invierno será duro y que tendrá que cazar en la noche más oscura, pero prefiere la intemperie antes que la jaula con comida asegurada.",
+        "No temas quedarte solo mientras construyes tu grandeza. Los leones y los lobos no marchan con ovejas."
+      ],
+      "narracion_largo": [
+        "En los bosques profundos del norte, cuando la manada expulsa a un lobo o cuando este decide marcharse, su probabilidad de supervivencia cae drásticamente. El frío es despiadado y las presas son difíciles.",
+        "La mayoría moriría en cuestión de semanas. Pero el lobo que sobrevive al destierro se transforma en algo extraordinario: sus sentidos se agudizan, su sigilo se vuelve letal y su resistencia física no conoce límites.",
+        "Muchos jóvenes hoy le temen a la soledad como si fuera una condena. Prefieren rodearse de amistades superficiales que los hunden en malos hábitos con tal de no pasar un viernes consigo mismos.",
+        "Aprende a amar tu propia compañía. La soledad elegida no es aislamiento; es el laboratorio donde descubres de qué estás hecho cuando nadie te está mirando.",
+        "Cuando dejas de buscar la aprobación de los demás, adquieres un poder que intimida a las masas dependientes. Te vuelves autosuficiente, calmado y letalmente enfocado.",
+        "Camina a través de tu propio invierno con la frente en alto. Cuando llegue la primavera, serás tú quien lidere la manada."
+      ]
+    },
+    {
+      "id": "victor_frankl_sentido",
+      "name": "Viktor Frankl: La Ultima de las Libertades Humanas",
+      "category": "historias_resiliencia",
+      "filosofo_figura": "Viktor Frankl",
+      "hook": "Al hombre se le puede arrebatar todo, salvo una cosa: la eleccion de su actitud ante el sufrimiento.",
+      "description": "El psiquiatra que sobrevivio a los campos de concentracion descubriendo que quien tiene un por que para vivir, puede soportar cualquier como.",
+      "keywords_en": [
+        "lone flower blooming through cracked concrete dark",
+        "barbed wire fence silhouette sunset dramatic",
+        "man walking through thick blizzard snow head down",
+        "sunrise breaking through prison window light ray"
+      ],
+      "escenarios": [
+        "pequeña flor solitaria brotando a traves de una grieta en hormigon armado",
+        "alambrada de espino en silueta contra un cielo rojo de atardecer dramatico",
+        "hombre caminando con la cabeza erguida contra una ventisca feroz de nieve",
+        "haz de luz dorada penetrando a traves de barrotes oscuros iluminando el polvo"
+      ],
+      "narracion_short": [
+        "Le quitaron su hogar, a su familia, su ropa y su nombre. Lo redujeron a un numero tatuado en el brazo en medio del infierno.",
+        "Y sin embargo, Viktor Frankl descubrio una verdad eterna: nadie puede robarte tu libertad interior para decidir como enfrentar el dolor.",
+        "Si tienes una causa digna por la cual luchar, podras soportar cualquier tormenta. Encuentra tu por que."
+      ],
+      "narracion_largo": [
+        "En los barracones helados de Auschwitz, donde el hambre y la muerte eran la moneda corriente, un hombre observaba la conducta humana.",
+        "Viktor Frankl noto que los prisioneros que perdian el sentido de su futuro morian a los pocos dias, aun teniendo salud fisica.",
+        "En cambio, aquellos que mantenian en su mente la mision que aun les quedaba por cumplir en el mundo, resistian lo indecible.",
+        "Quien tiene algo por que vivir es capaz de soportar casi cualquier como, escribio en su obra cumbre.",
+        "La vida no te debe nada. No te preguntes que espera la vida de ti, sino que respuesta vas a darle tu a la vida frente a tus circunstancias.",
+        "En tu hora mas oscura, recuerda: tu dignidad, tu coraje y tu temple son tu propiedad sagrada. Ningun tirano puede arrebatartelos."
+      ]
+    },
+    {
+      "id": "sun_tzu_el_arte_de_la_guerra",
+      "name": "Sun Tzu: Ganar la Batalla Antes de Combatir",
+      "category": "historias_resiliencia",
+      "filosofo_figura": "Sun Tzu",
+      "hook": "El guerrero victorioso gana primero y luego va a la guerra. El guerrero derrotado va primero y busca ganar.",
+      "description": "La sabiduria milenaria de El Arte de la Guerra: la preparacion meticulosa, el conocimiento de uno mismo y la maestria estrategica.",
+      "keywords_en": [
+        "ancient chinese warrior armor silhouette dark mist",
+        "stone mountain peaks above clouds aerial dark cinematic",
+        "old parchment scroll map candle light dark shadows",
+        "army banners fluttering in cold wind mountain pass"
+      ],
+      "escenarios": [
+        "armadura de guerrero oriental antiguo en silueta entre la bruma",
+        "picos montañosos afilados elevandose sobre un mar de nubes al amanecer",
+        "mapa estrategico dibujado en pergamino antiguo a la luz de una vela",
+        "estandartes militares ondeando con furia en un paso estrecho de montaña"
+      ],
+      "narracion_short": [
+        "El novato confia en la fuerza bruta y entra a la pelea a ciegas. El maestro estratega ya gano la partida en su mente antes de dar el primer paso.",
+        "Sun Tzu lo sentencio: conoce a tu enemigo y conocete a ti mismo, y en cien batallas jamas estaras en peligro.",
+        "Prepara el terreno, domina tu temperamento y deja que tu disciplina aplaste cualquier resistencia."
+      ],
+      "narracion_largo": [
+        "Hace dos mil quinientos años, en los reinos combatientes de la antigua China, el general Sun Tzu revoluciono para siempre el concepto del combate.",
+        "Su principio mas profundo era paradojico: la mayor victoria es aquella que se logra sin necesidad de desenvainar la espada.",
+        "El guerrero impulsivo corre a la batalla cegado por la soberbia; el estratega frio analiza el terreno y espera el momento exacto.",
+        "En tu vida diaria enfrentas batallas constantes: la pereza, las criticas, las deudas y la presion social.",
+        "No intentes resolver tus problemas con arrebatos de furia. Planifica en silencio, fortalece tus debilidades y actua con precision quirurgica.",
+        "Cuando estes listo por dentro, las circunstancias exteriores se alinearan a tu favor."
+      ]
+    },
+    {
+      "id": "samurais_codigo_bushido",
+      "name": "El Codigo Bushido: Las 7 Virtudes de la Espada",
+      "category": "historias_resiliencia",
+      "filosofo_figura": "Los Samurais de Japon",
+      "hook": "La muerte no es lo mas temible; lo verdaderamente tragico es vivir una vida vacia de honor.",
+      "description": "El sendero del guerrero japones: rectitud, coraje, benevolencia, respeto, honestidad, honor y lealtad hasta el ultimo aliento.",
+      "keywords_en": [
+        "samurai helmet kabuto close up dark shadow dramatic",
+        "katana blade reflection light edge razor sharp",
+        "cherry blossom petals falling dark stone temple",
+        "silhouette warrior bowing respectfully dark dramatic"
+      ],
+      "escenarios": [
+        "casco tradicional samurai kabuto con sombras dramaticas y detalles dorados",
+        "filo pulido de una katana reflejando un destello de luz fria en la oscuridad",
+        "petalos de cerezo cayendo lentamente sobre los adoquines de un templo ancestral",
+        "silueta de un guerrero inclinandose con respeto solemne ante el horizonte"
+      ],
+      "narracion_short": [
+        "Para el samurai, una palabra dada valia mas que su propia existencia. Si prometia algo, la unica forma de no cumplirlo era estando muerto.",
+        "Hoy vivimos en un mundo donde abundan las excusas baratas y escasea el honor. Se diferente.",
+        "Forja tu codigo personal inquebrantable. Que tu palabra sea ley y que tus acciones hablen por ti."
+      ],
+      "narracion_largo": [
+        "Durante siglos, la casta guerrera del Japon feudal rigio su conducta bajo una doctrina estricta conocida como el Bushido: el camino del guerrero.",
+        "No era un manual tecnico sobre como blandir la espada, sino una filosofia moral sobre como vivir y morir con dignidad.",
+        "Sus virtudes eran innegociables: rectitud en las decisiones, coraje ante el peligro, compasion con el debil, respeto y lealtad a la causa.",
+        "En una sociedad moderna donde la conveniencia ha reemplazado a la integridad, actuar con honor parece una locura.",
+        "Pero es precisamente esa rareza la que te convierte en un individuo magnetico e inquebrantable.",
+        "Se impecable cuando nadie te ve. Trata a tus compromisos como mandatos sagrados. Ese es el verdadero poder del guerrero."
+      ]
+    },
+    {
+      "id": "shackleton_liderazgo_antartida",
+      "name": "Ernest Shackleton: El Liderazgo que Vencio al Hielo",
+      "category": "historias_resiliencia",
+      "filosofo_figura": "Ernest Shackleton",
+      "hook": "Cuando su barco fue aplastado por el hielo a miles de kilometros de casa, su unica mision fue traer a todos con vida.",
+      "description": "La mayor hazana de supervivencia polar de la historia: dos anos atrapados en el hielo antartico sin perder un solo hombre gracias a un liderazgo indestructible.",
+      "keywords_en": [
+        "wooden ship trapped in polar ice pack dark blizzard",
+        "man rowing small wooden boat huge stormy ocean waves",
+        "iceberg glowing blue in dark arctic twilight sky",
+        "footsteps in deep snow leading into vast white horizon"
+      ],
+      "escenarios": [
+        "antiguo barco de madera atrapado en el hielo polar bajo una ventisca oscura",
+        "hombres remando en un bote diminuto entre olas gigantescas de tormenta",
+        "iceberg azul brillante flotando en la penumbra del atardecer artico",
+        "huellas en nieve profunda adentrandose en un horizonte blanco infinito"
+      ],
+      "narracion_short": [
+        "El Endurance fue aplastado por el hielo polar y se hundio en el abismo. Estaban a dos mil kilometros de la civilizacion sin radio ni ayuda.",
+        "Ernest Shackleton miro a sus hombres y dijo: los barcos se reemplazan, las vidas no. Ahora nos vamos a casa.",
+        "Dos años despues, regreso con todos vivos. El verdadero lider no busca gloria: asume la responsabilidad total."
+      ],
+      "narracion_largo": [
+        "En 1914, la expedicion imperial transantartica de Ernest Shackleton quedo atrapada en el hielo del mar de Weddell.",
+        "Durante diez meses soportaron temperaturas de cuarenta grados bajo cero mientras el hielo trituraba lentamente el casco de madera de su barco.",
+        "Cuando el buque se hundio definitivamente, la expedicion parecia condenada a una muerte segura por congelacion y hambre.",
+        "Shackleton mantuvo el animo, la disciplina y la esperanza de sus hombres mediante el ejemplo personal: fue el primero en levantarse y el ultimo en comer.",
+        "Navego ochocientas millas nauticas en un bote salvavidas de seis metros por el oceano mas traicionero del planeta para conseguir rescate.",
+        "No perdio ni a un solo miembro de su tripulacion. Cuando enfrentes tu propia tormenta, recuerda: el coraje sereno vence a cualquier adversidad."
+      ]
+    }
+  ]
+}

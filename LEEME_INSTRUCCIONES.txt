@@ -1,0 +1,79 @@
+================================================================================
+🎬 KIDSTORYBOT — GUÍA RÁPIDA DE USO (CANAL AUTOMATIZADO)
+================================================================================
+
+¡Felicidades! Todo tu sistema automatizado para crear un canal de YouTube infantil
+rentable, profesional y 100% gratuito está completamente configurado y listo.
+
+--------------------------------------------------------------------------------
+🚀 CÓMO USARLO EN 3 SIMPLES PASOS:
+--------------------------------------------------------------------------------
+
+PASO 1: ABRIR EL SISTEMA (1 Solo Clic)
+   En tu Escritorio de Windows tienes un botón directo:
+   👉 '🎬 INICIAR BOT YOUTUBE.bat'
+   (O dentro de esta carpeta: 'INICIAR_PANEL_DE_CONTROL.bat')
+   Hazle doble clic y se abrirá el panel visual.
+
+PASO 2: ACTIVAR LA PRODUCCIÓN DIARIA
+   En el panel de control verás un gran botón verde:
+   👉 [ 🚀 GENERAR 4 VIDEOS DE HOY (2 Largos + 2 Shorts) ]
+   ¡Haz clic en él y relájate! El bot se encargará de todo:
+   - El Cerebro elegirá temáticas y personajes que NUNCA se repiten.
+   - Redactará los cuentos con moralejas educativas.
+   - Creará ilustraciones en alta calidad con estilo de cuento infantil.
+   - Grabará la voz en español con entonación cálida y natural.
+   - Generará subtítulos llamativos sincronizados.
+   - Ensamblará el video con efectos cinematográficos y transiciones.
+   - Generará títulos atractivos, descripciones y tags para posicionar.
+
+PASO 3: SUBIR A YOUTUBE (Solo Copiar y Pegar)
+   Al terminar la producción, haz clic en el botón [ 📁 Videos Listos ].
+   Te llevará a la carpeta:
+   C:\Users\PABLO\Desktop\CANALYOUTUBE\videos_para_subir
+
+   Dentro de cada video encontrarás:
+   - video.mp4          → El video listo para subir a YouTube.
+   - thumbnail.png      → La miniatura llamativa en alta definición.
+   - subtitles.srt      → Subtítulos automáticos sincronizados.
+   - LISTO_PARA_SUBIR.txt → Abre este archivo y simplemente COPIA Y PEGA:
+                          * El Título optimizado
+                          * La Descripción completa con hashtags
+                          * Las Etiquetas / Tags
+
+--------------------------------------------------------------------------------
+🧠 ¿CÓMO FUNCIONA EL "CEREBRO" ANTI-REPETICIÓN?
+--------------------------------------------------------------------------------
+El bot cuenta con un sistema de memoria persistente en:
+KidStoryBot\data\memory.json
+
+1. Cada vez que genera un cuento, guarda el protagonista, el escenario y la moraleja.
+2. Rota entre 5 grandes categorías (Valores, Aprender Números/Colores, Cuentos para
+   Dormir, Aventuras en la Naturaleza y Hábitos Saludables).
+3. Tiene un banco de más de 30 protagonistas adorables (animalitos, objetos animados,
+   estrellitas, robots) y prohíbe repetir los usados recientemente.
+4. Le inyecta esta memoria a la Inteligencia Artificial para que siempre cree
+   historias 100% novedosas y frescas cada día.
+
+--------------------------------------------------------------------------------
+🔑 CLAVE DE API GRATUITA (Configuración por única vez):
+--------------------------------------------------------------------------------
+Para que el bot pueda redactar historias, necesita tu Gemini API Key (100% GRATIS):
+1. En el panel de control, presiona [ ⚙️ Configurar Claves de API ].
+2. Haz clic en el enlace que te lleva a Google AI Studio:
+   https://aistudio.google.com/app/apikey
+3. Inicia sesión con tu cuenta de Google y presiona "Create API key".
+4. Pégala en el panel y presiona [ 💾 Guardar Claves ].
+¡Listo! Solo debes hacerlo una vez y queda guardada para siempre.
+
+--------------------------------------------------------------------------------
+💰 CONSEJOS CLAVE PARA MONETIZAR MÁS RÁPIDO:
+--------------------------------------------------------------------------------
+- Constancia: Publica los 2 videos largos y los 2 shorts diarios. Los Shorts traen
+  suscriptores rápido y los videos largos acumulan las 4,000 horas de reproducción.
+- Al subir a YouTube Studio, marca siempre:
+  * "Sí, es contenido creado para niños"
+  * "Contenido alterado o sintético" (disclosure de IA transparente)
+- Sube la miniatura 'thumbnail.png' que el bot genera para cada video; ayuda
+  a aumentar enormemente la tasa de clics (CTR).
+================================================================================

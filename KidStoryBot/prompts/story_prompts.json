@@ -1,0 +1,66 @@
+{
+  "categorias": [
+    {
+      "nombre": "Animales Asombrosos y Naturaleza Extrema",
+      "temas": [
+        "El Calamar Colosal: el titán de ojos gigantescos que habita el abismo marino",
+        "El Tiburón de Groenlandia: el vertebrado más viejo del mundo bajo el hielo ártico",
+        "El Pulpo de Anillos Azules: la criatura diminuta con veneno letal para 26 personas",
+        "La Serpiente Titánoboa: el reptil prehistórico colosal que gobernó la Tierra",
+        "El Dragón de Komodo: el reptil cazador con armadura de escamas y mordida letal",
+        "El Hongo Cordyceps: el parásito que zombifica a los insectos de la selva",
+        "La Hormiga Bala: el insecto con la picadura más dolorosa del reino animal",
+        "El Tardígrado Inmortal: el micro-animal capaz de sobrevivir en el vacío cósmico",
+        "El Pez Abisal Rape: el depredador ciego con linterna bioluminiscente",
+        "La Medusa Inmortal: el organismo que revierte su envejecimiento biológico"
+      ]
+    },
+    {
+      "nombre": "Ciencia Fascinante y Misterios del Cosmos",
+      "temas": [
+        "El Agujero Negro Supermasivo: el monstruo cósmico donde el tiempo y espacio colapsan",
+        "La Paradoja de Fermi: por qué el universo parece estar en absoluto silencio",
+        "El Océano Oculto de Europa: el mar extraterrestre bajo el hielo de Júpiter",
+        "La Aurora Boreal: el espectáculo magnético de partículas solares en el polo",
+        "El Relámpago del Catatumbo: el acelerador planetario que produce miles de rayos",
+        "El Enigma del Ojo del Sahara: la gigantesca estructura concéntrica visible desde el espacio",
+        "Qué Ocurriría si la Luna Desaparece: el colapso gravitatorio de la Tierra",
+        "Estrellas de Neutrones: una cucharada que pesa millones de toneladas"
+      ]
+    },
+    {
+      "nombre": "Secretos Ocultos y Lugares Prohibidos",
+      "temas": [
+        "El Código Oculto de la Gran Pirámide: pasadizos y enigmas milenarios",
+        "La Bóveda del Fin del Mundo: el búnker congelado en el Ártico de Svalbard",
+        "El Manuscrito Voynich: el código prohibido que nadie ha podido descifrar",
+        "Las Murallas Olvidadas del Amazonas: la civilización tragada por la jungla",
+        "La Cueva de los Cristales de Naica: vigas de selenita gigantescas bajo tierra",
+        "La Puerta al Infierno de Darvaza: el cráter de fuego eterno en el desierto",
+        "La Isla Sentinel del Norte: el lugar donde el contacto moderno está prohibido"
+      ]
+    },
+    {
+      "nombre": "Mitos, Leyendas y Criptozoología",
+      "temas": [
+        "El Secreto del Abismo: Megalodón y las anomalías de las Bermudas",
+        "El Depredador Fantasma: el misterio del Lobo de Tasmania",
+        "La Sangre del Abismo: el secreto milenario de los árboles de Socotra",
+        "Criaturas Abisales Legendarias: la base real detrás del Kraken marino",
+        "Fósiles Vivientes: especies prehistóricas que aún caminan entre nosotros"
+      ]
+    },
+    {
+      "nombre": "Top Curiosidades que Desafían la Realidad",
+      "temas": [
+        "El Lago Natrón: las aguas que petrifican a los animales en piedra",
+        "El Infierno Azul de Kawah Ijen: el volcán de fuego líquido azul eléctrico",
+        "El Abismo Imposible: secretos inexplorados de la Fosa de las Marianas",
+        "Las Rocas Viajeras de Death Valley: piedras que se mueven solas en el desierto"
+      ]
+    }
+  ],
+  "prompt_template_story": "Actúa como un apasionante y cinematográfico narrador de documentales y misterios del mundo (estilo National Geographic, History Channel y Kurzgesagt). Crea un guión documental de alto impacto sobre: {tema}.\n\nREGLAS ESTRICTAS:\n1. El documental debe tener exactamente {num_escenas} escenas.\n2. HOOK DEMOLEDOR EN ESCENA 1: Atrapa al espectador en los primeros 3 segundos con una incógnita irresistible.\n3. RITMO DINÁMICO: Narración rica en datos, comparaciones reales y suspenso con pausas dramáticas (...).\n4. FOTOGRAFÍA DOCUMENTAL 8K: Cada escena debe incluir 'descripcion_visual_a' y 'descripcion_visual_b' en inglés para fotografía hiperrealista.\n5. B-ROLL REAL: Cada escena debe incluir 'video_query' con 2-4 palabras clave en inglés para videos reales.\n6. EFECTOS SFX: Elige entre misterio, viento, campana, chapoteo, exito, pop o ninguno.\n\nResponde ÚNICAMENTE con un JSON válido:\n{\n  \"titulo\": \"Título impactante\",\n  \"moraleja\": \"Conclusión o reflexión profunda\",\n  \"escenas\": [\n    {\n      \"numero\": 1,\n      \"narracion\": \"Texto con gancho dramático...\",\n      \"descripcion_visual_a\": \"National Geographic 8k photograph of...\",\n      \"descripcion_visual_b\": \"Cinematic close-up of...\",\n      \"video_query\": \"deep sea creatures\",\n      \"sfx\": \"misterio\",\n      \"duracion_estimada\": 10\n    }\n  ]\n}",
+  "prompt_template_topic": "Sugiere UN tema fascinante, intrigante y viral para un documental o video de misterio/ciencia/curiosidades. Responde SOLO con el tema en una oración corta en español.",
+  "prompt_template_seo": "Genera metadatos SEO optimizados para YouTube para un video documental en español.\n\nTítulo: {titulo}\nPremisa: {moraleja}\n\nResponde ÚNICAMENTE con JSON válido:\n{\n  \"titulo_youtube\": \"😱 Título de Alto CTR | Misterios del Mundo\",\n  \"descripcion\": \"Descripción intrigante con hook, marcas de tiempo, llamado a suscribirse y hashtags.\",\n  \"tags\": [\"documentales en español\", \"curiosidades del mundo\", \"ciencia fascinante\", \"misterios sin resolver\", \"secretos ocultos\"],\n  \"categoria\": \"Science & Technology\"\n}"
+}
