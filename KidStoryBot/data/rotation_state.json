@@ -1,7 +1,8 @@
 {
   "used_topics": [
     "El sonido Bloop: la señal más fuerte jamás grabada en el fondo del océano Pacífico",
-    "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros"
+    "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros",
+    "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol"
   ],
   "history": [
     {
@@ -15,7 +16,175 @@
       "format": "short_misterio",
       "topic": "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-15_SHORT_PRO_el-enigma-del-tiempo-piramides-y-agujeros-negros/el-enigma-del-tiempo-piramides-y-agujeros-negros_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-17T14:32:40",
+      "format": "short_misterio",
+      "topic": "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-17_SHORT_PRO_el-golpe-que-alcanza-la-temperatura-del-sol/el-golpe-que-alcanza-la-temperatura-del-sol_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-15"
+  "last_run_date": "2026-12-17",
+  "analytics_insights": {
+    "updated_at": "2026-12-17T14:05:47",
+    "total_analyzed": 35,
+    "total_views": 7279,
+    "pillar_weights": {
+      "cosmos_ciencia": 2.14,
+      "naturaleza_extrema": 2.27,
+      "lugares_prohibidos": 0.9,
+      "tecnologia_futuro": 0.55,
+      "historia_oculta": 0.55,
+      "quiz_ciencia": 0.55,
+      "ciencia_misterio": 0.86
+    },
+    "top_shorts": [
+      {
+        "id": "sFdGIsznIg0",
+        "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
+        "pillar": "cosmos_ciencia",
+        "views": 1501,
+        "likes": 63,
+        "comments": 1,
+        "views_per_day": 19.06,
+        "eng_rate_pct": 4.4,
+        "viral_score": 29.42,
+        "duration_s": 26
+      },
+      {
+        "id": "tJontoYs3gM",
+        "title": "El momento más liberador de tu vida es cuando aceptas q ⚔️ #Shorts #estoicismo",
+        "pillar": "cosmos_ciencia",
+        "views": 1071,
+        "likes": 33,
+        "comments": 0,
+        "views_per_day": 13.7,
+        "eng_rate_pct": 3.08,
+        "viral_score": 20.57,
+        "duration_s": 28
+      },
+      {
+        "id": "jC0ahhwTwUk",
+        "title": "El león y el tigre pueden ser más fuertes, pero el lobo ⚔️ #Shorts #estoicismo",
+        "pillar": "naturaleza_extrema",
+        "views": 1078,
+        "likes": 21,
+        "comments": 0,
+        "views_per_day": 13.83,
+        "eng_rate_pct": 1.95,
+        "viral_score": 19.47,
+        "duration_s": 41
+      },
+      {
+        "id": "K0OMJ6QXShI",
+        "title": "Dame 6 meses de silencio absoluto y dedicación ciega, y ⚔️ #Shorts #estoicismo",
+        "pillar": "cosmos_ciencia",
+        "views": 1034,
+        "likes": 13,
+        "comments": 0,
+        "views_per_day": 13.16,
+        "eng_rate_pct": 1.26,
+        "viral_score": 17.95,
+        "duration_s": 30
+      },
+      {
+        "id": "FOxV55InASI",
+        "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
+        "pillar": "cosmos_ciencia",
+        "views": 367,
+        "likes": 18,
+        "comments": 1,
+        "views_per_day": 4.78,
+        "eng_rate_pct": 5.72,
+        "viral_score": 9.92,
+        "duration_s": 40
+      }
+    ],
+    "top_longs": [
+      {
+        "id": "RzxiI53ZX8I",
+        "title": "La Sabiduría del Lobo Solitario: Cómo Forjar una Mente Indestructible | Estoicismo y Disciplina",
+        "pillar": "naturaleza_extrema",
+        "views": 576,
+        "likes": 3,
+        "comments": 0,
+        "views_per_day": 7.37,
+        "eng_rate_pct": 0.52,
+        "viral_score": 10.86,
+        "duration_s": 84
+      },
+      {
+        "id": "it7QRD8f70g",
+        "title": "🤖 El Error de Código de 3.000 Millones de Letras Que la Ciencia Acaba de Hackear",
+        "pillar": "tecnologia_futuro",
+        "views": 49,
+        "likes": 0,
+        "comments": 0,
+        "views_per_day": 0.61,
+        "eng_rate_pct": 0.0,
+        "viral_score": 2.57,
+        "duration_s": 212
+      },
+      {
+        "id": "XBJpCiCx5jc",
+        "title": "Lakeside Christmas Cabin: Vintage Jazz & Snow 🎄",
+        "pillar": "naturaleza_extrema",
+        "views": 2,
+        "likes": 0,
+        "comments": 1,
+        "views_per_day": 0.57,
+        "eng_rate_pct": 150.0,
+        "viral_score": 2.53,
+        "duration_s": 3601
+      }
+    ],
+    "weak_videos": [
+      {
+        "id": "DbWFGUOyrKE",
+        "title": "⛱️ Lo Más Impresionante de Islandia, Islandia",
+        "pillar": "lugares_prohibidos",
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "views_per_day": 0.05,
+        "eng_rate_pct": 0.0,
+        "viral_score": 0.86,
+        "duration_s": 65
+      },
+      {
+        "id": "A3AgNCjfmes",
+        "title": "🧠 El Fin de las Pantallas: Gafas Holográficas Orion: La Revolución Que Nadie Vio Venir",
+        "pillar": "tecnologia_futuro",
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "views_per_day": 0.05,
+        "eng_rate_pct": 0.0,
+        "viral_score": 0.86,
+        "duration_s": 84
+      },
+      {
+        "id": "ftJfmiC5hKA",
+        "title": "🏝️ Lisboa: El Latido de las Siete Colinas",
+        "pillar": "tecnologia_futuro",
+        "views": 5,
+        "likes": 0,
+        "comments": 0,
+        "views_per_day": 0.07,
+        "eng_rate_pct": 0.0,
+        "viral_score": 0.96,
+        "duration_s": 165
+      }
+    ],
+    "editorial_directive": "Fusiona misterios cósmicos y enigmas científicos con tensión psicológica y estoicismo oscuro; prioriza un ritmo vertiginoso de 25 a 30 segundos donde el conocimiento funcione como una revelación de poder mental.",
+    "winning_hook_patterns": [
+      "Pacto de desafío temporal o silencio ('Dame X meses en silencio absoluto y...')",
+      "Analogía de depredador/resiliencia frente a fuerza bruta ('El león es fuerte, pero el lobo...')",
+      "Axioma disruptivo de confrontación interna ('El momento más liberador de tu vida es cuando aceptas...')"
+    ],
+    "avoid_angles": [
+      "Enfoque turístico o documental geográfico descriptivo ('Lo más impresionante de...', postales de ciudades)",
+      "Noticias de gadgets tecnológicos o lanzamientos de productos sin conflicto psicológico ni misterio existencial"
+    ]
+  }
 }
