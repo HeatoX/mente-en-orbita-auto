@@ -2,7 +2,8 @@
   "used_topics": [
     "El sonido Bloop: la señal más fuerte jamás grabada en el fondo del océano Pacífico",
     "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros",
-    "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol"
+    "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol",
+    "La anomalía magnética del Atlántico Sur que apaga satélites en órbita"
   ],
   "history": [
     {
@@ -22,6 +23,12 @@
       "format": "short_misterio",
       "topic": "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-17_SHORT_PRO_el-golpe-que-alcanza-la-temperatura-del-sol/el-golpe-que-alcanza-la-temperatura-del-sol_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-17T19:32:25",
+      "format": "documental_largo",
+      "topic": "La anomalía magnética del Atlántico Sur que apaga satélites en órbita",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-17_LARGO_PRO_la-falla-magnetica-que-apaga-satelites-en-orbita/la-falla-magnetica-que-apaga-satelites-en-orbita_LARGO.mp4"
     }
   ],
   "last_run_date": "2026-12-17",
