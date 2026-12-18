@@ -18,7 +18,7 @@ permissions:
 jobs:
   produce-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -64,4 +64,4 @@ jobs:
           git config user.name "MenteEnOrbita Bot"
           git config user.email "bot@menteenorbita.local"
           git add KidStoryBot/data/rotation_state.json || true
-          git diff --staged --quiet || (git commit -m "chore: update rotation state" && git push)
+          git diff --staged --quiet || (git commit -m "chore: update rotation state" && git pull --rebase origin main && git push)

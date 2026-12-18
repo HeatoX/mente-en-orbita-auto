@@ -70,6 +70,9 @@ def _estimate_word_boundaries(text: str, duration_sec: float) -> List[Dict[str, 
     return out
 
 
+_EXHAUSTED_TTS_KEYS: set[str] = set()
+
+
 class NeuralVoiceEngine:
     """Sintetizador de voz humana profesional: Gemini 2.5 Flash TTS (Enceladus) -> Edge-TTS +0Hz."""
 
@@ -86,7 +89,7 @@ class NeuralVoiceEngine:
 
     def _synthesize_gemini_tts(self, text: str, emotion: str, out_wav: Path) -> Optional[float]:
         """Genera audio humano 24kHz con Gemini 2.5 Flash Preview TTS y devuelve su duración en segundos."""
-        keys = config.get_all_gemini_keys()
+        keys = [k for k in config.get_all_gemini_keys() if k not in _EXHAUSTED_TTS_KEYS]
         if not keys:
             return None
 
@@ -129,7 +132,12 @@ class NeuralVoiceEngine:
                 dur_sec = len(pcm) / float(24000 * 2)
                 return dur_sec
             except Exception as exc:
-                logger.warning("Gemini TTS falló con una clave (%s), probando respaldo...", exc)
+                err_s = str(exc)
+                if "429" in err_s or "RESOURCE_EXHAUSTED" in err_s or "GenerateRequestsPerDay" in err_s:
+                    _EXHAUSTED_TTS_KEYS.add(key)
+                    logger.warning("Gemini TTS cuota agotada en clave (...%s), marcada para el resto del run.", key[-6:])
+                else:
+                    logger.warning("Gemini TTS falló con una clave (%s), probando respaldo...", err_s[:120])
                 continue
         return None
 
