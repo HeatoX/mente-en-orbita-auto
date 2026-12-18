@@ -3,7 +3,8 @@
     "El sonido Bloop: la señal más fuerte jamás grabada en el fondo del océano Pacífico",
     "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros",
     "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol",
-    "La anomalía magnética del Atlántico Sur que apaga satélites en órbita"
+    "La anomalía magnética del Atlántico Sur que apaga satélites en órbita",
+    "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio"
   ],
   "history": [
     {
@@ -29,9 +30,15 @@
       "format": "documental_largo",
       "topic": "La anomalía magnética del Atlántico Sur que apaga satélites en órbita",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-17_LARGO_PRO_la-falla-magnetica-que-apaga-satelites-en-orbita/la-falla-magnetica-que-apaga-satelites-en-orbita_LARGO.mp4"
+    },
+    {
+      "date": "2026-12-18T14:17:02",
+      "format": "short_tech_ciencia",
+      "topic": "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-18_SHORT_PRO_computacion-biologica-el-cerebro-vivo-en-un-microc/computacion-biologica-el-cerebro-vivo-en-un-microc_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-17",
+  "last_run_date": "2026-12-18",
   "analytics_insights": {
     "updated_at": "2026-12-17T14:05:47",
     "total_analyzed": 35,
