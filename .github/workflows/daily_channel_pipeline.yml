@@ -64,4 +64,4 @@ jobs:
           git config user.name "MenteEnOrbita Bot"
           git config user.email "bot@menteenorbita.local"
           git add KidStoryBot/data/rotation_state.json || true
-          git diff --staged --quiet || (git commit -m "chore: update rotation state" && git pull --rebase origin main && git push)
+          git diff --staged --quiet || (git commit -m "chore: update rotation state" && git pull --rebase --autostash origin main && git push)
