@@ -4,7 +4,8 @@
     "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros",
     "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol",
     "La anomalía magnética del Atlántico Sur que apaga satélites en órbita",
-    "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio"
+    "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio",
+    "La Cueva de Movile en Rumania: 5 millones de años sellada con aire tóxico y vida alienígena"
   ],
   "history": [
     {
@@ -36,9 +37,15 @@
       "format": "short_tech_ciencia",
       "topic": "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-18_SHORT_PRO_computacion-biologica-el-cerebro-vivo-en-un-microc/computacion-biologica-el-cerebro-vivo-en-un-microc_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-19T14:09:13",
+      "format": "short_misterio",
+      "topic": "La Cueva de Movile en Rumania: 5 millones de años sellada con aire tóxico y vida alienígena",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-19_SHORT_PRO_cueva-de-movile-el-infierno-sellado-que-alberga-vi/cueva-de-movile-el-infierno-sellado-que-alberga-vi_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-18",
+  "last_run_date": "2026-12-19",
   "analytics_insights": {
     "updated_at": "2026-12-17T14:05:47",
     "total_analyzed": 35,
