@@ -463,6 +463,52 @@ class AIVideoEngine:
             ai_prompt = f"{beat.get('prompt_video_ia') or beat.get('descripcion_visual', topic)}, {master_style}".strip(", ")
             still_prompt = f"{beat.get('descripcion_visual') or ai_prompt}, {master_style}, 8k documentary still, no text".strip(", ")
 
+            # Helpers anti-pantallas-negras
+            def _measure_media_brightness(media_path: Path) -> float:
+                try:
+                    from PIL import Image, ImageStat
+                    img_target = media_path
+                    tmp_jpg = None
+                    if media_path.suffix.lower() in {".mp4", ".mov", ".webm", ".mkv"}:
+                        tmp_jpg = media_path.with_suffix(".luma_chk.jpg")
+                        subprocess.run(
+                            [_ffmpeg(), "-y", "-ss", "1.0", "-i", str(media_path), "-vframes", "1", "-q:v", "4", str(tmp_jpg)],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=15,
+                        )
+                        if not tmp_jpg.is_file():
+                            return 100.0
+                        img_target = tmp_jpg
+                    with Image.open(img_target) as im:
+                        luma = float(ImageStat.Stat(im.convert("L")).mean[0])
+                    if tmp_jpg and tmp_jpg.is_file():
+                        tmp_jpg.unlink(missing_ok=True)
+                    return luma
+                except Exception:
+                    return 100.0
+
+            def _ensure_bright_image(img_p: Path, min_luma: float = 34.0) -> None:
+                try:
+                    from PIL import Image, ImageEnhance, ImageStat
+                    with Image.open(img_p) as im:
+                        rgb = im.convert("RGB")
+                        luma = float(ImageStat.Stat(rgb.convert("L")).mean[0])
+                        if luma < min_luma:
+                            factor = min(2.4, max(1.45, (min_luma + 18.0) / max(8.0, luma)))
+                            rgb = ImageEnhance.Brightness(rgb).enhance(factor)
+                            rgb = ImageEnhance.Contrast(rgb).enhance(1.12)
+                            rgb.save(img_p)
+                            logger.info("💡 [Anti-Negro] Imagen oscura corregida (luma %.1f -> %.2fx): %s", luma, factor, img_p.name)
+                except Exception:
+                    pass
+
+            import re as _re_dark
+            still_prompt = _re_dark.sub(
+                r"\b(pitch[\s-]*black|total\s+darkness|completely\s+dark|pure\s+black|dark\s+void|black\s+screen)\b",
+                "dramatically illuminated with glowing cyan and amber volumetric rim light, clear visible details",
+                still_prompt,
+                flags=_re_dark.IGNORECASE,
+            ) + ", well-lit visible subject, clear atmospheric lighting, never pure black"
+
             produced: Optional[Path] = None
 
             # 1) Si el guión exige Video IA (obligatorio en Hook Escena 1 Plano 1) y hay GPU:
@@ -483,9 +529,14 @@ class AIVideoEngine:
                             prefer_video=(tipo != "archivo_real"),
                         )
                         if fetched and Path(fetched).is_file():
-                            ok, score, reason = self.verify_clip_relevance(
-                                Path(fetched), spoken_phrase=spoken, topic=topic, forbidden_words=bad_words
-                            )
+                            luma = _measure_media_brightness(Path(fetched))
+                            if luma < 26.0:
+                                logger.info("✗ [Anti-Negro] Metraje rechazado por pantalla negra (luma=%.1f) para S%d-P%d.", luma, scene_index, b_idx)
+                                ok, score, reason = False, 0, f"pantalla negra (luma {luma:.1f})"
+                            else:
+                                ok, score, reason = self.verify_clip_relevance(
+                                    Path(fetched), spoken_phrase=spoken, topic=topic, forbidden_words=bad_words
+                                )
                             if ok:
                                 logger.info("✓ Metraje real aprobado (%d/10) para S%d-P%d: %s", score, scene_index, b_idx, query)
                                 if str(fetched).lower().endswith((".mp4", ".mov", ".webm", ".mkv")):
@@ -510,6 +561,7 @@ class AIVideoEngine:
                         logger.warning("ImageGenerator fallback falló: %s", exc)
 
                 if gen_img and gen_img.is_file():
+                    _ensure_bright_image(gen_img)
                     produced = self.animate_image_to_clip(gen_img, beat_mp4, beat_dur, pattern_idx=scene_index + b_idx)
 
             if produced and produced.is_file():
