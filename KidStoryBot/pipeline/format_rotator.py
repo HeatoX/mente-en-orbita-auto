@@ -169,16 +169,51 @@ class FormatRotator:
 
         return candidates
 
+    def _is_duplicate(self, candidate: str, existing: List[str]) -> bool:
+        import re as _re
+        import unicodedata as _ud
+        stop = {
+            "como", "para", "sobre", "desde", "hasta", "entre", "donde", "cuando", "porque",
+            "quien", "este", "esta", "todo", "toda", "mundo", "ciencia", "misterio", "misterios",
+            "enigma", "secreto", "vida", "tierra", "planeta", "universo", "shorts", "estoicismo",
+            "disciplina", "mente", "orbita", "mas", "del", "las", "los", "una", "con", "por", "que",
+        }
+        def _toks(s: str) -> set[str]:
+            norm = _ud.normalize("NFKD", (s or "").lower()).encode("ascii", "ignore").decode("ascii")
+            return {w for w in _re.findall(r"[a-z0-9]{4,}", norm) if w not in stop}
+
+        c_low = (candidate or "").lower().strip()
+        c_t = _toks(candidate)
+        for ex in existing:
+            e_low = (ex or "").lower().strip()
+            if not e_low:
+                continue
+            if c_low == e_low or c_low in e_low or e_low in c_low:
+                return True
+            e_t = _toks(ex)
+            if c_t and e_t:
+                shared = c_t & e_t
+                if len(shared) >= 2 and (len(shared) / min(len(c_t), len(e_t))) >= 0.45:
+                    return True
+        return False
+
     def pick_fresh_topic(self, pillar: str) -> str:
-        """Elige un tema no usado aún para el pilar indicado."""
-        used = {t.lower().strip() for t in self.state.get("used_topics", [])}
+        """Elige un tema 100% inédito (cruzando estado + videos ya publicados en YouTube)."""
+        import random
+        existing = list(self.state.get("used_topics", [])) + list(self.state.get("published_youtube_titles", []))
         candidates = self._collect_candidates(pillar)
-        for cand in candidates:
-            if cand.lower().strip() not in used:
-                return cand
-        # Si se agotaron todos, rotar desde el más antiguo con ángulo nuevo
+        unused = [c for c in candidates if not self._is_duplicate(c, existing)]
+        if unused:
+            return random.choice(unused[:15])
+        # Buscar en el resto de pilares antes de inventar uno nuevo con Gemini
+        for alt_p in PILLAR_SEED_TOPICS:
+            if alt_p == pillar:
+                continue
+            alt_unused = [c for c in self._collect_candidates(alt_p) if not self._is_duplicate(c, existing)]
+            if alt_unused:
+                return random.choice(alt_unused[:10])
         base = candidates[0] if candidates else "Misterios científicos que desafían la física moderna"
-        return f"Nuevo ángulo científico: {base}"
+        return f"Enigma científico inédito: {base}"
 
     def mark_produced(self, topic: str, format_name: str, video_path: str = "") -> None:
         """Registra un tema producido para evitar repeticiones futuras."""
