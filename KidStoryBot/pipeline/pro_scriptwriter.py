@@ -81,7 +81,7 @@ class ProScriptwriter:
             try:
                 from google import genai as genai_new  # type: ignore
                 from google.genai import types as genai_types  # type: ignore
-                client = genai_new.Client(api_key=key)
+                client = genai_new.Client(api_key=key, http_options={"api_version": "v1beta"})
                 clean_model = self.model_name.replace("models/", "")
                 resp = client.models.generate_content(
                     model=clean_model,
@@ -106,7 +106,7 @@ class ProScriptwriter:
         models_try = list(dict.fromkeys([self.model_name, "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash"]))
         for round_idx in range(3):
             for m_name in models_try:
-                for key in self.gemini_keys:
+                for key in keys:
                     try:
                         import warnings
                         warnings.filterwarnings("ignore", category=FutureWarning)
