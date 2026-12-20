@@ -103,7 +103,7 @@ def _gemini_optimize(summary_payload: Dict[str, Any]) -> Dict[str, Any]:
         f'"recommended_hashtags": ["#tag1", "#tag2", "#tag3", "#tag4", "#tag5"], '
         f'"topics_to_double_down": ["3 temas/ángulos concretos que más funcionan"], '
         f'"angles_to_avoid": ["2 ángulos débiles a evitar"], '
-        f'"daily_action_summary": "1 frase corta (máx 140 chars) con la mejora automática aplicada hoy"}}'
+        f'"estimated_monetization_date": "Mes y año aprox. para monetizar según ritmo actual y nicho (ej. Ago–Oct 2027)", "estimated_monthly_usd": "Ingreso mensual estimado en USD al monetizar según nicho/idioma/RPM y tendencia (ej. $400–$1,100 USD/mes)", "daily_action_summary": "1 frase corta (máx 140 chars) con la mejora automática aplicada hoy"}}'
     )
     for model_id in ("gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest"):
         for key in keys:
@@ -225,6 +225,10 @@ def run_daily_super_analysis(notify_telegram: bool = True) -> Dict[str, Any]:
             act = ai_recs.get("daily_action_summary") or ""
             f_tit = (ai_recs.get("winning_title_formulas") or [""])[0]
             tags_s = " ".join((ai_recs.get("recommended_hashtags") or [])[:4])
+            mon_eta = ai_recs.get("estimated_monetization_date") or ""
+            mon_usd = ai_recs.get("estimated_monthly_usd") or ""
+            if mon_eta or mon_usd:
+                lines.append(f"💰 *Monetización est.:* {mon_eta}  |  💵 *Ingreso mensual:* {mon_usd}")
             if act:
                 lines.append(f"🧠 *Auto-mejora IA:* {act}")
             if f_tit:
