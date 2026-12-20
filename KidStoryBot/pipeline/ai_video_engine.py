@@ -270,7 +270,7 @@ class AIVideoEngine:
 
             try:
                 from google import genai as genai_new  # type: ignore
-                client = genai_new.Client(api_key=key)
+                client = genai_new.Client(api_key=key, http_options={"api_version": "v1beta"})
                 vis_model = getattr(config, "GEMINI_MODEL", "models/gemini-flash-latest").replace("models/", "")
                 resp = client.models.generate_content(model=vis_model, contents=[prompt, *imgs])
                 raw_text = getattr(resp, "text", "") or ""
