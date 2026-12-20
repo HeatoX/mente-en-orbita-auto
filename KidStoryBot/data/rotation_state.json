@@ -5,7 +5,8 @@
     "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol",
     "La anomalía magnética del Atlántico Sur que apaga satélites en órbita",
     "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio",
-    "La Cueva de Movile en Rumania: 5 millones de años sellada con aire tóxico y vida alienígena"
+    "La Cueva de Movile en Rumania: 5 millones de años sellada con aire tóxico y vida alienígena",
+    "El Relámpago del Catatumbo: el acelerador planetario que produce miles de rayos"
   ],
   "history": [
     {
@@ -43,9 +44,15 @@
       "format": "short_misterio",
       "topic": "La Cueva de Movile en Rumania: 5 millones de años sellada con aire tóxico y vida alienígena",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-19_SHORT_PRO_cueva-de-movile-el-infierno-sellado-que-alberga-vi/cueva-de-movile-el-infierno-sellado-que-alberga-vi_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-20T19:40:39",
+      "format": "documental_largo",
+      "topic": "El Relámpago del Catatumbo: el acelerador planetario que produce miles de rayos",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-20_LARGO_PRO_catatumbo-el-reactor-electrico-perpetuo-de-la-tier/catatumbo-el-reactor-electrico-perpetuo-de-la-tier_LARGO.mp4"
     }
   ],
-  "last_run_date": "2026-12-19",
+  "last_run_date": "2026-12-20",
   "analytics_insights": {
     "updated_at": "2026-12-17T14:05:47",
     "total_analyzed": 35,
