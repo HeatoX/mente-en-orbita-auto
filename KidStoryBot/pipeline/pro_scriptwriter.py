@@ -188,12 +188,26 @@ class ProScriptwriter:
             )
         )
 
-        # Inyectar aprendizajes reales del Bot Analista (Top títulos, patrones de gancho y ángulos a evitar)
+        # Inyectar aprendizajes reales del Super Analista Diario (growth_brain.json) + semanal
         growth_block = ""
+        try:
+            _gb_p = Path(__file__).resolve().parents[1] / "data" / "growth_brain.json"
+            if _gb_p.is_file():
+                _gb = json.loads(_gb_p.read_text(encoding="utf-8")).get("ai_recommendations") or {}
+                if _gb:
+                    growth_block += (
+                        "\nINTELIGENCIA DIARIA DE AUDIENCIA REAL DEL CANAL (APLICAR):\n"
+                        f"- Mejora de hoy: {_gb.get('daily_action_summary', '')}\n"
+                        f"- Fórmulas de título ganadoras: {_gb.get('winning_title_formulas', [])}\n"
+                        f"- Temas/ángulos a potenciar: {_gb.get('topics_to_double_down', [])}\n"
+                        f"- Ángulos débiles a evitar: {_gb.get('angles_to_avoid', [])}\n"
+                    )
+        except Exception:
+            pass
         try:
             from pipeline.growth_analyst import load_insights
             ins = load_insights()
-            if ins:
+            if ins and not growth_block:
                 top_titles = [v.get("title", "") for v in (ins.get("top_shorts") or [])[:3] if v.get("title")]
                 patterns = ins.get("winning_hook_patterns") or []
                 avoid = ins.get("avoid_angles") or []
