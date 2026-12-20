@@ -101,26 +101,39 @@ class ProScriptwriter:
                     logger.warning("Cuota Gemini agotada en clave, rotando...")
                     continue
 
-            # 1b. SDK clásico google-generativeai (compatibilidad con entorno actual)
-            try:
-                import warnings
-                warnings.filterwarnings("ignore", category=FutureWarning)
-                import google.generativeai as genai_old  # type: ignore
-                genai_old.configure(api_key=key, transport="rest")
-                model = genai_old.GenerativeModel(
-                    model_name=self.model_name,
-                    generation_config={
-                        "temperature": temperature,
-                        "response_mime_type": "application/json",
-                    },
-                )
-                resp = model.generate_content(prompt)
-                if resp and getattr(resp, "text", None):
-                    return resp.text
-            except Exception as exc:
-                last_err = exc
-                logger.warning("Fallo Gemini con clave actual (%s), probando respaldo...", exc)
-                continue
+        # 1b. Reintento inteligente multi-clave y multi-modelo con espera automática ante 429 RPM / 503 / SSL
+        import time as _time
+        models_try = list(dict.fromkeys([self.model_name, "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash"]))
+        for round_idx in range(3):
+            for m_name in models_try:
+                for key in self.gemini_keys:
+                    try:
+                        import warnings
+                        warnings.filterwarnings("ignore", category=FutureWarning)
+                        import google.generativeai as genai_old  # type: ignore
+                        genai_old.configure(api_key=key, transport="rest")
+                        model = genai_old.GenerativeModel(
+                            model_name=m_name,
+                            generation_config={
+                                "temperature": temperature,
+                                "response_mime_type": "application/json",
+                            },
+                        )
+                        resp = model.generate_content(prompt)
+                        if resp and getattr(resp, "text", None):
+                            return resp.text
+                    except Exception as exc:
+                        last_err = exc
+                        err_s = str(exc)
+                        logger.warning("Fallo Gemini (%s, ronda %d): %s", m_name, round_idx + 1, err_s[:140])
+                        if "404" in err_s or "NOT_FOUND" in err_s:
+                            break  # Pasar al siguiente modelo
+                        continue
+            # Si falló por 429 RPM (límite 5/min) o red transitoria, esperar 15s antes de la siguiente ronda
+            if round_idx < 2:
+                wait_s = 15 * (round_idx + 1)
+                logger.info("⏳ Esperando %ds por límite RPM/red antes de reintentar Gemini...", wait_s)
+                _time.sleep(wait_s)
 
         # 2. Fallback automático a Groq (gratis y ultrarrápido)
         if self.groq_api_key:
