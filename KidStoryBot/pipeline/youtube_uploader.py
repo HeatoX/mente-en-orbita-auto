@@ -60,8 +60,13 @@ class YouTubeUploader:
         creds = None
         if self.token_file.is_file():
             try:
-                with open(self.token_file, "rb") as token:
-                    creds = pickle.load(token)
+                raw_bytes = self.token_file.read_bytes()
+                if raw_bytes.lstrip().startswith(b"{"):
+                    import json as _json
+                    from google.oauth2.credentials import Credentials as _OAuthCreds
+                    creds = _OAuthCreds.from_authorized_user_info(_json.loads(raw_bytes.decode("utf-8")))
+                else:
+                    creds = pickle.loads(raw_bytes)
             except Exception as e:
                 logger.warning("No se pudo cargar token guardado: %s", e)
 
