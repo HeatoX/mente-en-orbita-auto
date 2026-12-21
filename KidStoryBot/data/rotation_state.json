@@ -7,7 +7,8 @@
     "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio",
     "La Cueva de Movile en Rumania: 5 millones de años sellada con aire tóxico y vida alienígena",
     "El Relámpago del Catatumbo: el acelerador planetario que produce miles de rayos",
-    "La rana de madera que se congela viva sin latido y resucita en primavera"
+    "La rana de madera que se congela viva sin latido y resucita en primavera",
+    "El Hongo Cordyceps: el parásito que zombifica a los insectos de la selva"
   ],
   "history": [
     {
@@ -57,6 +58,12 @@
       "format": "short_misterio",
       "topic": "La rana de madera que se congela viva sin latido y resucita en primavera",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-21_SHORT_PRO_la-rana-que-vuelve-de-la-muerte-en-invierno/la-rana-que-vuelve-de-la-muerte-en-invierno_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-21T15:48:38",
+      "format": "short_misterio",
+      "topic": "El Hongo Cordyceps: el parásito que zombifica a los insectos de la selva",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-21_SHORT_PRO_el-depredador-invisible-cordyceps-y-el-fin-de-la-v/el-depredador-invisible-cordyceps-y-el-fin-de-la-v_SHORT.mp4"
     }
   ],
   "last_run_date": "2026-12-21",
