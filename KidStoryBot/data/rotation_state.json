@@ -6,7 +6,8 @@
     "La anomalía magnética del Atlántico Sur que apaga satélites en órbita",
     "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio",
     "La Cueva de Movile en Rumania: 5 millones de años sellada con aire tóxico y vida alienígena",
-    "El Relámpago del Catatumbo: el acelerador planetario que produce miles de rayos"
+    "El Relámpago del Catatumbo: el acelerador planetario que produce miles de rayos",
+    "La rana de madera que se congela viva sin latido y resucita en primavera"
   ],
   "history": [
     {
@@ -50,9 +51,15 @@
       "format": "documental_largo",
       "topic": "El Relámpago del Catatumbo: el acelerador planetario que produce miles de rayos",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-20_LARGO_PRO_catatumbo-el-reactor-electrico-perpetuo-de-la-tier/catatumbo-el-reactor-electrico-perpetuo-de-la-tier_LARGO.mp4"
+    },
+    {
+      "date": "2026-12-21T14:13:43",
+      "format": "short_misterio",
+      "topic": "La rana de madera que se congela viva sin latido y resucita en primavera",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-21_SHORT_PRO_la-rana-que-vuelve-de-la-muerte-en-invierno/la-rana-que-vuelve-de-la-muerte-en-invierno_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-20",
+  "last_run_date": "2026-12-21",
   "analytics_insights": {
     "updated_at": "2026-12-17T14:05:47",
     "total_analyzed": 35,
