@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T17:06:28",
+  "updated_at": "2026-12-21T01:02:20",
   "channel": "Mente en órbita ",
   "subscribers": 87,
   "delta_subs": 0,
   "total_views": 39837,
   "delta_views": 0,
-  "video_count": 151,
+  "video_count": 152,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -19,6 +19,17 @@
       "score": 608.5
     },
     {
+      "id": "EcMkLLqYKww",
+      "title": "El Relámpago del Catatumbo: El Reactor Eléctrico Perpetuo de la Tierra",
+      "published": "2026-12-20",
+      "views": 1,
+      "likes": 1,
+      "comments": 0,
+      "eng_pct": 100.0,
+      "vpd": 1.0,
+      "score": 404.5
+    },
+    {
       "id": "g7_zXXIbpvE",
       "title": "El Infierno Sellado Hace 5 Millones de Años con Criaturas Alienígenas",
       "published": "2026-12-19",
@@ -26,8 +37,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 100.0,
-      "vpd": 1.0,
-      "score": 404.5
+      "vpd": 0.5,
+      "score": 403.8
     },
     {
       "id": "s4LSED7xjIU",
@@ -37,8 +48,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 100.0,
-      "vpd": 0.3,
-      "score": 403.4
+      "vpd": 0.2,
+      "score": 403.3
     },
     {
       "id": "sFdGIsznIg0",
@@ -48,33 +59,11 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 18.3,
-      "score": 242.0
-    },
-    {
-      "id": "MDuzJwtPcX8",
-      "title": "Por Qué Envejeces Más Lento en las Pirámides (Física Real)",
-      "published": "2026-12-15",
-      "views": 2,
-      "likes": 1,
-      "comments": 0,
-      "eng_pct": 50.0,
-      "vpd": 0.4,
-      "score": 203.6
+      "vpd": 18.1,
+      "score": 241.7
     }
   ],
   "weak_videos": [
-    {
-      "id": "Z0e32i-ZtCo",
-      "title": "🌊 Lo Que Hallaron en el Triángulo del Dragón Aterrorizó a Todos | Documental",
-      "published": "2026-09-24",
-      "views": 2,
-      "likes": 0,
-      "comments": 0,
-      "eng_pct": 0.0,
-      "vpd": 0.0,
-      "score": 0.0
-    },
     {
       "id": "eLJT3dh9nyk",
       "title": "🏛️ ¿Una obra humana o ruinas de una civilización olvidada bajo la tierra? | Documenta",
@@ -118,6 +107,17 @@
       "eng_pct": 0.0,
       "vpd": 0.1,
       "score": 0.2
+    },
+    {
+      "id": "MzYZ-hgJX1g",
+      "title": "⚡ La Era de los Agentes Autónomos de : La Revolución Que Nadie Vio Venir #Shorts",
+      "published": "2026-09-30",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "eng_pct": 0.0,
+      "vpd": 0.1,
+      "score": 0.2
     }
   ],
   "top_tags": [
@@ -140,31 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "El [Fenómeno/Lugar Extremo] Oculto Hace Millones de Años con [Criaturas/Peligro] Alienígenas",
-      "Por Qué [Efecto Imposible/Paradójico] en [Lugar Emblemático] (Física Real)",
-      "El [Agujero/Fallo] Invisible en [Entorno Terrestre/Espacial] que [Consecuencia Catastrófica]"
+      "El [Fenómeno/Lugar Extremo]: El [Metáfora Tecnológica/Amenaza] que la Ciencia No Puede Explicar",
+      "El [Misterio Oculto] Sellado Hace [X] Millones de Años con [Elemento Perturbador]",
+      "El [Anomalía/Peligro Invisible] en la Tierra que Está [Consecuencia Catastrófica en Progreso]"
     ],
     "thumbnail_guidelines": [
-      "Punto focal único y masivo: una anomalía visual hipercontrastada sobre fondo cósmico o abisal oscuro.",
-      "Micro-texto de intriga máxima: 2 a 3 palabras clave en negrita y amarillo/cian que planteen una paradoja científica.",
-      "Eliminar emojis y estética documental suave; aplicar gradaciones de color saturadas con iluminación direccional dramática."
+      "Composición de alto contraste: Sujeto central anómalo (grieta, rayo, criatura) iluminado contra un fondo espacial o terrestre hiperoscuro.",
+      "Micro-texto de intriga de máximo 3 palabras (ej. 'NO ES NATURAL', 'DESPIERTA HOY') en tipografía bold con borde negro.",
+      "Elemento de escala visual humano o satelital frente al fenómeno masivo para transmitir peligro cósmico o planetario inmediato."
     ],
     "recommended_hashtags": [
-      "#CienciaExtrema",
       "#MisteriosDelUniverso",
-      "#FisicaReal",
-      "#MenteEnOrbita",
-      "#CuriosidadesCientificas"
+      "#CienciaExtrema",
+      "#FenomenosNaturales",
+      "#Documentales",
+      "#MenteEnOrbita"
     ],
     "topics_to_double_down": [
-      "Anomalías geológicas y magnéticas de la Tierra explicadas desde la ciencia extrema",
-      "Paradojas temporales y físicas reales aplicadas a enigmas históricos",
-      "Shorts de mentalidad de acero y estoicismo con ganchos directos de alta retención"
+      "Anomalías geológicas y atmosféricas extremas con peligro latente (estilo Relámpago del Catatumbo o escudos magnéticos rotos).",
+      "Ecosistemas sellados y criaturas subterráneas prehistóricas bajo condiciones alienígenas en la Tierra.",
+      "Amenazas invisibles del espacio exterior y eventos de extinción cósmica documentados científicamente."
     ],
     "angles_to_avoid": [
-      "Vlogs y guías de viajes o turismo geográfico sin conflicto ni enigma cósmico",
-      "Tecnología corporativa densa y títulos genéricos de corte documental informativo con emojis"
+      "Formatos estilo guía de viajes o turismo genérico ('Lo más impresionante de X país') sin misterio ni tensión.",
+      "Noticias corporativas genéricas sobre tecnología suave (robotaxis, agentes de IA sin narrativa apocalíptica o cósmica)."
     ],
-    "daily_action_summary": "Reenfocamos los ganchos hacia la física extrema y anomalías planetarias, eliminando el formato turístico y documental plano."
+    "estimated_monetization_date": "Noviembre 2025 – Enero 2026",
+    "estimated_monthly_usd": "$250–$800 USD/mes",
+    "daily_action_summary": "Reenfocados metadatos y títulos hacia anomalías extremas y misterio cósmico, eliminando tags de turismo para elevar el CTR y RPM."
   }
 }
