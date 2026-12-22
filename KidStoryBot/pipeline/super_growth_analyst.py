@@ -137,11 +137,17 @@ def _send_telegram(text: str) -> None:
     if not tok or not cid:
         return
     try:
-        requests.post(
+        r = requests.post(
             f"https://api.telegram.org/bot{tok}/sendMessage",
             json={"chat_id": cid, "text": text[:3900], "parse_mode": "Markdown"},
             timeout=25,
-        ).raise_for_status()
+        )
+        if r.status_code != 200:
+            requests.post(
+                f"https://api.telegram.org/bot{tok}/sendMessage",
+                json={"chat_id": cid, "text": text[:3900].replace("*", "")},
+                timeout=25,
+            ).raise_for_status()
         logger.info("✅ Reporte diario enviado a Telegram.")
     except Exception as exc:
         logger.warning("Error enviando reporte a Telegram: %s", exc)
