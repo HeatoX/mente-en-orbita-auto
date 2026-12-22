@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T01:02:20",
+  "updated_at": "2026-12-22T02:20:39",
   "channel": "Mente en órbita ",
   "subscribers": 87,
   "delta_subs": 0,
-  "total_views": 39837,
-  "delta_views": 0,
-  "video_count": 152,
+  "total_views": 39840,
+  "delta_views": 3,
+  "video_count": 153,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -15,8 +15,8 @@
       "likes": 0,
       "comments": 1,
       "eng_pct": 150.0,
-      "vpd": 0.3,
-      "score": 608.5
+      "vpd": 0.2,
+      "score": 608.3
     },
     {
       "id": "EcMkLLqYKww",
@@ -26,8 +26,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 100.0,
-      "vpd": 1.0,
-      "score": 404.5
+      "vpd": 0.5,
+      "score": 403.8
     },
     {
       "id": "g7_zXXIbpvE",
@@ -37,8 +37,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 100.0,
-      "vpd": 0.5,
-      "score": 403.8
+      "vpd": 0.3,
+      "score": 403.4
     },
     {
       "id": "s4LSED7xjIU",
@@ -59,8 +59,8 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 18.1,
-      "score": 241.7
+      "vpd": 17.9,
+      "score": 241.4
     }
   ],
   "weak_videos": [
@@ -79,6 +79,17 @@
       "id": "DbWFGUOyrKE",
       "title": "⛱️ Lo Más Impresionante de Islandia, Islandia",
       "published": "2026-09-30",
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "eng_pct": 0.0,
+      "vpd": 0.0,
+      "score": 0.0
+    },
+    {
+      "id": "A3AgNCjfmes",
+      "title": "🧠 El Fin de las Pantallas: Gafas Holográficas Orion: La Revolución Que Nadie Vio Veni",
+      "published": "2026-10-02",
       "views": 4,
       "likes": 0,
       "comments": 0,
@@ -107,17 +118,6 @@
       "eng_pct": 0.0,
       "vpd": 0.1,
       "score": 0.2
-    },
-    {
-      "id": "MzYZ-hgJX1g",
-      "title": "⚡ La Era de los Agentes Autónomos de : La Revolución Que Nadie Vio Venir #Shorts",
-      "published": "2026-09-30",
-      "views": 7,
-      "likes": 0,
-      "comments": 0,
-      "eng_pct": 0.0,
-      "vpd": 0.1,
-      "score": 0.2
     }
   ],
   "top_tags": [
@@ -140,33 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "El [Fenómeno/Lugar Extremo]: El [Metáfora Tecnológica/Amenaza] que la Ciencia No Puede Explicar",
-      "El [Misterio Oculto] Sellado Hace [X] Millones de Años con [Elemento Perturbador]",
-      "El [Anomalía/Peligro Invisible] en la Tierra que Está [Consecuencia Catastrófica en Progreso]"
+      "El [Fenómeno/Lugar Extremo]: El [Concepto Científico Letal] de la Tierra",
+      "El [Lugar Oculto/Sellado] Hace [X Millones de Años] con [Amenaza/Criaturas Inexplicables]",
+      "El [Agujero/Fallo Invisible] en el [Sistema/Escudo Terrestre] que [Consecuencia Catastrófica]"
     ],
     "thumbnail_guidelines": [
-      "Composición de alto contraste: Sujeto central anómalo (grieta, rayo, criatura) iluminado contra un fondo espacial o terrestre hiperoscuro.",
-      "Micro-texto de intriga de máximo 3 palabras (ej. 'NO ES NATURAL', 'DESPIERTA HOY') en tipografía bold con borde negro.",
-      "Elemento de escala visual humano o satelital frente al fenómeno masivo para transmitir peligro cósmico o planetario inmediato."
+      "Contraste bio-luminiscente extremo (azul cósmico profundo vs. naranja/verde radioactivo) con un único punto focal amenazante.",
+      "Máximo 2 o 3 palabras en negrita sans-serif de alto impacto con reborde para retención móvil ('SELLADO', 'REACTOR VIVO').",
+      "Escala visual evidente: incluir referencias de tamaño (silueta humana, nave o satélite) frente al megamisterio para evocar terror cósmico."
     ],
     "recommended_hashtags": [
-      "#MisteriosDelUniverso",
       "#CienciaExtrema",
-      "#FenomenosNaturales",
-      "#Documentales",
-      "#MenteEnOrbita"
+      "#MisteriosDelUniverso",
+      "#DocumentalCientífico",
+      "#NaturalezaOculta",
+      "#Astrofísica"
     ],
     "topics_to_double_down": [
-      "Anomalías geológicas y atmosféricas extremas con peligro latente (estilo Relámpago del Catatumbo o escudos magnéticos rotos).",
-      "Ecosistemas sellados y criaturas subterráneas prehistóricas bajo condiciones alienígenas en la Tierra.",
-      "Amenazas invisibles del espacio exterior y eventos de extinción cósmica documentados científicamente."
+      "Anomalías electromagnéticas y atmosféricas extremas (reactores naturales, fisuras del campo magnético).",
+      "Ecosistemas subterráneos aislados por millones de años y vida extremófila alienígena en la Tierra.",
+      "Brechas catastróficas en el escudo planetario y amenazas cósmicas invisibles a la tecnología humana."
     ],
     "angles_to_avoid": [
-      "Formatos estilo guía de viajes o turismo genérico ('Lo más impresionante de X país') sin misterio ni tensión.",
-      "Noticias corporativas genéricas sobre tecnología suave (robotaxis, agentes de IA sin narrativa apocalíptica o cósmica)."
+      "Contenido descontextualizado de autoayuda/estoicismo que fractura la audiencia interesada en ciencia y cosmos.",
+      "Estilo travel/turismo genérico ('Lo más impresionante de X') sin conflicto científico ni misterio profundo."
     ],
-    "estimated_monetization_date": "Noviembre 2025 – Enero 2026",
-    "estimated_monthly_usd": "$250–$800 USD/mes",
-    "daily_action_summary": "Reenfocados metadatos y títulos hacia anomalías extremas y misterio cósmico, eliminando tags de turismo para elevar el CTR y RPM."
+    "estimated_monetization_date": "Nov 2028 – Ene 2029",
+    "estimated_monthly_usd": "$640 – $1,430 USD/mes",
+    "daily_action_summary": "Purgadas etiquetas de estoicismo para reorientar el algoritmo al 100% hacia documentales de ciencia extrema y misterio cósmico."
   }
 }
