@@ -204,6 +204,23 @@ class FormatRotator:
         candidates = self._collect_candidates(pillar)
         unused = [c for c in candidates if not self._is_duplicate(c, existing)]
         if unused:
+            try:
+                _gb_p = Path(__file__).resolve().parents[1] / "data" / "growth_brain.json"
+                if _gb_p.is_file():
+                    _rec = json.loads(_gb_p.read_text(encoding="utf-8")).get("ai_recommendations") or {}
+                    _win = {w.lower() for s in (_rec.get("topics_to_double_down") or []) for w in re.findall(r"[a-zA-Záéíóúñ]{4,}", str(s))}
+                    _bad = {w.lower() for s in (_rec.get("angles_to_avoid") or []) for w in re.findall(r"[a-zA-Záéíóúñ]{4,}", str(s))}
+                    if _win or _bad:
+                        scored = []
+                        for t in unused:
+                            tw = {w.lower() for w in re.findall(r"[a-zA-Záéíóúñ]{4,}", t)}
+                            sc = 1.0 + 2.0 * len(tw & _win) - 0.8 * len(tw & _bad)
+                            scored.append((max(0.2, sc), t))
+                        scored.sort(key=lambda x: x[0], reverse=True)
+                        top = scored[:6]
+                        return random.choices([x[1] for x in top], weights=[x[0] for x in top], k=1)[0]
+            except Exception:
+                pass
             return random.choice(unused[:15])
         # Buscar en el resto de pilares antes de inventar uno nuevo con Gemini
         for alt_p in PILLAR_SEED_TOPICS:

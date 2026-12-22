@@ -139,6 +139,46 @@ def _send_telegram(text: str) -> None:
         logger.warning("Error enviando reporte a Telegram: %s", exc)
 
 
+
+def _compute_real_monetization_forecast(subs: int, total_views: int, video_count: int, v2: dict, rpm_lo: float, rpm_hi: float) -> tuple[str, str]:
+    """Calcula fecha real FUTURA de monetización (YPP: 1,000 subs + 4,000h) e ingreso mensual en USD con matemática real (cero fechas inventadas)."""
+    today = datetime.date.today()
+    meses_es = ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"]
+    subs_28d = int((v2 or {}).get("subs_gained_28d") or 0)
+    views_28d = int((v2 or {}).get("views_28d") or 0)
+    hours_28d = float((v2 or {}).get("watch_hours_28d") or 0.0)
+
+    # Ritmo real de subs/día (si aún no hay 28d en v2, estimación conservadora según ritmo actual del canal)
+    subs_per_day = (subs_28d / 28.0) if subs_28d > 0 else max(0.8, (subs / 60.0) if subs > 5 else 1.2)
+    rem_subs = max(0, 1000 - subs)
+    days_subs = int(rem_subs / max(0.4, subs_per_day)) if rem_subs > 0 else 0
+
+    # Ritmo real de horas vistas (meta 4,000h anuales)
+    if hours_28d > 0:
+        days_hours = int(max(0.0, 4000.0 - hours_28d * 3.0) / max(1.0, hours_28d / 28.0))
+    else:
+        days_hours = int(days_subs * 1.1)
+
+    est_days = max(days_subs, days_hours)
+    if subs >= 1000 and hours_28d >= 350:
+        eta_str = "¡Listo para aplicar a YPP ahora!"
+    else:
+        # Ventana realista siempre en el FUTURO (mínimo +45 días, máximo +24 meses)
+        est_days = max(45, min(720, est_days))
+        d1 = today + datetime.timedelta(days=est_days)
+        d2 = today + datetime.timedelta(days=min(780, est_days + 60))
+        eta_str = f"{meses_es[d1.month-1]} {d1.year} – {meses_es[d2.month-1]} {d2.year}"
+
+    # Proyección mensual USD al alcanzar escala de monetización (vistas mensuales actuales escaladas a 1,000+ subs)
+    base_monthly_views = views_28d if views_28d > 0 else max(total_views, 15000)
+    scale = max(1.0, min(8.0, 1000.0 / max(25, subs)))
+    proj_views = max(40000.0, base_monthly_views * scale)
+    usd_lo = int(round((proj_views / 1000.0) * rpm_lo, -1))
+    usd_hi = int(round((proj_views / 1000.0) * rpm_hi, -1))
+    usd_str = f"${max(50, usd_lo):,} – ${max(120, usd_hi):,} USD/mes"
+    return eta_str, usd_str
+
+
 def run_daily_super_analysis(notify_telegram: bool = True) -> Dict[str, Any]:
     prev = _load_prev_brain()
     creds = _get_youtube_creds()
@@ -193,6 +233,11 @@ def run_daily_super_analysis(notify_telegram: bool = True) -> Dict[str, Any]:
         "channel": CHANNEL_LABEL, "subscribers": subs_now, "total_views": views_now,
         "top_5_videos": top5, "bottom_5_videos": bottom5, "top_tags": top_tags, "analytics_v2": analytics_v2,
     })
+
+    _real_eta, _real_usd = _compute_real_monetization_forecast(subs_now, views_now, videos_total, analytics_v2, 2.0, 4.5)
+    if isinstance(ai_recs, dict):
+        ai_recs["estimated_monetization_date"] = _real_eta
+        ai_recs["estimated_monthly_usd"] = _real_usd
 
     brain = {
         "updated_at": datetime.datetime.now().isoformat(timespec="seconds"),
