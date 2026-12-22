@@ -41,9 +41,17 @@ def _load_prev_brain() -> Dict[str, Any]:
 
 def _get_youtube_creds():
     if not TOKEN_FILE.is_file():
-        raise FileNotFoundError(f"Token pickle no encontrado: {TOKEN_FILE}")
+        raise FileNotFoundError(f"Token OAuth no encontrado: {TOKEN_FILE}")
     from google.auth.transport.requests import Request
-    creds = pickle.loads(TOKEN_FILE.read_bytes())
+    raw_bytes = TOKEN_FILE.read_bytes()
+    if raw_bytes.lstrip().startswith(b"{"):
+        from google.oauth2.credentials import Credentials
+        creds = Credentials.from_authorized_user_info(json.loads(raw_bytes.decode("utf-8")))
+        if creds.expired and creds.refresh_token:
+            creds.refresh(Request())
+            TOKEN_FILE.write_text(creds.to_json(), encoding="utf-8")
+        return creds
+    creds = pickle.loads(raw_bytes)
     if creds.expired and creds.refresh_token:
         creds.refresh(Request())
         TOKEN_FILE.write_bytes(pickle.dumps(creds))
@@ -105,7 +113,7 @@ def _gemini_optimize(summary_payload: Dict[str, Any]) -> Dict[str, Any]:
         f'"angles_to_avoid": ["2 ángulos débiles a evitar"], '
         f'"estimated_monetization_date": "Mes y año aprox. para monetizar según ritmo actual y nicho (ej. Ago–Oct 2027)", "estimated_monthly_usd": "Ingreso mensual estimado en USD al monetizar según nicho/idioma/RPM y tendencia (ej. $400–$1,100 USD/mes)", "daily_action_summary": "1 frase corta (máx 140 chars) con la mejora automática aplicada hoy"}}'
     )
-    for model_id in ("gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest"):
+    for model_id in ("gemini-flash-latest", "gemini-flash-lite-latest"):
         for key in keys:
             try:
                 cli = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta"))
