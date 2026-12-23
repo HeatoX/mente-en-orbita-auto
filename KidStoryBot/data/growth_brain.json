@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T02:20:39",
+  "updated_at": "2026-12-23T01:01:49",
   "channel": "Mente en órbita ",
   "subscribers": 87,
   "delta_subs": 0,
-  "total_views": 39840,
-  "delta_views": 3,
-  "video_count": 153,
+  "total_views": 39845,
+  "delta_views": 5,
+  "video_count": 154,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -26,8 +26,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 100.0,
-      "vpd": 0.5,
-      "score": 403.8
+      "vpd": 0.3,
+      "score": 403.4
     },
     {
       "id": "g7_zXXIbpvE",
@@ -37,8 +37,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 100.0,
-      "vpd": 0.3,
-      "score": 403.4
+      "vpd": 0.2,
+      "score": 403.3
     },
     {
       "id": "s4LSED7xjIU",
@@ -59,8 +59,8 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 17.9,
-      "score": 241.4
+      "vpd": 17.7,
+      "score": 241.1
     }
   ],
   "weak_videos": [
@@ -140,33 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "El [Fenómeno/Lugar Extremo]: El [Concepto Científico Letal] de la Tierra",
-      "El [Lugar Oculto/Sellado] Hace [X Millones de Años] con [Amenaza/Criaturas Inexplicables]",
-      "El [Agujero/Fallo Invisible] en el [Sistema/Escudo Terrestre] que [Consecuencia Catastrófica]"
+      "[Fenómeno Extremo / Misterio] + [Explicación Científica Oculta]",
+      "[Lugar Prohibido / Sellado] + [Hace X Años con Criaturas/Secretos]",
+      "[Anomalía Global / Escudo] + [Amenaza Directa a la Tecnología]"
     ],
     "thumbnail_guidelines": [
-      "Contraste bio-luminiscente extremo (azul cósmico profundo vs. naranja/verde radioactivo) con un único punto focal amenazante.",
-      "Máximo 2 o 3 palabras en negrita sans-serif de alto impacto con reborde para retención móvil ('SELLADO', 'REACTOR VIVO').",
-      "Escala visual evidente: incluir referencias de tamaño (silueta humana, nave o satélite) frente al megamisterio para evocar terror cósmico."
+      "Usar un contraste extremo entre la oscuridad del espacio/abismo y un punto focal brillante o eléctrico.",
+      "Incluir un elemento visual de escala (como satélites o siluetas humanas) frente a megaestructuras o fenómenos naturales gigantes.",
+      "Mantener los títulos de las miniaturas con menos de 4 palabras, usando tipografía sans-serif gruesa y color blanco/amarillo."
     ],
     "recommended_hashtags": [
-      "#CienciaExtrema",
-      "#MisteriosDelUniverso",
-      "#DocumentalCientífico",
-      "#NaturalezaOculta",
-      "#Astrofísica"
+      "#ciencia",
+      "#misterios",
+      "#documental",
+      "#espacio",
+      "#naturaleza"
     ],
     "topics_to_double_down": [
-      "Anomalías electromagnéticas y atmosféricas extremas (reactores naturales, fisuras del campo magnético).",
-      "Ecosistemas subterráneos aislados por millones de años y vida extremófila alienígena en la Tierra.",
-      "Brechas catastróficas en el escudo planetario y amenazas cósmicas invisibles a la tecnología humana."
+      "Fenómenos geológicos y atmosféricos extremos y perpetuos (ej. Catatumbo, infiernos subterráneos)",
+      "Anomalías espaciales y amenazas invisibles al escudo terrestre y satélites",
+      "Naturaleza extrema y misterios sellados en el tiempo con vida alienígena o ancestral"
     ],
     "angles_to_avoid": [
-      "Contenido descontextualizado de autoayuda/estoicismo que fractura la audiencia interesada en ciencia y cosmos.",
-      "Estilo travel/turismo genérico ('Lo más impresionante de X') sin conflicto científico ni misterio profundo."
+      "Contenido de relajación o música navideña/lo-fi ('Lakeside Christmas Cabin') ya que confunde el algoritmo del nicho principal de ciencia y misterio",
+      "Shorts de motivación estoica genéricos si no están directamente integrados con la mentalidad de exploración o ciencia extrema"
     ],
     "estimated_monetization_date": "Nov 2028 – Ene 2029",
     "estimated_monthly_usd": "$640 – $1,430 USD/mes",
-    "daily_action_summary": "Purgadas etiquetas de estoicismo para reorientar el algoritmo al 100% hacia documentales de ciencia extrema y misterio cósmico."
+    "daily_action_summary": "Enfoque total en documentales de ciencia extrema y misterios cósmicos, eliminando contenido desalineado."
   }
 }
