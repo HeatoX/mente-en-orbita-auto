@@ -9,7 +9,8 @@
     "El Relámpago del Catatumbo: el acelerador planetario que produce miles de rayos",
     "La rana de madera que se congela viva sin latido y resucita en primavera",
     "El Hongo Cordyceps: el parásito que zombifica a los insectos de la selva",
-    "El Gran Atractor: la fuerza invisible que arrastra a toda la Vía Láctea"
+    "El Gran Atractor: la fuerza invisible que arrastra a toda la Vía Láctea",
+    "Quiz del Universo: ¿cuánto sabes realmente sobre el espacio profundo?"
   ],
   "history": [
     {
@@ -71,9 +72,15 @@
       "format": "short_misterio",
       "topic": "El Gran Atractor: la fuerza invisible que arrastra a toda la Vía Láctea",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-22_SHORT_PRO_el-gran-atractor-la-fuerza-oculta-del-universo/el-gran-atractor-la-fuerza-oculta-del-universo_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-23T14:31:41",
+      "format": "short_quiz",
+      "topic": "Quiz del Universo: ¿cuánto sabes realmente sobre el espacio profundo?",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-23_SHORT_PRO_quiz-cosmico-cuanto-sabes-realmente-del-espacio/quiz-cosmico-cuanto-sabes-realmente-del-espacio_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-23",
   "analytics_insights": {
     "updated_at": "2026-12-17T14:05:47",
     "total_analyzed": 35,
