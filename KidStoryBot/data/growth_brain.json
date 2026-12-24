@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T01:01:49",
+  "updated_at": "2026-12-24T01:02:24",
   "channel": "Mente en órbita ",
-  "subscribers": 87,
-  "delta_subs": 0,
-  "total_views": 39845,
-  "delta_views": 5,
-  "video_count": 154,
+  "subscribers": 88,
+  "delta_subs": 1,
+  "total_views": 39862,
+  "delta_views": 17,
+  "video_count": 155,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -26,24 +26,13 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 100.0,
-      "vpd": 0.3,
-      "score": 403.4
+      "vpd": 0.2,
+      "score": 403.3
     },
     {
       "id": "g7_zXXIbpvE",
       "title": "El Infierno Sellado Hace 5 Millones de Años con Criaturas Alienígenas",
       "published": "2026-12-19",
-      "views": 1,
-      "likes": 1,
-      "comments": 0,
-      "eng_pct": 100.0,
-      "vpd": 0.2,
-      "score": 403.3
-    },
-    {
-      "id": "s4LSED7xjIU",
-      "title": "El Agujero Invisible en el Escudo de la Tierra que Apaga Satélites",
-      "published": "2026-12-17",
       "views": 1,
       "likes": 1,
       "comments": 0,
@@ -59,8 +48,19 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 17.7,
-      "score": 241.1
+      "vpd": 17.5,
+      "score": 240.8
+    },
+    {
+      "id": "TbAIGDLB2cE",
+      "title": "Quiz del Universo: ¿Cuánto sabes realmente sobre el espacio profundo? 🌌",
+      "published": "2026-12-23",
+      "views": 106,
+      "likes": 7,
+      "comments": 0,
+      "eng_pct": 6.6,
+      "vpd": 106.0,
+      "score": 206.4
     }
   ],
   "weak_videos": [
@@ -79,17 +79,6 @@
       "id": "DbWFGUOyrKE",
       "title": "⛱️ Lo Más Impresionante de Islandia, Islandia",
       "published": "2026-09-30",
-      "views": 4,
-      "likes": 0,
-      "comments": 0,
-      "eng_pct": 0.0,
-      "vpd": 0.0,
-      "score": 0.0
-    },
-    {
-      "id": "A3AgNCjfmes",
-      "title": "🧠 El Fin de las Pantallas: Gafas Holográficas Orion: La Revolución Que Nadie Vio Veni",
-      "published": "2026-10-02",
       "views": 4,
       "likes": 0,
       "comments": 0,
@@ -118,6 +107,17 @@
       "eng_pct": 0.0,
       "vpd": 0.1,
       "score": 0.2
+    },
+    {
+      "id": "MzYZ-hgJX1g",
+      "title": "⚡ La Era de los Agentes Autónomos de : La Revolución Que Nadie Vio Venir #Shorts",
+      "published": "2026-09-30",
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "eng_pct": 0.0,
+      "vpd": 0.1,
+      "score": 0.2
     }
   ],
   "top_tags": [
@@ -140,33 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "[Fenómeno Extremo / Misterio] + [Explicación Científica Oculta]",
-      "[Lugar Prohibido / Sellado] + [Hace X Años con Criaturas/Secretos]",
-      "[Anomalía Global / Escudo] + [Amenaza Directa a la Tecnología]"
+      "[Fenómeno Extremo/Científico]: ¿El [Objeto/Fenómeno] Más [Adjetivo] de la Tierra?",
+      "Quiz del [Tema]: ¿Cuánto sabes realmente sobre [Concepto Falso/Profundo]?",
+      "[Concepto Abstracto] en Silencio: Que el Éxito Haga Todo el Ruido"
     ],
     "thumbnail_guidelines": [
-      "Usar un contraste extremo entre la oscuridad del espacio/abismo y un punto focal brillante o eléctrico.",
-      "Incluir un elemento visual de escala (como satélites o siluetas humanas) frente a megaestructuras o fenómenos naturales gigantes.",
-      "Mantener los títulos de las miniaturas con menos de 4 palabras, usando tipografía sans-serif gruesa y color blanco/amarillo."
+      "Usar colores de alto contraste (neón sobre fondo oscuro) para destacar objetos en el espacio o naturaleza extrema.",
+      "Incluir un elemento focal único y misterioso (como un haz de luz, una estructura antigua o una silueta) que genere curiosidad instantánea.",
+      "Evitar saturar con texto; usar máximo 3 palabras grandes en tipografía limpia y legible en dispositivos móviles."
     ],
     "recommended_hashtags": [
-      "#ciencia",
-      "#misterios",
-      "#documental",
-      "#espacio",
-      "#naturaleza"
+      "#CienciaExtrema",
+      "#MisteriosDelUniverso",
+      "#DocumentalFascinante",
+      "#TecnologiaFutura",
+      "#NaturalezaAsombrosa"
     ],
     "topics_to_double_down": [
-      "Fenómenos geológicos y atmosféricos extremos y perpetuos (ej. Catatumbo, infiernos subterráneos)",
-      "Anomalías espaciales y amenazas invisibles al escudo terrestre y satélites",
-      "Naturaleza extrema y misterios sellados en el tiempo con vida alienígena o ancestral"
+      "Fenómenos naturales extremos e inexplicables (como el Relámpago del Catatumbo)",
+      "Quizzes interactivos y retos sobre el espacio profundo y astronomía",
+      "Desarrollo personal con enfoques estoicos y de alta disciplina mezclados con narrativa épica"
     ],
     "angles_to_avoid": [
-      "Contenido de relajación o música navideña/lo-fi ('Lakeside Christmas Cabin') ya que confunde el algoritmo del nicho principal de ciencia y misterio",
-      "Shorts de motivación estoica genéricos si no están directamente integrados con la mentalidad de exploración o ciencia extrema"
+      "Blogs de viaje genéricos sin un gancho de misterio o descubrimiento científico",
+      "Noticias tecnológicas corporativas y frías sin un planteamiento de impacto existencial"
     ],
     "estimated_monetization_date": "Nov 2028 – Ene 2029",
-    "estimated_monthly_usd": "$640 – $1,430 USD/mes",
-    "daily_action_summary": "Enfoque total en documentales de ciencia extrema y misterios cósmicos, eliminando contenido desalineado."
+    "estimated_monthly_usd": "$640 – $1,440 USD/mes",
+    "daily_action_summary": "Enfoque en duplicar contenidos de ciencia extrema, misterio y quizzes interactivos."
   }
 }
