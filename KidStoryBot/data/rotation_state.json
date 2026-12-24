@@ -10,7 +10,8 @@
     "La rana de madera que se congela viva sin latido y resucita en primavera",
     "El Hongo Cordyceps: el parásito que zombifica a los insectos de la selva",
     "El Gran Atractor: la fuerza invisible que arrastra a toda la Vía Láctea",
-    "Quiz del Universo: ¿cuánto sabes realmente sobre el espacio profundo?"
+    "Quiz del Universo: ¿cuánto sabes realmente sobre el espacio profundo?",
+    "La Hormiga Bala: el insecto con la picadura más dolorosa del reino animal"
   ],
   "history": [
     {
@@ -78,33 +79,39 @@
       "format": "short_quiz",
       "topic": "Quiz del Universo: ¿cuánto sabes realmente sobre el espacio profundo?",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-23_SHORT_PRO_quiz-cosmico-cuanto-sabes-realmente-del-espacio/quiz-cosmico-cuanto-sabes-realmente-del-espacio_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-24T14:52:49",
+      "format": "short_misterio",
+      "topic": "La Hormiga Bala: el insecto con la picadura más dolorosa del reino animal",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-24_SHORT_PRO_la-picadura-mas-dolorosa-del-planeta-hormiga-bala/la-picadura-mas-dolorosa-del-planeta-hormiga-bala_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-23",
+  "last_run_date": "2026-12-24",
   "analytics_insights": {
-    "updated_at": "2026-12-17T14:05:47",
+    "updated_at": "2026-12-24T14:01:08",
     "total_analyzed": 35,
-    "total_views": 7279,
+    "total_views": 7161,
     "pillar_weights": {
-      "cosmos_ciencia": 2.14,
-      "naturaleza_extrema": 2.27,
-      "lugares_prohibidos": 0.9,
+      "cosmos_ciencia": 2.8,
+      "naturaleza_extrema": 1.54,
+      "lugares_prohibidos": 0.56,
       "tecnologia_futuro": 0.55,
       "historia_oculta": 0.55,
       "quiz_ciencia": 0.55,
-      "ciencia_misterio": 0.86
+      "ciencia_misterio": 0.55
     },
     "top_shorts": [
       {
         "id": "sFdGIsznIg0",
         "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
         "pillar": "cosmos_ciencia",
-        "views": 1501,
+        "views": 1502,
         "likes": 63,
         "comments": 1,
-        "views_per_day": 19.06,
-        "eng_rate_pct": 4.4,
-        "viral_score": 29.42,
+        "views_per_day": 17.51,
+        "eng_rate_pct": 4.39,
+        "viral_score": 27.33,
         "duration_s": 26
       },
       {
@@ -114,9 +121,9 @@
         "views": 1071,
         "likes": 33,
         "comments": 0,
-        "views_per_day": 13.7,
+        "views_per_day": 12.58,
         "eng_rate_pct": 3.08,
-        "viral_score": 20.57,
+        "viral_score": 19.16,
         "duration_s": 28
       },
       {
@@ -126,9 +133,9 @@
         "views": 1078,
         "likes": 21,
         "comments": 0,
-        "views_per_day": 13.83,
+        "views_per_day": 12.69,
         "eng_rate_pct": 1.95,
-        "viral_score": 19.47,
+        "viral_score": 18.16,
         "duration_s": 41
       },
       {
@@ -138,25 +145,37 @@
         "views": 1034,
         "likes": 13,
         "comments": 0,
-        "views_per_day": 13.16,
+        "views_per_day": 12.08,
         "eng_rate_pct": 1.26,
-        "viral_score": 17.95,
+        "viral_score": 16.77,
         "duration_s": 30
       },
       {
-        "id": "FOxV55InASI",
-        "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
+        "id": "I3c92qTjqWY",
+        "title": "Tienes poder sobre tu mente, no sobre los acontecimient ⚔️ #Shorts #estoicismo",
         "pillar": "cosmos_ciencia",
-        "views": 367,
+        "views": 386,
         "likes": 18,
-        "comments": 1,
-        "views_per_day": 4.78,
-        "eng_rate_pct": 5.72,
-        "viral_score": 9.92,
-        "duration_s": 40
+        "comments": 0,
+        "views_per_day": 4.63,
+        "eng_rate_pct": 4.66,
+        "viral_score": 9.33,
+        "duration_s": 31
       }
     ],
     "top_longs": [
+      {
+        "id": "TbAIGDLB2cE",
+        "title": "Quiz del Universo: ¿Cuánto sabes realmente sobre el espacio profundo? 🌌",
+        "pillar": "cosmos_ciencia",
+        "views": 110,
+        "likes": 6,
+        "comments": 0,
+        "views_per_day": 112.44,
+        "eng_rate_pct": 5.45,
+        "viral_score": 163.86,
+        "duration_s": 71
+      },
       {
         "id": "RzxiI53ZX8I",
         "title": "La Sabiduría del Lobo Solitario: Cómo Forjar una Mente Indestructible | Estoicismo y Disciplina",
@@ -164,34 +183,22 @@
         "views": 576,
         "likes": 3,
         "comments": 0,
-        "views_per_day": 7.37,
+        "views_per_day": 6.77,
         "eng_rate_pct": 0.52,
-        "viral_score": 10.86,
+        "viral_score": 10.23,
         "duration_s": 84
       },
       {
-        "id": "it7QRD8f70g",
-        "title": "🤖 El Error de Código de 3.000 Millones de Letras Que la Ciencia Acaba de Hackear",
-        "pillar": "tecnologia_futuro",
-        "views": 49,
-        "likes": 0,
+        "id": "2pRzUriOx10",
+        "title": "El Gran Atractor: La Fuerza que Arrastra Nuestra Galaxia",
+        "pillar": "cosmos_ciencia",
+        "views": 6,
+        "likes": 1,
         "comments": 0,
-        "views_per_day": 0.61,
-        "eng_rate_pct": 0.0,
-        "viral_score": 2.57,
-        "duration_s": 212
-      },
-      {
-        "id": "XBJpCiCx5jc",
-        "title": "Lakeside Christmas Cabin: Vintage Jazz & Snow 🎄",
-        "pillar": "naturaleza_extrema",
-        "views": 2,
-        "likes": 0,
-        "comments": 1,
-        "views_per_day": 0.57,
-        "eng_rate_pct": 150.0,
-        "viral_score": 2.53,
-        "duration_s": 3601
+        "views_per_day": 3.03,
+        "eng_rate_pct": 16.67,
+        "viral_score": 8.05,
+        "duration_s": 81
       }
     ],
     "weak_videos": [
@@ -204,19 +211,19 @@
         "comments": 0,
         "views_per_day": 0.05,
         "eng_rate_pct": 0.0,
-        "viral_score": 0.86,
+        "viral_score": 0.85,
         "duration_s": 65
       },
       {
         "id": "A3AgNCjfmes",
         "title": "🧠 El Fin de las Pantallas: Gafas Holográficas Orion: La Revolución Que Nadie Vio Venir",
         "pillar": "tecnologia_futuro",
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "comments": 0,
-        "views_per_day": 0.05,
+        "views_per_day": 0.06,
         "eng_rate_pct": 0.0,
-        "viral_score": 0.86,
+        "viral_score": 0.96,
         "duration_s": 84
       },
       {
@@ -226,22 +233,15 @@
         "views": 5,
         "likes": 0,
         "comments": 0,
-        "views_per_day": 0.07,
+        "views_per_day": 0.06,
         "eng_rate_pct": 0.0,
         "viral_score": 0.96,
         "duration_s": 165
       }
     ],
-    "editorial_directive": "Fusiona misterios cósmicos y enigmas científicos con tensión psicológica y estoicismo oscuro; prioriza un ritmo vertiginoso de 25 a 30 segundos donde el conocimiento funcione como una revelación de poder mental.",
-    "winning_hook_patterns": [
-      "Pacto de desafío temporal o silencio ('Dame X meses en silencio absoluto y...')",
-      "Analogía de depredador/resiliencia frente a fuerza bruta ('El león es fuerte, pero el lobo...')",
-      "Axioma disruptivo de confrontación interna ('El momento más liberador de tu vida es cuando aceptas...')"
-    ],
-    "avoid_angles": [
-      "Enfoque turístico o documental geográfico descriptivo ('Lo más impresionante de...', postales de ciudades)",
-      "Noticias de gadgets tecnológicos o lanzamientos de productos sin conflicto psicológico ni misterio existencial"
-    ]
+    "editorial_directive": "",
+    "winning_hook_patterns": [],
+    "avoid_angles": []
   },
   "published_youtube_titles": [
     "El Infierno Sellado Hace 5 Millones de Años con Criaturas Alienígenas",
