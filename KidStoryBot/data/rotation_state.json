@@ -11,7 +11,8 @@
     "El Hongo Cordyceps: el parásito que zombifica a los insectos de la selva",
     "El Gran Atractor: la fuerza invisible que arrastra a toda la Vía Láctea",
     "Quiz del Universo: ¿cuánto sabes realmente sobre el espacio profundo?",
-    "La Hormiga Bala: el insecto con la picadura más dolorosa del reino animal"
+    "La Hormiga Bala: el insecto con la picadura más dolorosa del reino animal",
+    "El Manuscrito Voynich: el código prohibido que nadie ha podido descifrar"
   ],
   "history": [
     {
@@ -85,6 +86,12 @@
       "format": "short_misterio",
       "topic": "La Hormiga Bala: el insecto con la picadura más dolorosa del reino animal",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-24_SHORT_PRO_la-picadura-mas-dolorosa-del-planeta-hormiga-bala/la-picadura-mas-dolorosa-del-planeta-hormiga-bala_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-24T19:39:18",
+      "format": "documental_largo",
+      "topic": "El Manuscrito Voynich: el código prohibido que nadie ha podido descifrar",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-24_LARGO_PRO_el-manuscrito-voynich-el-codigo-prohibido-jamas-de/el-manuscrito-voynich-el-codigo-prohibido-jamas-de_LARGO.mp4"
     }
   ],
   "last_run_date": "2026-12-24",
