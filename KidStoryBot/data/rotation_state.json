@@ -12,7 +12,8 @@
     "El Gran Atractor: la fuerza invisible que arrastra a toda la Vía Láctea",
     "Quiz del Universo: ¿cuánto sabes realmente sobre el espacio profundo?",
     "La Hormiga Bala: el insecto con la picadura más dolorosa del reino animal",
-    "El Manuscrito Voynich: el código prohibido que nadie ha podido descifrar"
+    "El Manuscrito Voynich: el código prohibido que nadie ha podido descifrar",
+    "Cómo funciona el reactor de fusión nuclear que ya supera la temperatura del núcleo solar"
   ],
   "history": [
     {
@@ -92,9 +93,15 @@
       "format": "documental_largo",
       "topic": "El Manuscrito Voynich: el código prohibido que nadie ha podido descifrar",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-24_LARGO_PRO_el-manuscrito-voynich-el-codigo-prohibido-jamas-de/el-manuscrito-voynich-el-codigo-prohibido-jamas-de_LARGO.mp4"
+    },
+    {
+      "date": "2026-12-25T14:48:47",
+      "format": "short_tech_ciencia",
+      "topic": "Cómo funciona el reactor de fusión nuclear que ya supera la temperatura del núcleo solar",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-25_SHORT_PRO_el-sol-artificial-reactor-de-fusion-nuclear/el-sol-artificial-reactor-de-fusion-nuclear_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-24",
+  "last_run_date": "2026-12-25",
   "analytics_insights": {
     "updated_at": "2026-12-24T14:01:08",
     "total_analyzed": 35,
