@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T01:02:24",
+  "updated_at": "2026-12-26T01:01:29",
   "channel": "Mente en órbita ",
-  "subscribers": 88,
-  "delta_subs": 1,
-  "total_views": 39862,
-  "delta_views": 17,
-  "video_count": 155,
+  "subscribers": 87,
+  "delta_subs": -1,
+  "total_views": 40051,
+  "delta_views": 189,
+  "video_count": 158,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -19,17 +19,6 @@
       "score": 608.3
     },
     {
-      "id": "EcMkLLqYKww",
-      "title": "El Relámpago del Catatumbo: El Reactor Eléctrico Perpetuo de la Tierra",
-      "published": "2026-12-20",
-      "views": 1,
-      "likes": 1,
-      "comments": 0,
-      "eng_pct": 100.0,
-      "vpd": 0.2,
-      "score": 403.3
-    },
-    {
       "id": "g7_zXXIbpvE",
       "title": "El Infierno Sellado Hace 5 Millones de Años con Criaturas Alienígenas",
       "published": "2026-12-19",
@@ -37,8 +26,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 100.0,
-      "vpd": 0.2,
-      "score": 403.3
+      "vpd": 0.1,
+      "score": 403.1
     },
     {
       "id": "sFdGIsznIg0",
@@ -48,27 +37,38 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 17.5,
-      "score": 240.8
+      "vpd": 17.1,
+      "score": 240.2
     },
     {
-      "id": "TbAIGDLB2cE",
-      "title": "Quiz del Universo: ¿Cuánto sabes realmente sobre el espacio profundo? 🌌",
-      "published": "2026-12-23",
-      "views": 106,
-      "likes": 7,
+      "id": "NcZj_N8334E",
+      "title": "Encerraron un Sol a 100 Millones de Grados ☀️⚡ #Shorts",
+      "published": "2026-12-25",
+      "views": 2,
+      "likes": 1,
       "comments": 0,
-      "eng_pct": 6.6,
-      "vpd": 106.0,
-      "score": 206.4
+      "eng_pct": 50.0,
+      "vpd": 2.0,
+      "score": 206.0
+    },
+    {
+      "id": "EcMkLLqYKww",
+      "title": "El Relámpago del Catatumbo: El Reactor Eléctrico Perpetuo de la Tierra",
+      "published": "2026-12-20",
+      "views": 2,
+      "likes": 1,
+      "comments": 0,
+      "eng_pct": 50.0,
+      "vpd": 0.3,
+      "score": 203.4
     }
   ],
   "weak_videos": [
     {
-      "id": "eLJT3dh9nyk",
-      "title": "🏛️ ¿Una obra humana o ruinas de una civilización olvidada bajo la tierra? | Documenta",
-      "published": "2026-09-25",
-      "views": 3,
+      "id": "DbWFGUOyrKE",
+      "title": "⛱️ Lo Más Impresionante de Islandia, Islandia",
+      "published": "2026-09-30",
+      "views": 4,
       "likes": 0,
       "comments": 0,
       "eng_pct": 0.0,
@@ -76,10 +76,10 @@
       "score": 0.0
     },
     {
-      "id": "DbWFGUOyrKE",
-      "title": "⛱️ Lo Más Impresionante de Islandia, Islandia",
-      "published": "2026-09-30",
-      "views": 4,
+      "id": "cDjUkdl2m64",
+      "title": "El Manuscrito Voynich: El Código Prohibido que Nadie Pudo Descifrar",
+      "published": "2026-12-24",
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "eng_pct": 0.0,
@@ -140,33 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "[Fenómeno Extremo/Científico]: ¿El [Objeto/Fenómeno] Más [Adjetivo] de la Tierra?",
-      "Quiz del [Tema]: ¿Cuánto sabes realmente sobre [Concepto Falso/Profundo]?",
-      "[Concepto Abstracto] en Silencio: Que el Éxito Haga Todo el Ruido"
+      "[Fenómeno Extremo/Científico] + [Consecuencia Apocalíptica o Misteriosa]",
+      "[Frase de Poder Estoico/Corto] + [Emoji Épico] + [#Shorts]",
+      "[Objeto/Lugar Prohibido] + [El Secreto Que Nadie Pudo Descifrar]"
     ],
     "thumbnail_guidelines": [
-      "Usar colores de alto contraste (neón sobre fondo oscuro) para destacar objetos en el espacio o naturaleza extrema.",
-      "Incluir un elemento focal único y misterioso (como un haz de luz, una estructura antigua o una silueta) que genere curiosidad instantánea.",
-      "Evitar saturar con texto; usar máximo 3 palabras grandes en tipografía limpia y legible en dispositivos móviles."
+      "Usar colores de alto contraste (neones contra oscuridad espacial o profunda)",
+      "Incluir un elemento central misterioso o gigante que genere curiosidad inmediata",
+      "Mantener texto mínimo, grande y legible en dispositivos móviles"
     ],
     "recommended_hashtags": [
-      "#CienciaExtrema",
-      "#MisteriosDelUniverso",
-      "#DocumentalFascinante",
-      "#TecnologiaFutura",
-      "#NaturalezaAsombrosa"
+      "#ciencia",
+      "#misterio",
+      "#estoicismo",
+      "#tecnologia",
+      "#espacio"
     ],
     "topics_to_double_down": [
-      "Fenómenos naturales extremos e inexplicables (como el Relámpago del Catatumbo)",
-      "Quizzes interactivos y retos sobre el espacio profundo y astronomía",
-      "Desarrollo personal con enfoques estoicos y de alta disciplina mezclados con narrativa épica"
+      "Ciencia extrema y fenómenos naturales inusuales",
+      "Shorts de estoicismo y mentalidad de éxito",
+      "Misterios históricos y cósmicos sin resolver"
     ],
     "angles_to_avoid": [
-      "Blogs de viaje genéricos sin un gancho de misterio o descubrimiento científico",
-      "Noticias tecnológicas corporativas y frías sin un planteamiento de impacto existencial"
+      "Vlogs de viajes genéricos sin gancho científico o misterioso",
+      "Títulos excesivamente largos y poco descriptivos"
     ],
     "estimated_monetization_date": "Nov 2028 – Ene 2029",
     "estimated_monthly_usd": "$640 – $1,440 USD/mes",
-    "daily_action_summary": "Enfoque en duplicar contenidos de ciencia extrema, misterio y quizzes interactivos."
+    "daily_action_summary": "Enfocar la producción diaria en Shorts de estoicismo y misterios cósmicos de alto CTR."
   }
 }
