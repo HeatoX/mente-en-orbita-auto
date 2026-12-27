@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T01:01:29",
+  "updated_at": "2026-12-27T01:01:33",
   "channel": "Mente en órbita ",
   "subscribers": 87,
-  "delta_subs": -1,
-  "total_views": 40051,
-  "delta_views": 189,
-  "video_count": 158,
+  "delta_subs": 0,
+  "total_views": 40072,
+  "delta_views": 21,
+  "video_count": 159,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -37,8 +37,8 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 17.1,
-      "score": 240.2
+      "vpd": 16.9,
+      "score": 239.9
     },
     {
       "id": "NcZj_N8334E",
@@ -48,8 +48,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 50.0,
-      "vpd": 2.0,
-      "score": 206.0
+      "vpd": 1.0,
+      "score": 204.5
     },
     {
       "id": "EcMkLLqYKww",
@@ -87,6 +87,17 @@
       "score": 0.0
     },
     {
+      "id": "eDLA87G_9Dk",
+      "title": "El Monstruo Real con Ojos de Balón de Baloncesto 🦑 #Shorts",
+      "published": "2026-12-26",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "eng_pct": 0.0,
+      "vpd": 0.0,
+      "score": 0.0
+    },
+    {
       "id": "NiQkNth_GHI",
       "title": "🏨 Los Secretos de Cusco y Machu Picchu #Shorts",
       "published": "2026-09-28",
@@ -102,17 +113,6 @@
       "title": "🤖 Robotaxis y la Revolución del Transporte Autónomo: La Revolución Que Nadie Vio Veni",
       "published": "2026-09-29",
       "views": 6,
-      "likes": 0,
-      "comments": 0,
-      "eng_pct": 0.0,
-      "vpd": 0.1,
-      "score": 0.2
-    },
-    {
-      "id": "MzYZ-hgJX1g",
-      "title": "⚡ La Era de los Agentes Autónomos de : La Revolución Que Nadie Vio Venir #Shorts",
-      "published": "2026-09-30",
-      "views": 7,
       "likes": 0,
       "comments": 0,
       "eng_pct": 0.0,
@@ -140,33 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "[Fenómeno Extremo/Científico] + [Consecuencia Apocalíptica o Misteriosa]",
-      "[Frase de Poder Estoico/Corto] + [Emoji Épico] + [#Shorts]",
-      "[Objeto/Lugar Prohibido] + [El Secreto Que Nadie Pudo Descifrar]"
+      "[Fenómeno Extremo/Cripta]: El [Objeto/Lugar] Prohibido que Nadie Pudo [Acción]",
+      "Encerraron un [Objeto] a [Magnitud Extrema] ☀️⚡ #Shorts",
+      "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #[Nicho]"
     ],
     "thumbnail_guidelines": [
-      "Usar colores de alto contraste (neones contra oscuridad espacial o profunda)",
-      "Incluir un elemento central misterioso o gigante que genere curiosidad inmediata",
-      "Mantener texto mínimo, grande y legible en dispositivos móviles"
+      "Usar alto contraste con elementos cósmicos o naturales sobredimensionados sobre fondo oscuro",
+      "Incluir un sujeto u objeto central impactante con iluminación dramática y textura hiperrealista",
+      "Evitar texto saturado; usar máximo 3 palabras con tipografía gruesa y legible en móviles"
     ],
     "recommended_hashtags": [
-      "#ciencia",
-      "#misterio",
-      "#estoicismo",
-      "#tecnologia",
-      "#espacio"
+      "#CienciaExtrema",
+      "#MisteriosCosmicos",
+      "#Estoicismo",
+      "#TecnologiaFutura",
+      "#Documentales"
     ],
     "topics_to_double_down": [
-      "Ciencia extrema y fenómenos naturales inusuales",
-      "Shorts de estoicismo y mentalidad de éxito",
-      "Misterios históricos y cósmicos sin resolver"
+      "Ciencia extrema y fenómenos naturales enigmáticos",
+      "Misterios históricos y manuscritos o lugares prohibidos",
+      "Shorts de estoicismo, motivación y disciplina mental"
     ],
     "angles_to_avoid": [
-      "Vlogs de viajes genéricos sin gancho científico o misterioso",
-      "Títulos excesivamente largos y poco descriptivos"
+      "Vlogs de viajes genéricos o turísticos sin ganancia de misterio o ciencia",
+      "Videos largos sin optimización inicial que generan cero impresiones"
     ],
     "estimated_monetization_date": "Nov 2028 – Ene 2029",
     "estimated_monthly_usd": "$640 – $1,440 USD/mes",
-    "daily_action_summary": "Enfocar la producción diaria en Shorts de estoicismo y misterios cósmicos de alto CTR."
+    "daily_action_summary": "Enfocar el 80% de la producción en Shorts de estoicismo y ciencia extrema para disparar el algoritmo."
   }
 }
