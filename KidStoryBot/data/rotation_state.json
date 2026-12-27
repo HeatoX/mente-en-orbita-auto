@@ -15,7 +15,8 @@
     "El Manuscrito Voynich: el código prohibido que nadie ha podido descifrar",
     "Cómo funciona el reactor de fusión nuclear que ya supera la temperatura del núcleo solar",
     "El Calamar Colosal: el titán de ojos gigantescos que habita el abismo marino",
-    "La Aurora Boreal: el espectáculo magnético de partículas solares en el polo"
+    "La Aurora Boreal: el espectáculo magnético de partículas solares en el polo",
+    "Las Murallas Olvidadas del Amazonas: la civilización tragada por la jungla"
   ],
   "history": [
     {
@@ -113,6 +114,12 @@
       "format": "short_misterio",
       "topic": "La Aurora Boreal: el espectáculo magnético de partículas solares en el polo",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-27_SHORT_PRO_el-secreto-oculto-de-la-aurora-boreal/el-secreto-oculto-de-la-aurora-boreal_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-27T19:31:24",
+      "format": "documental_largo",
+      "topic": "Las Murallas Olvidadas del Amazonas: la civilización tragada por la jungla",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-27_LARGO_PRO_las-murallas-olvidadas-del-amazonas-ciudades-ocult/las-murallas-olvidadas-del-amazonas-ciudades-ocult_LARGO.mp4"
     }
   ],
   "last_run_date": "2026-12-27",
