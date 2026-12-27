@@ -14,7 +14,8 @@
     "La Hormiga Bala: el insecto con la picadura más dolorosa del reino animal",
     "El Manuscrito Voynich: el código prohibido que nadie ha podido descifrar",
     "Cómo funciona el reactor de fusión nuclear que ya supera la temperatura del núcleo solar",
-    "El Calamar Colosal: el titán de ojos gigantescos que habita el abismo marino"
+    "El Calamar Colosal: el titán de ojos gigantescos que habita el abismo marino",
+    "La Aurora Boreal: el espectáculo magnético de partículas solares en el polo"
   ],
   "history": [
     {
@@ -106,9 +107,15 @@
       "format": "short_misterio",
       "topic": "El Calamar Colosal: el titán de ojos gigantescos que habita el abismo marino",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-26_SHORT_PRO_el-monstruo-de-ojos-gigantes-del-abismo-marino/el-monstruo-de-ojos-gigantes-del-abismo-marino_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-27T14:32:37",
+      "format": "short_misterio",
+      "topic": "La Aurora Boreal: el espectáculo magnético de partículas solares en el polo",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-27_SHORT_PRO_el-secreto-oculto-de-la-aurora-boreal/el-secreto-oculto-de-la-aurora-boreal_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-26",
+  "last_run_date": "2026-12-27",
   "analytics_insights": {
     "updated_at": "2026-12-24T14:01:08",
     "total_analyzed": 35,
