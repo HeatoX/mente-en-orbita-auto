@@ -154,7 +154,7 @@ class VoiceGenerator:
 
         pitch_val = getattr(config, "EDGE_TTS_PITCH", "+2Hz")
         candidate_voices = [self.voice]
-        for fb_v in ["es-ES-AlvaroNeural", "es-MX-JorgeNeural", "es-CO-GonzaloNeural", "es-MX-DaliaNeural"]:
+        for fb_v in ["es-MX-JorgeNeural", "es-CO-GonzaloNeural", "es-MX-DaliaNeural"]:
             if fb_v not in candidate_voices:
                 candidate_voices.append(fb_v)
 
