@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T01:01:33",
+  "updated_at": "2026-12-28T01:01:26",
   "channel": "Mente en órbita ",
   "subscribers": 87,
   "delta_subs": 0,
-  "total_views": 40072,
-  "delta_views": 21,
-  "video_count": 159,
+  "total_views": 40076,
+  "delta_views": 4,
+  "video_count": 161,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -15,8 +15,8 @@
       "likes": 0,
       "comments": 1,
       "eng_pct": 150.0,
-      "vpd": 0.2,
-      "score": 608.3
+      "vpd": 0.1,
+      "score": 608.1
     },
     {
       "id": "g7_zXXIbpvE",
@@ -37,8 +37,8 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 16.9,
-      "score": 239.9
+      "vpd": 16.7,
+      "score": 239.6
     },
     {
       "id": "NcZj_N8334E",
@@ -48,8 +48,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 50.0,
-      "vpd": 1.0,
-      "score": 204.5
+      "vpd": 0.7,
+      "score": 204.1
     },
     {
       "id": "EcMkLLqYKww",
@@ -59,8 +59,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 50.0,
-      "vpd": 0.3,
-      "score": 203.4
+      "vpd": 0.2,
+      "score": 203.3
     }
   ],
   "weak_videos": [
@@ -87,9 +87,9 @@
       "score": 0.0
     },
     {
-      "id": "eDLA87G_9Dk",
-      "title": "El Monstruo Real con Ojos de Balón de Baloncesto 🦑 #Shorts",
-      "published": "2026-12-26",
+      "id": "OZYz4CtnFMw",
+      "title": "El Hallazgo en el Amazonas que Dejó a los Arqueólogos en Shock",
+      "published": "2026-12-27",
       "views": 0,
       "likes": 0,
       "comments": 0,
@@ -140,33 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "[Fenómeno Extremo/Cripta]: El [Objeto/Lugar] Prohibido que Nadie Pudo [Acción]",
-      "Encerraron un [Objeto] a [Magnitud Extrema] ☀️⚡ #Shorts",
-      "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #[Nicho]"
+      "El [Fenómeno Extremo/Objeto Misterioso] que [Efecto Asombroso o Oculto]: [Revelación o Pregunta]",
+      "[Tema de Ciencia Extrema o Espacio] a 100 Millones de Grados: El Secreto que la Ciencia No Explica ☀️⚡",
+      "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ [#Shorts / Frase Impactante]"
     ],
     "thumbnail_guidelines": [
-      "Usar alto contraste con elementos cósmicos o naturales sobredimensionados sobre fondo oscuro",
-      "Incluir un sujeto u objeto central impactante con iluminación dramática y textura hiperrealista",
-      "Evitar texto saturado; usar máximo 3 palabras con tipografía gruesa y legible en móviles"
+      "Usar alto contraste con elementos cósmicos o naturales extremos (fuego, rayos, oscuridad profunda) y texto ultra corto de 2 a 3 palabras en mayúsculas.",
+      "Incluir rostros humanos en shock o siluetas minúsculas frente a estructuras colosales (escalita cósmica/misterio) para disparar la curiosidad.",
+      "Evitar saturación de información; un solo punto focal brillante o misterioso que contraste con fondos oscuros espaciales o terrestres."
     ],
     "recommended_hashtags": [
-      "#CienciaExtrema",
-      "#MisteriosCosmicos",
-      "#Estoicismo",
-      "#TecnologiaFutura",
-      "#Documentales"
+      "#misterios",
+      "#ciencia",
+      "#documental",
+      "#espacio",
+      "#estoicismo"
     ],
     "topics_to_double_down": [
-      "Ciencia extrema y fenómenos naturales enigmáticos",
-      "Misterios históricos y manuscritos o lugares prohibidos",
-      "Shorts de estoicismo, motivación y disciplina mental"
+      "Ciencia extrema y física avanzada (fusión nuclear, reactores naturales y fenómenos cósmicos impactantes)",
+      "Misterios arqueológicos y secretos ocultos de la historia o la naturaleza (infiernos subterráneos, hallazgos perdidos)",
+      "Shorts de motivación y estoicismo con alta resonancia y retención rápida"
     ],
     "angles_to_avoid": [
-      "Vlogs de viajes genéricos o turísticos sin ganancia de misterio o ciencia",
-      "Videos largos sin optimización inicial que generan cero impresiones"
+      "Vlogs de viajes genéricos o turísticos sin un gancho de misterio o ciencia extrema",
+      "Videos largos con títulos académicos o demasiado formales que no generan curiosidad inmediata"
     ],
     "estimated_monetization_date": "Nov 2028 – Ene 2029",
     "estimated_monthly_usd": "$640 – $1,440 USD/mes",
-    "daily_action_summary": "Enfocar el 80% de la producción en Shorts de estoicismo y ciencia extrema para disparar el algoritmo."
+    "daily_action_summary": "Enfocar la producción diaria en ciencia extrema, misterios cósmicos y shorts estoicos de alto impacto."
   }
 }
