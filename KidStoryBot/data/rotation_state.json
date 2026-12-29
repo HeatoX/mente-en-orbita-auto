@@ -17,7 +17,8 @@
     "El Calamar Colosal: el titán de ojos gigantescos que habita el abismo marino",
     "La Aurora Boreal: el espectáculo magnético de partículas solares en el polo",
     "Las Murallas Olvidadas del Amazonas: la civilización tragada por la jungla",
-    "El hongo radiotrófico de Chernóbil que literalmente se alimenta de radiación letal"
+    "El hongo radiotrófico de Chernóbil que literalmente se alimenta de radiación letal",
+    "La Paradoja de Fermi: por qué el universo parece estar en absoluto silencio"
   ],
   "history": [
     {
@@ -127,9 +128,15 @@
       "format": "short_misterio",
       "topic": "El hongo radiotrófico de Chernóbil que literalmente se alimenta de radiación letal",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-28_SHORT_PRO_el-monstruo-negro-que-devora-la-radiacion-de-chern/el-monstruo-negro-que-devora-la-radiacion-de-chern_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-29T14:38:48",
+      "format": "short_misterio",
+      "topic": "La Paradoja de Fermi: por qué el universo parece estar en absoluto silencio",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-29_SHORT_PRO_la-paradoja-de-fermi-el-aterrador-silencio-cosmico/la-paradoja-de-fermi-el-aterrador-silencio-cosmico_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-28",
+  "last_run_date": "2026-12-29",
   "analytics_insights": {
     "updated_at": "2026-12-24T14:01:08",
     "total_analyzed": 35,
