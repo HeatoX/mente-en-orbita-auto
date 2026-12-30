@@ -18,7 +18,8 @@
     "La Aurora Boreal: el espectáculo magnético de partículas solares en el polo",
     "Las Murallas Olvidadas del Amazonas: la civilización tragada por la jungla",
     "El hongo radiotrófico de Chernóbil que literalmente se alimenta de radiación letal",
-    "La Paradoja de Fermi: por qué el universo parece estar en absoluto silencio"
+    "La Paradoja de Fermi: por qué el universo parece estar en absoluto silencio",
+    "Desafío de Ciencia Extrema: 3 fenómenos que parecen falsos pero son 100% reales"
   ],
   "history": [
     {
@@ -134,9 +135,15 @@
       "format": "short_misterio",
       "topic": "La Paradoja de Fermi: por qué el universo parece estar en absoluto silencio",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-29_SHORT_PRO_la-paradoja-de-fermi-el-aterrador-silencio-cosmico/la-paradoja-de-fermi-el-aterrador-silencio-cosmico_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-30T14:43:11",
+      "format": "short_quiz",
+      "topic": "Desafío de Ciencia Extrema: 3 fenómenos que parecen falsos pero son 100% reales",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-30_SHORT_PRO_3-fenomenos-imposibles-que-la-ciencia-demostro-rea/3-fenomenos-imposibles-que-la-ciencia-demostro-rea_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-29",
+  "last_run_date": "2026-12-30",
   "analytics_insights": {
     "updated_at": "2026-12-24T14:01:08",
     "total_analyzed": 35,
