@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T01:01:30",
+  "updated_at": "2026-12-30T01:01:27",
   "channel": "Mente en órbita ",
   "subscribers": 87,
   "delta_subs": 0,
-  "total_views": 40079,
-  "delta_views": 3,
-  "video_count": 162,
+  "total_views": 40085,
+  "delta_views": 6,
+  "video_count": 163,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -30,6 +30,17 @@
       "score": 403.1
     },
     {
+      "id": "cxWVGlgVCV4",
+      "title": "Por Qué El Silencio Del Universo Debería Aterrarte",
+      "published": "2026-12-29",
+      "views": 235,
+      "likes": 10,
+      "comments": 0,
+      "eng_pct": 4.26,
+      "vpd": 235.0,
+      "score": 399.5
+    },
+    {
       "id": "sFdGIsznIg0",
       "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
       "published": "2026-09-29",
@@ -37,8 +48,8 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 16.5,
-      "score": 239.3
+      "vpd": 16.3,
+      "score": 239.0
     },
     {
       "id": "NcZj_N8334E",
@@ -48,19 +59,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 50.0,
-      "vpd": 0.5,
-      "score": 203.8
-    },
-    {
-      "id": "EcMkLLqYKww",
-      "title": "El Relámpago del Catatumbo: El Reactor Eléctrico Perpetuo de la Tierra",
-      "published": "2026-12-20",
-      "views": 2,
-      "likes": 1,
-      "comments": 0,
-      "eng_pct": 50.0,
-      "vpd": 0.2,
-      "score": 203.3
+      "vpd": 0.4,
+      "score": 203.6
     }
   ],
   "weak_videos": [
@@ -109,15 +109,15 @@
       "score": 0.0
     },
     {
-      "id": "o43w_NfLY0g",
-      "title": "El hongo radiotrófico de Chernóbil que come radiación letal",
-      "published": "2026-12-28",
-      "views": 0,
+      "id": "NiQkNth_GHI",
+      "title": "🏨 Los Secretos de Cusco y Machu Picchu #Shorts",
+      "published": "2026-09-28",
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "eng_pct": 0.0,
-      "vpd": 0.0,
-      "score": 0.0
+      "vpd": 0.1,
+      "score": 0.2
     }
   ],
   "top_tags": [
@@ -140,33 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "El [Fenómeno Extremo/Objeto Prohibido] que [Consecuencia Impresionante o Misteriosa]",
-      "[Frase de Poder/Estoicismo] + [Ganchos Visuales con Emojis ⚔️ #Shorts]",
-      "Lo que Nadie Te Dijo de [Lugar o Misterio Científico] que Desafía la Realidad"
+      "Por qué [Fenómeno Cósmico/Científico] Debería Aterrarte",
+      "El [Objeto/Lugar Prohibido] Que Nadie Pudo Descifrar",
+      "El [Concepto Extremo] Con [Característica Impactante]"
     ],
     "thumbnail_guidelines": [
-      "Contraste extremo con colores oscuros y focos de luz neón (azul, amarillo solar o rojo fuego)",
-      "Primeros planos de elementos inusuales, monstruos marinos o estructuras tecnológicas masivas con escala humana",
-      "Uso de texto mínimo (máx. 3 palabras) con tipografía gruesa y legible en dispositivos móviles"
+      "Usar contrastes extremos con elementos espaciales o abismos oscuros y un punto focal iluminado",
+      "Incluir rostros u objetos en primer plano que transmitan asombro, terror o misterio absoluto",
+      "Mantener textos ultra cortos de máximo 3 palabras con tipografía grande y legible en móvil"
     ],
     "recommended_hashtags": [
-      "#CienciaExtrema",
-      "#MisteriosDelCosmos",
-      "#Estoicismo",
-      "#TecnologiaFutura",
-      "#Documentales"
+      "#misterios",
+      "#ciencia",
+      "#universo",
+      "#documental",
+      "#tecnologia"
     ],
     "topics_to_double_down": [
-      "Shorts de motivación estoica y disciplina (demostrado por el éxito masivo del video con ID sFdGIsznIg0)",
-      "Fenómenos naturales extremos y reactores naturales de la Tierra (como el Relámpago del Catatumbo)",
-      "Misterios científicos profundos, cuevas selladas y civilizaciones perdidas"
+      "Silencio del universo y paradoja de Fermi",
+      "Misterios extremos de la Tierra y fosas oceánicas",
+      "Tecnología futurista y física cuántica avanzada"
     ],
     "angles_to_avoid": [
-      "Contenido de relajación genérico desalineado con la temática principal del canal (ej. música navideña y jazz)",
-      "Videos largos de formato horizontal sin una estructura de retención rápida en los primeros 5 segundos"
+      "Contenido mixto de estilo de vida o estoicismo desconectado de la ciencia y los misterios cósmicos",
+      "Videos de jazz navideño o música ambiental que confunden al algoritmo y desvían el nicho principal"
     ],
     "estimated_monetization_date": "Nov 2028 – Ene 2029",
     "estimated_monthly_usd": "$640 – $1,440 USD/mes",
-    "daily_action_summary": "Enfocar la producción 100% en Shorts de estoicismo y ciencia extrema para escalar impresiones rápidamente."
+    "daily_action_summary": "Enfoque 100% en misterios cósmicos y ciencia extrema, eliminando contenido aleatorio de estoicismo."
   }
 }
