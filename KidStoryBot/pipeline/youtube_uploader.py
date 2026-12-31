@@ -37,6 +37,24 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube"
 ]
 
+def _append_ebay_affiliate(description: str, title: str) -> str:
+    """Añade enlace de afiliado eBay EPN en videos largos (omite Shorts, idempotente)."""
+    desc = (description or "").strip()
+    if "campid=5338932253" in desc:
+        return desc
+    if "#shorts" in (title or "").lower() or "#shorts" in desc.lower():
+        return desc
+    block = (
+        "🔭 Libros de cosmos, ciencia y telescopios recomendados (eBay):\n"
+        "👉 https://www.ebay.com/sch/i.html?_nkw=astronomy+science+books+telescope"
+        "&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5338932253"
+        "&customid=mente-en-orbita&toolid=10001&mkevt=1\n\n"
+        "Aviso: Al hacer clic en enlaces de eBay en esta descripción y realizar una compra, "
+        "este canal puede recibir una comisión mediante eBay Partner Network (sin costo adicional para ti)."
+    )
+    return (desc + "\n\n" + block).strip()
+
+
 class YouTubeUploader:
     """Manejador de autenticación y subida automatizada a YouTube."""
 
@@ -132,7 +150,7 @@ class YouTubeUploader:
         if len(title) > 95:
             title = title[:92] + "..."
 
-        description = metadata.get("descripcion", "")
+        description = _append_ebay_affiliate(metadata.get("descripcion", ""), title)
         tags = metadata.get("tags", ["documentales", "ciencia", "misterios", "curiosidades"])
 
         body = {

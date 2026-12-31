@@ -11,6 +11,7 @@ from __future__ import annotations
 import datetime
 import json
 import logging
+import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -25,68 +26,74 @@ logger = logging.getLogger("KidStoryBot.FormatRotator")
 
 STATE_FILE = Path(config.BASE_DIR) / "data" / "rotation_state.json"
 
-# Calendario semanal: 1 Short diario (rotando pilares coherentes).
-# Los Videos Largos (16:9) se ejecutan aparte Jueves y Domingo con --mode largo.
+# Calendario semanal láser-enfocado en el nicho ganador del canal:
+# Cosmos Extremo, Física de la Realidad, Enigmas del Universo y Fronteras Científicas.
+# (Cero mezclas de viajes, bichos, jazz ni concreto.)
 WEEKLY_SCHEDULE: Dict[int, List[Dict[str, Any]]] = {
-    0: [  # Lunes: Short Naturaleza Extrema
-        {"format": "short_misterio", "is_short": True, "pillar": "naturaleza_extrema", "label": "Short Naturaleza Extrema"},
+    0: [  # Lunes
+        {"format": "short_misterio", "is_short": True, "pillar": "cosmos_extremo", "label": "Short Cosmos Extremo"},
     ],
-    1: [  # Martes: Short Ciencia y Cosmos
-        {"format": "short_misterio", "is_short": True, "pillar": "cosmos_ciencia", "label": "Short Ciencia y Cosmos"},
+    1: [  # Martes
+        {"format": "short_misterio", "is_short": True, "pillar": "fisica_realidad", "label": "Short Física de la Realidad"},
     ],
-    2: [  # Miércoles: Short Trivia Interactiva (dispara comentarios)
-        {"format": "short_quiz", "is_short": True, "pillar": "quiz_ciencia", "label": "Short Trivia Interactiva"},
+    2: [  # Miércoles
+        {"format": "short_misterio", "is_short": True, "pillar": "enigmas_universo", "label": "Short Enigmas del Universo"},
     ],
-    3: [  # Jueves: Short Misterio Científico (+ Video Largo 16:9 a las 19:00 UTC)
-        {"format": "short_misterio", "is_short": True, "pillar": "ciencia_misterio", "label": "Short Misterio Científico"},
+    3: [  # Jueves
+        {"format": "short_misterio", "is_short": True, "pillar": "fronteras_ciencia", "label": "Short Fronteras Científicas"},
     ],
-    4: [  # Viernes: Short Tecnología e IA
-        {"format": "short_tech_ciencia", "is_short": True, "pillar": "tecnologia_futuro", "label": "Short Tecnología e IA"},
+    4: [  # Viernes
+        {"format": "short_misterio", "is_short": True, "pillar": "cosmos_extremo", "label": "Short Cosmos Extremo"},
     ],
-    5: [  # Sábado: Short Lugares Prohibidos
-        {"format": "short_misterio", "is_short": True, "pillar": "lugares_prohibidos", "label": "Short Lugares Prohibidos"},
+    5: [  # Sábado
+        {"format": "short_misterio", "is_short": True, "pillar": "fisica_realidad", "label": "Short Física de la Realidad"},
     ],
-    6: [  # Domingo: Short Enigmas Históricos (+ Video Largo 16:9 a las 19:00 UTC)
-        {"format": "short_misterio", "is_short": True, "pillar": "historia_oculta", "label": "Short Enigmas Históricos"},
+    6: [  # Domingo
+        {"format": "short_misterio", "is_short": True, "pillar": "enigmas_universo", "label": "Short Enigmas del Universo"},
     ],
 }
 
-# Temas semilla de respaldo por pilar (se complementan con brain.py y data/*_topics.json)
+# 32 temas de alto CTR validados por el ganador real del canal (197 vistas/día)
 PILLAR_SEED_TOPICS: Dict[str, List[str]] = {
-    "ciencia_misterio": [
-        "El sonido Bloop: la señal más fuerte jamás grabada en el fondo del océano Pacífico",
-        "Por qué el tiempo pasa más lento cerca de las pirámides y los agujeros negros",
-        "La anomalía magnética del Atlántico Sur que apaga satélites en órbita",
-    ],
-    "naturaleza_extrema": [
-        "El camarón pistola: el diminuto animal cuyo golpe alcanza la temperatura del Sol",
-        "La rana de madera que se congela viva sin latido y resucita en primavera",
-        "El hongo radiotrófico de Chernóbil que literalmente se alimenta de radiación letal",
-    ],
-    "cosmos_ciencia": [
-        "El planeta HD 189733b donde llueve vidrio fundido de lado a 8,700 km/h",
+    "cosmos_extremo": [
         "Qué pasa realmente con tu cuerpo un segundo antes de caer en un agujero negro",
+        "Por qué el silencio del universo podría ser la señal más aterradora (Paradoja de Fermi)",
+        "Estrellas de neutrones: una sola cucharadita pesa más que toda la humanidad junta",
         "El Gran Atractor: la fuerza invisible que arrastra a toda la Vía Láctea",
+        "El planeta HD 189733b donde llueve vidrio fundido de lado a 8,700 km/h",
+        "Las galaxias imposibles que descubrió el telescopio James Webb y rompen la física",
+        "Planetas errantes: mundos helados que vagan solos por la oscuridad sin estrella",
+        "La muerte térmica del universo: así se apagará la última estrella del cosmos",
     ],
-    "lugares_prohibidos": [
-        "La Cueva de Movile en Rumania: 5 millones de años sellada con aire tóxico y vida alienígena",
-        "La Isla de las Serpientes en Brasil donde está prohibido desembarcar por ley",
-        "El pozo superprofundo de Kola: el agujero más hondo cavado por el ser humano",
+    "fisica_realidad": [
+        "Por qué el tiempo fluye más lento cuando te mueves rápido o cerca de un agujero negro",
+        "La hipótesis de la simulación: tres pistas físicas que inquietan a los científicos",
+        "Entrelazamiento cuántico: dos partículas conectadas al instante a años luz de distancia",
+        "¿Vivimos en un universo de 4 o más dimensiones ocultas? Lo que dice la física",
+        "El enigma de la conciencia: ¿el cerebro procesa información cuántica?",
+        "La prisión de la velocidad de la luz: por qué la física nos encierra en la galaxia",
+        "Decaimiento del falso vacío: la burbuja cuántica que podría borrar la realidad en segundos",
+        "La flecha del tiempo: por qué las leyes físicas permiten viajar al pasado pero la entropía no",
     ],
-    "tecnologia_futuro": [
-        "Computación biológica con organoides cerebrales humanos: el futuro más allá del silicio",
-        "Cómo funciona el reactor de fusión nuclear que ya supera la temperatura del núcleo solar",
-        "Baterías de diamante nuclear capaces de durar 5,000 años sin recargarse",
+    "enigmas_universo": [
+        "La señal WOW de 1977: 72 segundos del espacio profundo que nunca volvieron a repetirse",
+        "Oumuamua: el objeto interestelar que aceleró solo sin dejar cola de cometa",
+        "Materia oscura: el 85% invisible del universo que mantiene unida nuestra galaxia",
+        "El Vacío de Bootes: la región más sola y perturbadora de todo el universo observable",
+        "Ráfagas rápidas de radio: explosiones cósmicas con energía de millones de soles",
+        "Energía oscura: la fuerza misteriosa que está acelerando la expansión del espacio",
+        "La estrella de Tabby: la megaestructura natural o artificial que parpadea de forma anormal",
+        "El punto frío del fondo cósmico: la huella de un posible choque con otro universo",
     ],
-    "historia_oculta": [
-        "El mecanismo de Anticitera: la computadora analógica de 2,000 años hallada bajo el mar",
-        "El concreto romano autorreparable que resiste 2,000 años mientras el moderno falla en 50",
-        "La biblioteca carbonizada de Herculano que la IA está leyendo sin abrir los papiros",
-    ],
-    "quiz_ciencia": [
-        "Desafío de Ciencia Extrema: 3 fenómenos que parecen falsos pero son 100% reales",
-        "Trivia del Abismo Marino: solo el 5% acierta la última pregunta",
-        "Quiz del Universo: ¿cuánto sabes realmente sobre el espacio profundo?",
+    "fronteras_ciencia": [
+        "Cómo funciona el reactor de fusión nuclear que ya supera la temperatura del Sol",
+        "Computación cuántica: cómo un chip resuelve en segundos lo que tardaría millones de años",
+        "La anomalía magnética del Atlántico Sur que apaga satélites en órbita",
+        "La Fosa de las Marianas: la física brutal y la luz viva a 11,000 metros bajo el mar",
+        "Esferas de Dyson: cómo una civilización avanzada capturaría toda la energía de una estrella",
+        "Velas solares láser: el plan real para viajar a otra estrella en solo 20 años",
+        "Inversión de los polos magnéticos de la Tierra: qué ocurre realmente cuando se debilitan",
+        "Hibernación criogénica para viajes espaciales: qué tan cerca está la ciencia",
     ],
 }
 

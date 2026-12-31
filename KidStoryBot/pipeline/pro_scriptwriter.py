@@ -81,7 +81,7 @@ class ProScriptwriter:
             try:
                 from google import genai as genai_new  # type: ignore
                 from google.genai import types as genai_types  # type: ignore
-                client = genai_new.Client(api_key=key, http_options={"api_version": "v1beta"})
+                client = genai_new.Client(api_key=key, http_options=genai_types.HttpOptions(api_version="v1beta", timeout=45_000))
                 clean_model = self.model_name.replace("models/", "")
                 resp = client.models.generate_content(
                     model=clean_model,
@@ -173,7 +173,11 @@ class ProScriptwriter:
         format_style: str = "documental",
     ) -> str:
         beats_per_scene = 2 if is_short else 3
-        total_words = "125-155 palabras totales (45-55 segundos)" if is_short else "420-550 palabras totales (3-4 minutos)"
+        total_words = (
+            "110-135 palabras totales (estrictamente 42-52 segundos de narración; cada escena máximo 16-20 palabras)"
+            if is_short
+            else "780-950 palabras totales (5.5-6.8 minutos de documental atrapante en 3 actos)"
+        )
         loop_rule = (
             "CIERRE COMPLETO + CTA (OBLIGATORIO): La última escena DEBE primero dar una conclusión clara, satisfactoria "
             "e impactante a la historia (jamás dejarla a medias), y DESPUÉS cerrar con esta frase exacta: "
@@ -235,10 +239,12 @@ Número exacto de escenas: {num_scenes}, y cada escena debe dividirse en exactam
 REGLAS INQUEBRANTABLES DE CALIDAD:
 1. HOOK INSTANTÁNEO (0-3s): Empieza en medio de la acción o con un dato perturbador/verificable. PROHIBIDO usar clichés como: {', '.join(BANNED_AI_CLICHES[:6])}.
 2. RELACIÓN VISUAL 100% LITERAL: Cada plano visual DEBE mostrar EXACTAMENTE el objeto, criatura, lugar o fenómeno que el narrador menciona en esa frase. CERO clips genéricos (nada de paisajes random, oficinas, personas caminando sin sentido).
-3. TIPO DE VISUAL POR PLANO ('tipo_visual'):
-   - Usa "ai_video" OBLIGATORIAMENTE en el Plano 1 de la Escena 1 (el Hook) y en cualquier escena imposible de filmar (criaturas prehistóricas, abismos extremos, fenómenos microscópicos/cósmicos).
-   - Usa "archivo_real" si existen fotos reales de NASA o Wikimedia Commons del sujeto exacto.
-   - Usa "stock_real" SOLO si el sujeto real existe en stock HD (ej. tiburón nadando, volcán en erupción, bosque nocturno) y escribe una query hiperespecífica en inglés.
+3. VISUALES 100% VIDEO REAL HD (CERO fotos estáticas ni clips genéricos):
+   - Usa "stock_real" o "archivo_real" en TODOS los planos (corremos en CPU optimizada para VIDEO HD real de NASA + Pexels + Pixabay).
+   - En cada plano incluye "video_queries": una lista de exactamente 3 búsquedas en inglés ordenadas de la más literal a la más atmosférica (ej. ["black hole accretion disk space", "deep space galaxy rotation", "dark nebula stars cosmos"]).
+   - En cada plano incluye "nasa_query": 2-3 palabras en inglés para la biblioteca 4K de la NASA (si el plano es espacial/cósmico/científico/Tierra desde órbita; sino deja "").
+   - En cada plano mantén "video_query" igual a la primera query de "video_queries".
+   - En cada escena añade "hud_dato": un dato científico impactante y real de 2-4 palabras en MAYÚSCULAS para mostrar en pantalla tipo telemetría (ej. "100 MILLONES °C", "250M AÑOS LUZ", "4,000 M PROFUNDIDAD"), o "" si no aplica.
 4. {loop_rule}
 5. PROSODIA HABLADA: Frases claras, rítmicas, sin acotaciones entre corchetes dentro de 'narracion'. Usa emoción por escena ('emocion_voz'): intriga | asombro | tension | revelacion.
 
@@ -253,18 +259,20 @@ Devuelve ÚNICAMENTE este JSON válido:
       "numero": 1,
       "narracion": "Texto exacto que leerá el narrador en esta escena...",
       "emocion_voz": "intriga",
+      "hud_dato": "250M AÑOS LUZ",
       "sfx": "braam",
       "camara": "zoom_in_dramatico",
       "planos": [
         {{
           "sub_numero": 1,
           "frase_ancla": "Fragmento de la narración que corresponde a este plano",
-          "tipo_visual": "ai_video",
-          "prompt_video_ia": "Cinematic slow-motion tracking shot in English describing exact subject, motion, lighting, camera move, realistic documentary style, no text",
+          "tipo_visual": "stock_real",
           "descripcion_visual": "Ultra-detailed 8k documentary still prompt in English matching the exact subject",
-          "video_query": "2-4 exact English keywords for HD footage",
+          "video_query": "black hole accretion disk space",
+          "video_queries": ["black hole accretion disk space", "deep space galaxy rotation", "dark nebula stars cosmos"],
+          "nasa_query": "black hole",
           "wiki_query": "Exact scientific/historical entity name in English or empty",
-          "palabras_prohibidas": ["generic", "cartoon", "office"]
+          "palabras_prohibidas": ["generic", "cartoon", "office", "fitness"]
         }}
       ]
     }}
@@ -316,14 +324,27 @@ Responde ÚNICAMENTE con el JSON completo válido."""
         for idx, scene in enumerate(story.get("escenas", []), start=1):
             scene.setdefault("numero", idx)
             scene.setdefault("estilo_maestro", master_style)
+            scene["hud_dato"] = str(scene.get("hud_dato") or "").strip()[:32]
             planos = scene.get("planos") or []
             if planos:
+                for p in planos:
+                    vqs = p.get("video_queries")
+                    if not isinstance(vqs, list):
+                        vqs = []
+                    primary_q = str(p.get("video_query") or "").strip()
+                    if primary_q and primary_q not in vqs:
+                        vqs.insert(0, primary_q)
+                    p["video_queries"] = [str(q).strip() for q in vqs if str(q).strip()][:4]
+                    if p["video_queries"] and not primary_q:
+                        p["video_query"] = p["video_queries"][0]
+                    p["nasa_query"] = str(p.get("nasa_query") or "").strip()
                 p0 = planos[0]
                 scene.setdefault("descripcion_visual_a", p0.get("descripcion_visual") or p0.get("prompt_video_ia", ""))
                 scene.setdefault("video_query", p0.get("video_query", ""))
+                scene.setdefault("nasa_query", p0.get("nasa_query", ""))
                 scene.setdefault("wiki_query", p0.get("wiki_query", ""))
                 scene.setdefault("prompt_video_ia", p0.get("prompt_video_ia", ""))
-                scene.setdefault("tipo_visual", p0.get("tipo_visual", "ai_video" if idx == 1 else "stock_real"))
+                scene.setdefault("tipo_visual", p0.get("tipo_visual", "stock_real"))
                 if len(planos) > 1:
                     scene.setdefault("descripcion_visual_b", planos[1].get("descripcion_visual") or planos[1].get("prompt_video_ia", ""))
         # Garantizar que la última escena cierre con el llamado a la acción sincronizado con la tarjeta final
@@ -353,9 +374,7 @@ Responde ÚNICAMENTE con el JSON completo válido."""
         run_critic: bool = True,
     ) -> Dict[str, Any]:
         """Genera un guión de nivel profesional con 2 agentes."""
-        scenes_count = num_scenes or (
-            getattr(config, "SHORTS_SCENES", 5) if is_short else getattr(config, "SCENES_PER_STORY", 8)
-        )
+        scenes_count = num_scenes or (7 if is_short else 12)
         writer_prompt = self._build_writer_prompt(
             topic=topic,
             is_short=is_short,

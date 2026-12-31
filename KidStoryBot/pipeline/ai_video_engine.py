@@ -70,7 +70,7 @@ def get_video_encode_args() -> List[str]:
     pref = getattr(config, "VIDEO_CODEC", "auto")
     if pref == "h264_nvenc" or (pref == "auto" and has_nvenc()):
         return ["-c:v", "h264_nvenc", "-preset", "p5", "-cq", "20", "-b:v", "0", "-pix_fmt", "yuv420p"]
-    return ["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p"]
+    return ["-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p"]
 
 
 class AIVideoEngine:
@@ -270,10 +270,21 @@ class AIVideoEngine:
 
             try:
                 from google import genai as genai_new  # type: ignore
-                client = genai_new.Client(api_key=key, http_options={"api_version": "v1beta"})
+                from google.genai import types as genai_types  # type: ignore
                 vis_model = getattr(config, "GEMINI_MODEL", "models/gemini-flash-latest").replace("models/", "")
-                resp = client.models.generate_content(model=vis_model, contents=[prompt, *imgs])
-                raw_text = getattr(resp, "text", "") or ""
+                all_keys = config.get_all_gemini_keys() or [key]
+                for vk in all_keys[:4]:
+                    try:
+                        client = genai_new.Client(
+                            api_key=vk,
+                            http_options=genai_types.HttpOptions(api_version="v1beta", timeout=30_000),
+                        )
+                        resp = client.models.generate_content(model=vis_model, contents=[prompt, *imgs])
+                        raw_text = getattr(resp, "text", "") or ""
+                        if raw_text:
+                            break
+                    except Exception:
+                        continue
             except ImportError:
                 import warnings
                 warnings.filterwarnings("ignore", category=FutureWarning)
@@ -303,26 +314,203 @@ class AIVideoEngine:
                         pass
 
     # ------------------------------------------------------------------
+    # 3b. SELECTOR VISUAL EN LOTE (1 sola llamada Gemini Vision por plano)
+    # ------------------------------------------------------------------
+    def _render_hud_badge_png(self, hud_text: str, out_png: Path) -> Optional[Path]:
+        """Genera una etiqueta HUD científica translúcida (cian eléctrico sobre obsidiana)."""
+        txt = re.sub(r"\s+", " ", (hud_text or "").strip()).upper()[:28]
+        if not txt:
+            return None
+        try:
+            from PIL import Image, ImageDraw, ImageFont
+            out_png.parent.mkdir(parents=True, exist_ok=True)
+            font_sz = 30 if self.is_short else 26
+            font = None
+            for fp in (
+                "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                r"C:\Windows\Fonts\segoeuib.ttf",
+                r"C:\Windows\Fonts\arialbd.ttf",
+            ):
+                if Path(fp).is_file():
+                    try:
+                        font = ImageFont.truetype(fp, font_sz)
+                        break
+                    except Exception:
+                        pass
+            if font is None:
+                font = ImageFont.load_default()
+
+            im = Image.new("RGBA", (self.width, self.height), (0, 0, 0, 0))
+            d = ImageDraw.Draw(im)
+            bb = d.textbbox((0, 0), txt, font=font)
+            tw, th = bb[2] - bb[0], bb[3] - bb[1]
+            x0 = 46 if self.is_short else 54
+            y0 = 210 if self.is_short else 72
+            pad_x, pad_y = 26, 14
+            box_w = tw + pad_x * 2 + 10
+            box_h = th + pad_y * 2
+            d.rounded_rectangle(
+                [x0, y0, x0 + box_w, y0 + box_h],
+                radius=12,
+                fill=(6, 12, 22, 195),
+                outline=(0, 220, 255, 190),
+                width=2,
+            )
+            # Barra lateral cian eléctrico
+            d.rounded_rectangle([x0 + 4, y0 + 8, x0 + 10, y0 + box_h - 8], radius=3, fill=(0, 230, 255, 255))
+            d.text((x0 + 22, y0 + pad_y - 2), txt, font=font, fill=(240, 250, 255, 255))
+            im.save(str(out_png), format="PNG")
+            return out_png
+        except Exception as exc:
+            logger.debug("HUD badge omitido: %s", exc)
+            return None
+
+    def select_best_candidate_vision(
+        self,
+        candidates: List[Dict[str, Any]],
+        spoken_phrase: str,
+        topic: str,
+        forbidden_words: Optional[List[str]] = None,
+    ) -> Optional[Dict[str, Any]]:
+        """Evalúa hasta 4 thumbnails en 1 sola llamada Gemini Vision y devuelve el mejor video real."""
+        if not candidates:
+            return None
+        pool = candidates[:4]
+        if len(pool) == 1:
+            return pool[0]
+
+        import io
+        import requests as _req
+        from PIL import Image
+
+        imgs: List[Any] = []
+        valid_cands: List[Dict[str, Any]] = []
+        for c in pool:
+            turl = str(c.get("thumb_url") or "").strip()
+            if not turl:
+                continue
+            try:
+                r = _req.get(turl, timeout=8)
+                if r.status_code == 200 and len(r.content) > 1500:
+                    im = Image.open(io.BytesIO(r.content)).convert("RGB")
+                    im.thumbnail((512, 512))
+                    imgs.append(im)
+                    valid_cands.append(c)
+            except Exception:
+                continue
+
+        if not valid_cands:
+            return pool[0]
+
+        keys = config.get_all_gemini_keys()
+        if not keys:
+            return valid_cands[0]
+
+        desc_lines = "\n".join(
+            f"{i+1}. [{c.get('source')}] {c.get('title', '')[:70]}"
+            for i, c in enumerate(valid_cands)
+        )
+        prompt = (
+            f"Documentary editor for a Spanish COSMOS & SCIENCE channel. Topic: '{topic}'.\n"
+            f"Spoken phrase for this cut: '{spoken_phrase[:180]}'.\n"
+            f"Forbidden elements: {forbidden_words or ['office', 'cartoon', 'watermark', 'fitness']}.\n"
+            f"Candidates (matching attached images 1..{len(valid_cands)}):\n{desc_lines}\n"
+            "Pick the SINGLE best image that visually matches the phrase/topic with cinematic dark documentary mood. "
+            "Set best_index=0 ONLY if every single image is clearly off-topic, cartoon, text-heavy, or watermarked.\n"
+            'Return ONLY JSON: {"best_index": 1, "score": 8, "reason": "short"}'
+        )
+        try:
+            from google import genai as genai_new  # type: ignore
+            from google.genai import types as genai_types  # type: ignore
+            for model_id in ("gemini-flash-lite-latest", "gemini-flash-latest"):
+                for vk in keys[:3]:
+                    try:
+                        client = genai_new.Client(
+                            api_key=vk,
+                            http_options=genai_types.HttpOptions(api_version="v1beta", timeout=25_000),
+                        )
+                        resp = client.models.generate_content(
+                            model=model_id,
+                            contents=[prompt, *imgs],
+                            config=genai_types.GenerateContentConfig(
+                                temperature=0.1,
+                                response_mime_type="application/json",
+                            ),
+                        )
+                        raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", (getattr(resp, "text", "") or "").strip(), flags=re.I)
+                        data = json.loads(raw)
+                        bidx = int(data.get("best_index", 1))
+                        score = int(data.get("score", 7))
+                        if bidx == 0:
+                            logger.info("Vision lote rechazó todos los candidatos (%s)", str(data.get("reason", ""))[:60])
+                            return None
+                        if 1 <= bidx <= len(valid_cands) and score >= 6:
+                            chosen = valid_cands[bidx - 1]
+                            logger.info(
+                                "Vision eligió #%d [%s:%s] (%d/10): %s",
+                                bidx, chosen.get("source"), chosen.get("id"), score, str(data.get("reason", ""))[:60],
+                            )
+                            return chosen
+                        return None
+                    except Exception:
+                        continue
+        except Exception:
+            pass
+        finally:
+            for im in imgs:
+                try:
+                    im.close()
+                except Exception:
+                    pass
+        # Fallback seguro si Vision no respondió (no frenar producción)
+        return valid_cands[0]
+
+    # ------------------------------------------------------------------
     # 4. NORMALIZADOR DE VIDEO + MOTOR DE MOVIMIENTO 30 FPS (SIN ESTÁTICOS)
     # ------------------------------------------------------------------
-    def normalize_video_clip(self, src_video: Path, dst_mp4: Path, duration_sec: float) -> Path:
-        """Recorta, escala a 1080p/30fps sin bordes negros y aplica gradación documental."""
+    def normalize_video_clip(
+        self,
+        src_video: Path,
+        dst_mp4: Path,
+        duration_sec: float,
+        hud_png: Optional[Path] = None,
+    ) -> Path:
+        """Recorta, escala a 1080p/30fps sin bordes negros, gradación espacial oscura y HUD opcional."""
         w, h, fps = self.width, self.height, self.fps
-        vf = (
+        base_vf = (
             f"scale={w}:{h}:force_original_aspect_ratio=increase,"
             f"crop={w}:{h},fps={fps},"
-            "eq=contrast=1.06:saturation=1.10:brightness=-0.01,"
+            "eq=contrast=1.08:saturation=1.14:brightness=-0.02,"
             "vignette=PI/5"
         )
-        cmd = [
-            FFMPEG_EXE, "-y",
-            "-stream_loop", "-1", "-i", str(src_video),
-            "-t", f"{duration_sec:.2f}",
-            "-vf", vf,
-            "-an",
-            *get_video_encode_args(),
-            str(dst_mp4),
-        ]
+        if hud_png and hud_png.is_file():
+            fade_out_st = max(0.4, duration_sec - 0.35)
+            fc = (
+                f"[0:v]{base_vf}[bg];"
+                f"[1:v]format=rgba,fade=t=in:st=0.15:d=0.25:alpha=1,fade=t=out:st={fade_out_st:.2f}:d=0.35:alpha=1[hud];"
+                "[bg][hud]overlay=0:0:format=auto[vout]"
+            )
+            cmd = [
+                FFMPEG_EXE, "-y",
+                "-stream_loop", "-1", "-i", str(src_video),
+                "-loop", "1", "-i", str(hud_png),
+                "-t", f"{duration_sec:.2f}",
+                "-filter_complex", fc,
+                "-map", "[vout]",
+                "-an",
+                *get_video_encode_args(),
+                str(dst_mp4),
+            ]
+        else:
+            cmd = [
+                FFMPEG_EXE, "-y",
+                "-stream_loop", "-1", "-i", str(src_video),
+                "-t", f"{duration_sec:.2f}",
+                "-vf", base_vf,
+                "-an",
+                *get_video_encode_args(),
+                str(dst_mp4),
+            ]
         subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=180)
         return dst_mp4
 
@@ -449,120 +637,118 @@ class AIVideoEngine:
         ]
 
         n_beats = len(planos)
-        fade_sec = 0.25 if n_beats > 1 else 0.0
-        # Compensar el solapamiento de xfade para que la duración final coincida con el audio
+        fade_sec = 0.20 if n_beats > 1 else 0.0
         beat_dur = max(2.2, (scene_duration + fade_sec * (n_beats - 1)) / n_beats)
-        master_style = scene.get("estilo_maestro", "")
+        hud_dato = str(scene.get("hud_dato") or "").strip()
+        hud_png = self._render_hud_badge_png(hud_dato, work_dir / f"s{scene_index:02d}_hud.png") if hud_dato else None
+
+        thematic_fallbacks = [
+            "deep space nebula stars",
+            "earth orbit from space",
+            "galaxy cosmos universe dark",
+            "quantum particles light dark",
+            "astronomy observatory night sky",
+            "deep ocean abyss underwater",
+            "solar flare sun surface",
+            "milky way night sky timelapse",
+        ]
+
+        def _measure_media_brightness(media_path: Path) -> float:
+            try:
+                from PIL import Image, ImageStat
+                img_target = media_path
+                tmp_jpg = None
+                if media_path.suffix.lower() in {".mp4", ".mov", ".webm", ".mkv"}:
+                    tmp_jpg = media_path.with_suffix(".luma_chk.jpg")
+                    subprocess.run(
+                        [FFMPEG_EXE, "-y", "-ss", "1.0", "-i", str(media_path), "-vframes", "1", "-q:v", "4", str(tmp_jpg)],
+                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=15,
+                    )
+                    if not tmp_jpg.is_file():
+                        return 100.0
+                    img_target = tmp_jpg
+                with Image.open(img_target) as im:
+                    luma = float(ImageStat.Stat(im.convert("L")).mean[0])
+                if tmp_jpg and tmp_jpg.is_file():
+                    tmp_jpg.unlink(missing_ok=True)
+                return luma
+            except Exception:
+                return 100.0
 
         beat_clips: List[Path] = []
         for b_idx, beat in enumerate(planos, start=1):
             beat_mp4 = work_dir / f"s{scene_index:02d}_b{b_idx:02d}.mp4"
-            tipo = str(beat.get("tipo_visual", "stock_real")).lower()
             spoken = beat.get("frase_ancla") or scene.get("narracion", "")
             bad_words = beat.get("palabras_prohibidas") or []
-            ai_prompt = f"{beat.get('prompt_video_ia') or beat.get('descripcion_visual', topic)}, {master_style}".strip(", ")
-            still_prompt = f"{beat.get('descripcion_visual') or ai_prompt}, {master_style}, 8k documentary still, no text".strip(", ")
+            use_hud = hud_png if b_idx == 1 else None
 
-            # Helpers anti-pantallas-negras
-            def _measure_media_brightness(media_path: Path) -> float:
-                try:
-                    from PIL import Image, ImageStat
-                    img_target = media_path
-                    tmp_jpg = None
-                    if media_path.suffix.lower() in {".mp4", ".mov", ".webm", ".mkv"}:
-                        tmp_jpg = media_path.with_suffix(".luma_chk.jpg")
-                        subprocess.run(
-                            [_ffmpeg(), "-y", "-ss", "1.0", "-i", str(media_path), "-vframes", "1", "-q:v", "4", str(tmp_jpg)],
-                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=15,
-                        )
-                        if not tmp_jpg.is_file():
-                            return 100.0
-                        img_target = tmp_jpg
-                    with Image.open(img_target) as im:
-                        luma = float(ImageStat.Stat(im.convert("L")).mean[0])
-                    if tmp_jpg and tmp_jpg.is_file():
-                        tmp_jpg.unlink(missing_ok=True)
-                    return luma
-                except Exception:
-                    return 100.0
-
-            def _ensure_bright_image(img_p: Path, min_luma: float = 34.0) -> None:
-                try:
-                    from PIL import Image, ImageEnhance, ImageStat
-                    with Image.open(img_p) as im:
-                        rgb = im.convert("RGB")
-                        luma = float(ImageStat.Stat(rgb.convert("L")).mean[0])
-                        if luma < min_luma:
-                            factor = min(2.4, max(1.45, (min_luma + 18.0) / max(8.0, luma)))
-                            rgb = ImageEnhance.Brightness(rgb).enhance(factor)
-                            rgb = ImageEnhance.Contrast(rgb).enhance(1.12)
-                            rgb.save(img_p)
-                            logger.info("💡 [Anti-Negro] Imagen oscura corregida (luma %.1f -> %.2fx): %s", luma, factor, img_p.name)
-                except Exception:
-                    pass
-
-            import re as _re_dark
-            still_prompt = _re_dark.sub(
-                r"\b(pitch[\s-]*black|total\s+darkness|completely\s+dark|pure\s+black|dark\s+void|black\s+screen)\b",
-                "dramatically illuminated with glowing cyan and amber volumetric rim light, clear visible details",
-                still_prompt,
-                flags=_re_dark.IGNORECASE,
-            ) + ", well-lit visible subject, clear atmospheric lighting, never pure black"
+            raw_qs: List[str] = []
+            if isinstance(beat.get("video_queries"), list):
+                raw_qs.extend(str(q).strip() for q in beat["video_queries"] if str(q).strip())
+            for k in ("video_query", "wiki_query"):
+                qv = str(beat.get(k) or "").strip()
+                if qv and qv not in raw_qs:
+                    raw_qs.append(qv)
+            nasa_q = str(beat.get("nasa_query") or scene.get("nasa_query") or "").strip()
 
             produced: Optional[Path] = None
 
-            # 1) Si el guión exige Video IA (obligatorio en Hook Escena 1 Plano 1) y hay GPU:
-            if (tipo == "ai_video" or (scene_index == 1 and b_idx == 1)) and has_cuda():
-                produced = self.generate_ai_video_clip(ai_prompt, beat_mp4, duration_sec=beat_dur)
-
-            # 2) Si es stock_real (o no hubo GPU para Video IA), buscar B-roll y AUDITARLO estrictamente
-            if produced is None and footage_fetcher is not None and tipo in {"stock_real", "archivo_real", "ai_video"}:
-                query = (beat.get("video_query") or beat.get("wiki_query") or "").strip()
-                if query:
-                    raw_broll = work_dir / f"s{scene_index:02d}_b{b_idx:02d}_stock.mp4"
-                    try:
-                        fetched = footage_fetcher.fetch_footage(
-                            query=query,
-                            output_path=str(raw_broll),
-                            is_short=self.is_short,
-                            min_duration=max(2.5, beat_dur),
-                            prefer_video=(tipo != "archivo_real"),
-                        )
-                        if fetched and Path(fetched).is_file():
-                            luma = _measure_media_brightness(Path(fetched))
-                            if luma < 26.0:
-                                logger.info("✗ [Anti-Negro] Metraje rechazado por pantalla negra (luma=%.1f) para S%d-P%d.", luma, scene_index, b_idx)
-                                ok, score, reason = False, 0, f"pantalla negra (luma {luma:.1f})"
-                            else:
-                                ok, score, reason = self.verify_clip_relevance(
-                                    Path(fetched), spoken_phrase=spoken, topic=topic, forbidden_words=bad_words
-                                )
-                            if ok:
-                                logger.info("✓ Metraje real aprobado (%d/10) para S%d-P%d: %s", score, scene_index, b_idx, query)
-                                if str(fetched).lower().endswith((".mp4", ".mov", ".webm", ".mkv")):
-                                    produced = self.normalize_video_clip(Path(fetched), beat_mp4, beat_dur)
+            # PRIORIDAD 1: Video REAL HD (NASA 4K + Pexels + Pixabay, deduplicado + selector Vision en lote)
+            if footage_fetcher is not None and hasattr(footage_fetcher, "search_video_candidates") and raw_qs:
+                try:
+                    cands = footage_fetcher.search_video_candidates(
+                        queries=raw_qs,
+                        is_short=self.is_short,
+                        nasa_query=nasa_q,
+                        max_candidates=5,
+                    )
+                    if cands:
+                        winner = self.select_best_candidate_vision(cands, spoken, topic, bad_words)
+                        if winner:
+                            dl_path = footage_fetcher.download_candidate(winner, str(work_dir / f"s{scene_index:02d}_b{b_idx:02d}_hd.mp4"))
+                            if dl_path and Path(dl_path).is_file():
+                                luma = _measure_media_brightness(Path(dl_path))
+                                if luma >= 20.0:
+                                    produced = self.normalize_video_clip(Path(dl_path), beat_mp4, beat_dur, hud_png=use_hud)
                                 else:
-                                    produced = self.animate_image_to_clip(Path(fetched), beat_mp4, beat_dur, pattern_idx=scene_index + b_idx)
-                            else:
-                                logger.info("✗ Metraje rechazado (%d/10, %s) para S%d-P%d. Generando visual exacto...", score, reason, scene_index, b_idx)
-                    except Exception as exc:
-                        logger.debug("Fetch B-roll falló para '%s': %s", query, exc)
+                                    logger.info("✗ [Anti-Negro] Video descartado (luma=%.1f) S%d-P%d", luma, scene_index, b_idx)
+                except Exception as exc:
+                    logger.warning("Priority 1 video fetch error S%d-P%d: %s", scene_index, b_idx, str(exc)[:110])
 
-            # 3) Visual exacto a medida: FLUX local en GPU (o image_generator fallback) + Motion 30FPS
-            if produced is None:
-                img_path = work_dir / f"s{scene_index:02d}_b{b_idx:02d}.png"
-                gen_img = self.generate_local_flux_image(still_prompt, img_path)
-                if gen_img is None and image_generator is not None:
-                    try:
-                        image_generator.generate_image(still_prompt, str(img_path))
-                        if img_path.is_file():
-                            gen_img = img_path
-                    except Exception as exc:
-                        logger.warning("ImageGenerator fallback falló: %s", exc)
+            # PRIORIDAD 2: Video REAL HD temático cósmico/científico (siempre en movimiento, sin repetir jamás)
+            if produced is None and footage_fetcher is not None and hasattr(footage_fetcher, "search_video_candidates"):
+                rot_idx = (scene_index * 2 + b_idx) % len(thematic_fallbacks)
+                fb_qs = [thematic_fallbacks[rot_idx], thematic_fallbacks[(rot_idx + 1) % len(thematic_fallbacks)]]
+                try:
+                    cands = footage_fetcher.search_video_candidates(
+                        queries=fb_qs,
+                        is_short=self.is_short,
+                        nasa_query=fb_qs[0],
+                        max_candidates=4,
+                    )
+                    if cands:
+                        winner = self.select_best_candidate_vision(cands, spoken, topic, bad_words) or cands[0]
+                        dl_path = footage_fetcher.download_candidate(winner, str(work_dir / f"s{scene_index:02d}_b{b_idx:02d}_fb.mp4"))
+                        if dl_path and Path(dl_path).is_file():
+                            produced = self.normalize_video_clip(Path(dl_path), beat_mp4, beat_dur, hud_png=use_hud)
+                except Exception as exc:
+                    logger.warning("Priority 2 fallback video error S%d-P%d: %s", scene_index, b_idx, str(exc)[:110])
 
-                if gen_img and gen_img.is_file():
-                    _ensure_bright_image(gen_img)
-                    produced = self.animate_image_to_clip(gen_img, beat_mp4, beat_dur, pattern_idx=scene_index + b_idx)
+            # PRIORIDAD 3 (solo emergencia si fallan NASA+Pexels+Pixabay): foto real Wikimedia + animación 30 FPS
+            # NUNCA llama HF anónimo ni Pollinations 402.
+            if produced is None and footage_fetcher is not None:
+                try:
+                    wq = str(beat.get("wiki_query") or (raw_qs[0] if raw_qs else topic)).strip()
+                    wmedia = footage_fetcher._search_wikimedia(wq, is_short=self.is_short)
+                    if wmedia and wmedia.get("url"):
+                        raw_img = work_dir / f"s{scene_index:02d}_b{b_idx:02d}_wiki.jpg"
+                        import requests as _req
+                        rw = _req.get(wmedia["url"], timeout=20, headers={"User-Agent": "MenteEnOrbita/2.0"})
+                        if rw.status_code == 200 and len(rw.content) > 10_000:
+                            raw_img.write_bytes(rw.content)
+                            produced = self.animate_image_to_clip(raw_img, beat_mp4, beat_dur, pattern_idx=scene_index + b_idx)
+                except Exception as exc:
+                    logger.warning("Priority 3 Wikimedia fallback error S%d-P%d: %s", scene_index, b_idx, str(exc)[:100])
 
             if produced and produced.is_file():
                 beat_clips.append(produced)

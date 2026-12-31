@@ -55,6 +55,264 @@ class FootageFetcher:
         self.headers = {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
         }
+        self._used_ids: set[str] = set()
+        self._used_urls: set[str] = set()
+
+    def mark_used(self, cid: str, url: str = "") -> None:
+        if cid:
+            self._used_ids.add(str(cid))
+        if url:
+            self._used_urls.add(str(url))
+
+    def search_nasa_videos(self, query: str, max_results: int = 3) -> List[Dict[str, Any]]:
+        """Busca videos reales HD/4K de la API pública de la NASA (gratis, sin API key)."""
+        import requests as _req
+        clean_q = self._clean_query(query)
+        if not clean_q:
+            return []
+        results: List[Dict[str, Any]] = []
+        try:
+            r = _req.get(
+                "https://images-api.nasa.gov/search",
+                params={"q": clean_q, "media_type": "video"},
+                timeout=12,
+                headers=self.headers,
+            )
+            if r.status_code != 200:
+                return []
+            items = ((r.json().get("collection") or {}).get("items") or [])[:15]
+            for it in items:
+                data_list = it.get("data") or []
+                if not data_list:
+                    continue
+                meta = data_list[0]
+                nasa_id = str(meta.get("nasa_id") or "").strip()
+                if not nasa_id:
+                    continue
+                cid = f"nasa:{nasa_id}"
+                if cid in self._used_ids:
+                    continue
+                links = it.get("links") or []
+                thumb_url = ""
+                for lk in links:
+                    href = str(lk.get("href") or "")
+                    if lk.get("rel") == "preview" and href:
+                        thumb_url = href
+                        break
+                    if not thumb_url and href.lower().endswith((".jpg", ".jpeg", ".png")):
+                        thumb_url = href
+                col_url = str(it.get("href") or "").strip()
+                if not col_url:
+                    continue
+                results.append({
+                    "id": cid,
+                    "source": "nasa",
+                    "title": str(meta.get("title") or nasa_id)[:120],
+                    "thumb_url": thumb_url,
+                    "video_url": "",
+                    "collection_url": col_url,
+                    "duration": 0.0,
+                })
+                if len(results) >= max_results:
+                    break
+        except Exception as exc:
+            logger.debug("NASA video search fallo ('%s'): %s", clean_q, exc)
+        return results
+
+    def search_video_candidates(
+        self,
+        queries: List[str],
+        is_short: bool = True,
+        nasa_query: str = "",
+        max_candidates: int = 5,
+    ) -> List[Dict[str, Any]]:
+        """Reúne candidatos de video real HD sin duplicados desde NASA + Pexels + Pixabay."""
+        import requests as _req
+
+        clean_qs = [self._clean_query(q) for q in (queries or []) if str(q or "").strip()]
+        seen_q: set[str] = set()
+        ordered_qs: List[str] = []
+        for q in clean_qs:
+            ql = q.lower()
+            if ql and ql not in seen_q:
+                seen_q.add(ql)
+                ordered_qs.append(q)
+
+        space_terms = (
+            "space", "cosmos", "planet", "star", "galaxy", "earth", "sun", "moon",
+            "nebula", "black hole", "orbit", "asteroid", "rocket", "universe", "nasa",
+            "telescope", "webb", "mars", "jupiter", "saturn", "supernova", "pulsar",
+            "eclipse", "solar", "quantum", "gravity", "aurora",
+        )
+        candidates: List[Dict[str, Any]] = []
+        local_ids: set[str] = set()
+
+        def _add(cand: Dict[str, Any]) -> bool:
+            cid = str(cand.get("id") or "")
+            vurl = str(cand.get("video_url") or "")
+            if not cid or cid in self._used_ids or cid in local_ids:
+                return False
+            if vurl and vurl in self._used_urls:
+                return False
+            title_l = str(cand.get("title") or "").lower()
+            q_join = " ".join(ordered_qs).lower()
+            for bad in self.DISCORDANT_KEYWORDS:
+                if bad in title_l and bad not in q_join:
+                    return False
+            local_ids.add(cid)
+            candidates.append(cand)
+            return len(candidates) >= max_candidates
+
+        # 1) NASA 4K Video API (prioridad en temas espaciales/científicos)
+        nq = (nasa_query or "").strip()
+        if not nq and ordered_qs:
+            if any(t in " ".join(ordered_qs).lower() for t in space_terms):
+                nq = ordered_qs[0]
+        if nq:
+            for c in self.search_nasa_videos(nq, max_results=3):
+                if _add(c):
+                    return candidates
+
+        # 2) Pexels Video API
+        if self.pexels_key:
+            orient = "portrait" if is_short else "landscape"
+            for q in ordered_qs[:3]:
+                try:
+                    r = _req.get(
+                        "https://api.pexels.com/videos/search",
+                        params={"query": q, "orientation": orient, "per_page": 8},
+                        headers={"Authorization": self.pexels_key, **self.headers},
+                        timeout=12,
+                    )
+                    if r.status_code != 200:
+                        continue
+                    for v in (r.json().get("videos") or []):
+                        vid_id = f"pexels:{v.get('id')}"
+                        if vid_id in self._used_ids or vid_id in local_ids:
+                            continue
+                        dur = float(v.get("duration") or 0.0)
+                        if dur < 2.5:
+                            continue
+                        vfiles = v.get("video_files") or []
+                        # Elegir mejor archivo HD razonable (sin 4K gigantes que lentifican)
+                        mp4s = [vf for vf in vfiles if str(vf.get("file_type") or "") == "video/mp4" and vf.get("link")]
+                        if not mp4s:
+                            continue
+                        mp4s.sort(key=lambda vf: abs((vf.get("width") or 0) - (1080 if is_short else 1920)))
+                        best_url = str(mp4s[0]["link"])
+                        thumb = str(v.get("image") or "")
+                        slug = str(v.get("url") or "").rstrip("/").split("/")[-1].replace("-", " ")
+                        if _add({
+                            "id": vid_id,
+                            "source": "pexels",
+                            "title": slug[:120],
+                            "thumb_url": thumb,
+                            "video_url": best_url,
+                            "collection_url": "",
+                            "duration": dur,
+                        }):
+                            return candidates
+                except Exception as exc:
+                    logger.debug("Pexels candidates fallo ('%s'): %s", q, exc)
+
+        # 3) Pixabay Video API
+        if self.pixabay_key and len(candidates) < max_candidates:
+            for q in ordered_qs[:3]:
+                try:
+                    r = _req.get(
+                        "https://pixabay.com/api/videos/",
+                        params={"key": self.pixabay_key, "q": q, "per_page": 8, "safesearch": "true"},
+                        headers=self.headers,
+                        timeout=12,
+                    )
+                    if r.status_code != 200:
+                        continue
+                    for h in (r.json().get("hits") or []):
+                        vid_id = f"pixabay:{h.get('id')}"
+                        if vid_id in self._used_ids or vid_id in local_ids:
+                            continue
+                        dur = float(h.get("duration") or 0.0)
+                        if dur < 2.5:
+                            continue
+                        vids = h.get("videos") or {}
+                        pick = vids.get("medium") or vids.get("large") or vids.get("small") or {}
+                        vurl = str(pick.get("url") or "")
+                        if not vurl:
+                            continue
+                        pic_id = str(h.get("picture_id") or "")
+                        thumb = str(pick.get("thumbnail") or (f"https://i.vimeocdn.com/video/{pic_id}_640x360.jpg" if pic_id else ""))
+                        if _add({
+                            "id": vid_id,
+                            "source": "pixabay",
+                            "title": str(h.get("tags") or "")[:120],
+                            "thumb_url": thumb,
+                            "video_url": vurl,
+                            "collection_url": "",
+                            "duration": dur,
+                        }):
+                            return candidates
+                except Exception as exc:
+                    logger.debug("Pixabay candidates fallo ('%s'): %s", q, exc)
+
+        return candidates
+
+    def download_candidate(self, cand: Dict[str, Any], output_path: str) -> Optional[str]:
+        """Descarga el MP4 del candidato ganador y lo registra como usado (sin repetir jamás)."""
+        import requests as _req
+
+        video_url = str(cand.get("video_url") or "").strip()
+        if cand.get("source") == "nasa" and not video_url:
+            col_url = str(cand.get("collection_url") or "").strip()
+            if not col_url:
+                return None
+            try:
+                rj = _req.get(col_url, timeout=12, headers=self.headers)
+                if rj.status_code != 200:
+                    return None
+                assets = rj.json()
+                if isinstance(assets, list):
+                    mp4s = [
+                        str(u) for u in assets
+                        if str(u).lower().endswith(".mp4") and not str(u).lower().endswith((".srt", ".vtt"))
+                    ]
+                    if mp4s:
+                        # Preferir ~medium.mp4 (rápido y nítido), luego ~large, luego ~orig
+                        for pref in ("~medium.mp4", "~mobile.mp4", "~large.mp4", "~orig.mp4"):
+                            hit = [u for u in mp4s if pref in u.lower()]
+                            if hit:
+                                video_url = hit[0]
+                                break
+                        if not video_url:
+                            video_url = mp4s[0]
+            except Exception as exc:
+                logger.debug("NASA collection fetch fallo: %s", exc)
+                return None
+
+        if not video_url:
+            return None
+
+        dest = Path(output_path).with_suffix(".mp4")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            with _req.get(video_url, stream=True, timeout=45, headers=self.headers) as resp:
+                if resp.status_code != 200:
+                    return None
+                with open(dest, "wb") as f:
+                    for chunk in resp.iter_content(chunk_size=262144):
+                        if chunk:
+                            f.write(chunk)
+            if dest.is_file() and dest.stat().st_size > 50_000:
+                self.mark_used(str(cand.get("id") or ""), video_url)
+                logger.info(
+                    "Video HD descargado [%s:%s]: %s (%d KB)",
+                    cand.get("source"), cand.get("id"), dest.name, dest.stat().st_size // 1024,
+                )
+                return str(dest)
+            dest.unlink(missing_ok=True)
+        except Exception as exc:
+            logger.debug("Error descargando candidato %s: %s", cand.get("id"), exc)
+            dest.unlink(missing_ok=True)
+        return None
 
     def _clean_query(self, raw_query: str) -> str:
         """Limpia y extrae las palabras clave más representativas para la búsqueda."""
@@ -576,7 +834,7 @@ class FootageFetcher:
             if not video_url and enriched_query != query:
                 video_url = self._search_pixabay(query, is_short=is_short, min_duration=min_duration)
 
-            if video_url:
+            if video_url and video_url not in self._used_urls:
                 for dl_attempt in range(1, 3):
                     try:
                         req = urllib.request.Request(video_url, headers=self.headers)
@@ -588,6 +846,7 @@ class FootageFetcher:
 
                                 total_bytes = dest_mp4.stat().st_size if dest_mp4.is_file() else 0
                                 if total_bytes > 50000:
+                                    self.mark_used(f"legacy:{video_url[-32:]}", video_url)
                                     logger.info("Video real HD descargado: %s (%d KB)", dest_mp4.name, total_bytes // 1024)
                                     print(f"   🎥 [Video Real HD] Descargado: '{dest_mp4.name}' ({total_bytes // 1024} KB)")
                                     if cache_enabled:
