@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T01:01:27",
+  "updated_at": "2026-12-31T01:01:29",
   "channel": "Mente en órbita ",
   "subscribers": 87,
   "delta_subs": 0,
-  "total_views": 40085,
-  "delta_views": 6,
-  "video_count": 163,
+  "total_views": 40471,
+  "delta_views": 386,
+  "video_count": 164,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -33,12 +33,12 @@
       "id": "cxWVGlgVCV4",
       "title": "Por Qué El Silencio Del Universo Debería Aterrarte",
       "published": "2026-12-29",
-      "views": 235,
-      "likes": 10,
+      "views": 394,
+      "likes": 14,
       "comments": 0,
-      "eng_pct": 4.26,
-      "vpd": 235.0,
-      "score": 399.5
+      "eng_pct": 3.55,
+      "vpd": 197.0,
+      "score": 351.7
     },
     {
       "id": "sFdGIsznIg0",
@@ -48,8 +48,8 @@
       "likes": 63,
       "comments": 1,
       "eng_pct": 4.39,
-      "vpd": 16.3,
-      "score": 239.0
+      "vpd": 16.2,
+      "score": 238.9
     },
     {
       "id": "NcZj_N8334E",
@@ -59,8 +59,8 @@
       "likes": 1,
       "comments": 0,
       "eng_pct": 50.0,
-      "vpd": 0.4,
-      "score": 203.6
+      "vpd": 0.3,
+      "score": 203.4
     }
   ],
   "weak_videos": [
@@ -98,20 +98,20 @@
       "score": 0.0
     },
     {
-      "id": "OZYz4CtnFMw",
-      "title": "El Hallazgo en el Amazonas que Dejó a los Arqueólogos en Shock",
-      "published": "2026-12-27",
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "eng_pct": 0.0,
-      "vpd": 0.0,
-      "score": 0.0
-    },
-    {
       "id": "NiQkNth_GHI",
       "title": "🏨 Los Secretos de Cusco y Machu Picchu #Shorts",
       "published": "2026-09-28",
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "eng_pct": 0.0,
+      "vpd": 0.1,
+      "score": 0.2
+    },
+    {
+      "id": "YvGmIem_Fgo",
+      "title": "🤖 Robotaxis y la Revolución del Transporte Autónomo: La Revolución Que Nadie Vio Veni",
+      "published": "2026-09-29",
       "views": 6,
       "likes": 0,
       "comments": 0,
@@ -141,32 +141,32 @@
   "ai_recommendations": {
     "winning_title_formulas": [
       "Por qué [Fenómeno Cósmico/Científico] Debería Aterrarte",
-      "El [Objeto/Lugar Prohibido] Que Nadie Pudo Descifrar",
-      "El [Concepto Extremo] Con [Característica Impactante]"
+      "El [Objeto/Lugar Prohibido] Que Nadie Pudo Explicar",
+      "Trabaja en silencio: La disciplina secreta de [Figura Histórica]"
     ],
     "thumbnail_guidelines": [
-      "Usar contrastes extremos con elementos espaciales o abismos oscuros y un punto focal iluminado",
-      "Incluir rostros u objetos en primer plano que transmitan asombro, terror o misterio absoluto",
-      "Mantener textos ultra cortos de máximo 3 palabras con tipografía grande y legible en móvil"
+      "Usar alto contraste con elementos cósmicos o tecnológicos oscuros y un punto focal brillante (sol, fuego, luz láser)",
+      "Incluir rostros humanos expresivos o siluetas pequeñas frente a escalas colosales (planetas, abismos)",
+      "Texto minimalista y enigmático de máximo 3 palabras con tipografía gruesa y legible en móviles"
     ],
     "recommended_hashtags": [
-      "#misterios",
-      "#ciencia",
-      "#universo",
-      "#documental",
-      "#tecnologia"
+      "#misteriosdeluniverso",
+      "#cienciaextrema",
+      "#tecnologiafutura",
+      "#documentales",
+      "#estoicismo"
     ],
     "topics_to_double_down": [
-      "Silencio del universo y paradoja de Fermi",
-      "Misterios extremos de la Tierra y fosas oceánicas",
-      "Tecnología futurista y física cuántica avanzada"
+      "Paradojas cósmicas y terrores del espacio profundo",
+      "Misterios históricos y manuscritos o infraestructuras prohibidas",
+      "Filosofía estoica aplicada a la mentalidad de éxito (Shorts)"
     ],
     "angles_to_avoid": [
-      "Contenido mixto de estilo de vida o estoicismo desconectado de la ciencia y los misterios cósmicos",
-      "Videos de jazz navideño o música ambiental que confunden al algoritmo y desvían el nicho principal"
+      "Narrativas de viaje o turismo genérico sin misterio ni ciencia extrema",
+      "Villancicos navideños, música ambiental o contenido fuera de la temática central del canal"
     ],
     "estimated_monetization_date": "Nov 2028 – Ene 2029",
-    "estimated_monthly_usd": "$640 – $1,440 USD/mes",
-    "daily_action_summary": "Enfoque 100% en misterios cósmicos y ciencia extrema, eliminando contenido aleatorio de estoicismo."
+    "estimated_monthly_usd": "$650 – $1,460 USD/mes",
+    "daily_action_summary": "Eliminar contenido disperso y enfocar 100% el canal en misterios cósmicos y ciencia extrema."
   }
 }
