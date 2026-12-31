@@ -19,7 +19,8 @@
     "Las Murallas Olvidadas del Amazonas: la civilización tragada por la jungla",
     "El hongo radiotrófico de Chernóbil que literalmente se alimenta de radiación letal",
     "La Paradoja de Fermi: por qué el universo parece estar en absoluto silencio",
-    "Desafío de Ciencia Extrema: 3 fenómenos que parecen falsos pero son 100% reales"
+    "Desafío de Ciencia Extrema: 3 fenómenos que parecen falsos pero son 100% reales",
+    "El Pez Abisal Rape: el depredador ciego con linterna bioluminiscente"
   ],
   "history": [
     {
@@ -141,17 +142,23 @@
       "format": "short_quiz",
       "topic": "Desafío de Ciencia Extrema: 3 fenómenos que parecen falsos pero son 100% reales",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-30_SHORT_PRO_3-fenomenos-imposibles-que-la-ciencia-demostro-rea/3-fenomenos-imposibles-que-la-ciencia-demostro-rea_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-31T14:33:50",
+      "format": "short_misterio",
+      "topic": "El Pez Abisal Rape: el depredador ciego con linterna bioluminiscente",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-31_SHORT_PRO_el-secreto-oculto-del-pez-rape-abisal/el-secreto-oculto-del-pez-rape-abisal_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-30",
+  "last_run_date": "2026-12-31",
   "analytics_insights": {
-    "updated_at": "2026-12-24T14:01:08",
+    "updated_at": "2026-12-31T14:01:05",
     "total_analyzed": 35,
-    "total_views": 7161,
+    "total_views": 2196,
     "pillar_weights": {
       "cosmos_ciencia": 2.8,
-      "naturaleza_extrema": 1.54,
-      "lugares_prohibidos": 0.56,
+      "naturaleza_extrema": 0.84,
+      "lugares_prohibidos": 0.55,
       "tecnologia_futuro": 0.55,
       "historia_oculta": 0.55,
       "quiz_ciencia": 0.55,
@@ -159,67 +166,91 @@
     },
     "top_shorts": [
       {
-        "id": "sFdGIsznIg0",
-        "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
-        "pillar": "cosmos_ciencia",
-        "views": 1502,
-        "likes": 63,
-        "comments": 1,
-        "views_per_day": 17.51,
-        "eng_rate_pct": 4.39,
-        "viral_score": 27.33,
-        "duration_s": 26
-      },
-      {
-        "id": "tJontoYs3gM",
-        "title": "El momento más liberador de tu vida es cuando aceptas q ⚔️ #Shorts #estoicismo",
-        "pillar": "cosmos_ciencia",
-        "views": 1071,
-        "likes": 33,
-        "comments": 0,
-        "views_per_day": 12.58,
-        "eng_rate_pct": 3.08,
-        "viral_score": 19.16,
-        "duration_s": 28
-      },
-      {
-        "id": "jC0ahhwTwUk",
-        "title": "El león y el tigre pueden ser más fuertes, pero el lobo ⚔️ #Shorts #estoicismo",
-        "pillar": "naturaleza_extrema",
-        "views": 1078,
-        "likes": 21,
-        "comments": 0,
-        "views_per_day": 12.69,
-        "eng_rate_pct": 1.95,
-        "viral_score": 18.16,
-        "duration_s": 41
-      },
-      {
-        "id": "K0OMJ6QXShI",
-        "title": "Dame 6 meses de silencio absoluto y dedicación ciega, y ⚔️ #Shorts #estoicismo",
-        "pillar": "cosmos_ciencia",
-        "views": 1034,
-        "likes": 13,
-        "comments": 0,
-        "views_per_day": 12.08,
-        "eng_rate_pct": 1.26,
-        "viral_score": 16.77,
-        "duration_s": 30
-      },
-      {
         "id": "I3c92qTjqWY",
         "title": "Tienes poder sobre tu mente, no sobre los acontecimient ⚔️ #Shorts #estoicismo",
         "pillar": "cosmos_ciencia",
-        "views": 386,
+        "views": 390,
         "likes": 18,
         "comments": 0,
-        "views_per_day": 4.63,
-        "eng_rate_pct": 4.66,
-        "viral_score": 9.33,
+        "views_per_day": 4.31,
+        "eng_rate_pct": 4.62,
+        "viral_score": 8.89,
         "duration_s": 31
+      },
+      {
+        "id": "FOxV55InASI",
+        "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
+        "pillar": "cosmos_ciencia",
+        "views": 367,
+        "likes": 18,
+        "comments": 1,
+        "views_per_day": 4.04,
+        "eng_rate_pct": 5.72,
+        "viral_score": 8.84,
+        "duration_s": 40
+      },
+      {
+        "id": "8Ry7092S1Yg",
+        "title": "Descubre Blue Lagoon (Islandia) • El Paraíso Termal Que Debes Visitar",
+        "pillar": "lugares_prohibidos",
+        "views": 315,
+        "likes": 1,
+        "comments": 0,
+        "views_per_day": 4.29,
+        "eng_rate_pct": 0.32,
+        "viral_score": 7.28,
+        "duration_s": 19
+      },
+      {
+        "id": "Tey2a7-P4f4",
+        "title": "NADIE VA A VENIR A SALVARTE | Disciplina Militar #shorts #disciplina #motivacion",
+        "pillar": "ciencia_misterio",
+        "views": 130,
+        "likes": 1,
+        "comments": 0,
+        "views_per_day": 1.76,
+        "eng_rate_pct": 0.77,
+        "viral_score": 4.3,
+        "duration_s": 31
+      },
+      {
+        "id": "k8HjJIHiV4o",
+        "title": "El Animal que Dispara a la Temperatura del Sol ⚔️",
+        "pillar": "naturaleza_extrema",
+        "views": 16,
+        "likes": 3,
+        "comments": 0,
+        "views_per_day": 1.14,
+        "eng_rate_pct": 18.75,
+        "viral_score": 4.28,
+        "duration_s": 59
       }
     ],
     "top_longs": [
+      {
+        "id": "cxWVGlgVCV4",
+        "title": "Por Qué El Silencio Del Universo Debería Aterrarte",
+        "pillar": "cosmos_ciencia",
+        "views": 399,
+        "likes": 14,
+        "comments": 0,
+        "views_per_day": 202.19,
+        "eng_rate_pct": 3.51,
+        "viral_score": 261.95,
+        "duration_s": 94
+      },
+      {
+        "id": "7q7rLoRXuQw",
+        "title": "¿Mito o Física Real? 3 Fenómenos Imposibles",
+        "pillar": "cosmos_ciencia",
+        "views": 98,
+        "likes": 3,
+        "comments": 0,
+        "views_per_day": 100.99,
+        "eng_rate_pct": 3.06,
+        "viral_score": 128.02,
+        "duration_s": 73
+      },
       {
         "id": "TbAIGDLB2cE",
         "title": "Quiz del Universo: ¿Cuánto sabes realmente sobre el espacio profundo? 🌌",
@@ -227,72 +258,48 @@
         "views": 110,
         "likes": 6,
         "comments": 0,
-        "views_per_day": 112.44,
+        "views_per_day": 13.79,
         "eng_rate_pct": 5.45,
-        "viral_score": 163.86,
+        "viral_score": 22.16,
         "duration_s": 71
-      },
-      {
-        "id": "RzxiI53ZX8I",
-        "title": "La Sabiduría del Lobo Solitario: Cómo Forjar una Mente Indestructible | Estoicismo y Disciplina",
-        "pillar": "naturaleza_extrema",
-        "views": 576,
-        "likes": 3,
-        "comments": 0,
-        "views_per_day": 6.77,
-        "eng_rate_pct": 0.52,
-        "viral_score": 10.23,
-        "duration_s": 84
-      },
-      {
-        "id": "2pRzUriOx10",
-        "title": "El Gran Atractor: La Fuerza que Arrastra Nuestra Galaxia",
-        "pillar": "cosmos_ciencia",
-        "views": 6,
-        "likes": 1,
-        "comments": 0,
-        "views_per_day": 3.03,
-        "eng_rate_pct": 16.67,
-        "viral_score": 8.05,
-        "duration_s": 81
       }
     ],
     "weak_videos": [
       {
-        "id": "DbWFGUOyrKE",
-        "title": "⛱️ Lo Más Impresionante de Islandia, Islandia",
+        "id": "eDLA87G_9Dk",
+        "title": "El Monstruo Real con Ojos de Balón de Baloncesto 🦑 #Shorts",
+        "pillar": "naturaleza_extrema",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_day": 0.0,
+        "eng_rate_pct": 0.0,
+        "viral_score": 0.0,
+        "duration_s": 88
+      },
+      {
+        "id": "cDjUkdl2m64",
+        "title": "El Manuscrito Voynich: El Código Prohibido que Nadie Pudo Descifrar",
+        "pillar": "tecnologia_futuro",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "views_per_day": 0.0,
+        "eng_rate_pct": 0.0,
+        "viral_score": 0.0,
+        "duration_s": 283
+      },
+      {
+        "id": "g7_zXXIbpvE",
+        "title": "El Infierno Sellado Hace 5 Millones de Años con Criaturas Alienígenas",
         "pillar": "lugares_prohibidos",
-        "views": 4,
-        "likes": 0,
+        "views": 1,
+        "likes": 1,
         "comments": 0,
-        "views_per_day": 0.05,
-        "eng_rate_pct": 0.0,
-        "viral_score": 0.85,
-        "duration_s": 65
-      },
-      {
-        "id": "A3AgNCjfmes",
-        "title": "🧠 El Fin de las Pantallas: Gafas Holográficas Orion: La Revolución Que Nadie Vio Venir",
-        "pillar": "tecnologia_futuro",
-        "views": 5,
-        "likes": 0,
-        "comments": 0,
-        "views_per_day": 0.06,
-        "eng_rate_pct": 0.0,
-        "viral_score": 0.96,
-        "duration_s": 84
-      },
-      {
-        "id": "ftJfmiC5hKA",
-        "title": "🏝️ Lisboa: El Latido de las Siete Colinas",
-        "pillar": "tecnologia_futuro",
-        "views": 5,
-        "likes": 0,
-        "comments": 0,
-        "views_per_day": 0.06,
-        "eng_rate_pct": 0.0,
-        "viral_score": 0.96,
-        "duration_s": 165
+        "views_per_day": 0.08,
+        "eng_rate_pct": 100.0,
+        "viral_score": 0.64,
+        "duration_s": 77
       }
     ],
     "editorial_directive": "",
