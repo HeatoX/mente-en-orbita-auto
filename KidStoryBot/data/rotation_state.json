@@ -20,7 +20,8 @@
     "El hongo radiotrófico de Chernóbil que literalmente se alimenta de radiación letal",
     "La Paradoja de Fermi: por qué el universo parece estar en absoluto silencio",
     "Desafío de Ciencia Extrema: 3 fenómenos que parecen falsos pero son 100% reales",
-    "El Pez Abisal Rape: el depredador ciego con linterna bioluminiscente"
+    "El Pez Abisal Rape: el depredador ciego con linterna bioluminiscente",
+    "El Agujero Negro Supermasivo: el monstruo cósmico donde el tiempo y espacio colapsan"
   ],
   "history": [
     {
@@ -148,6 +149,12 @@
       "format": "short_misterio",
       "topic": "El Pez Abisal Rape: el depredador ciego con linterna bioluminiscente",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-31_SHORT_PRO_el-secreto-oculto-del-pez-rape-abisal/el-secreto-oculto-del-pez-rape-abisal_SHORT.mp4"
+    },
+    {
+      "date": "2026-12-31T16:00:03",
+      "format": "short_misterio",
+      "topic": "El Agujero Negro Supermasivo: el monstruo cósmico donde el tiempo y espacio colapsan",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-31_SHORT_PRO_el-monstruo-cosmico-donde-el-tiempo-colapsa/el-monstruo-cosmico-donde-el-tiempo-colapsa_SHORT.mp4"
     }
   ],
   "last_run_date": "2026-12-31",
