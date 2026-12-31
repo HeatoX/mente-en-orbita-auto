@@ -105,7 +105,7 @@ class NeuralVoiceEngine:
 
         for key in keys:
             try:
-                client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta"))
+                client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta", timeout=45_000))
                 resp = client.models.generate_content(
                     model="gemini-2.5-flash-preview-tts",
                     contents=prompt,

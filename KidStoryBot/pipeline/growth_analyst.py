@@ -84,7 +84,7 @@ Devuelve SOLO JSON válido con directivas accionables para los próximos guiones
     try:
         from google import genai  # type: ignore
         from google.genai import types  # type: ignore
-        client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta"))
+        client = genai.Client(api_key=key, http_options=types.HttpOptions(api_version="v1beta", timeout=45_000))
         resp = client.models.generate_content(
             model="gemini-flash-latest",
             contents=prompt,
