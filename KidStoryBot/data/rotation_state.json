@@ -22,7 +22,8 @@
     "Desafío de Ciencia Extrema: 3 fenómenos que parecen falsos pero son 100% reales",
     "El Pez Abisal Rape: el depredador ciego con linterna bioluminiscente",
     "El Agujero Negro Supermasivo: el monstruo cósmico donde el tiempo y espacio colapsan",
-    "El Dragón de Komodo: el reptil cazador con armadura de escamas y mordida letal"
+    "El Dragón de Komodo: el reptil cazador con armadura de escamas y mordida letal",
+    "Qué pasa realmente con tu cuerpo un segundo antes de caer en un agujero negro"
   ],
   "history": [
     {
@@ -162,9 +163,15 @@
       "format": "documental_largo",
       "topic": "El Dragón de Komodo: el reptil cazador con armadura de escamas y mordida letal",
       "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2026-12-31_LARGO_PRO_el-dragon-de-komodo-armadura-de-hueso-y-veneno-let/el-dragon-de-komodo-armadura-de-hueso-y-veneno-let_LARGO.mp4"
+    },
+    {
+      "date": "2027-01-01T14:22:06",
+      "format": "short_misterio",
+      "topic": "Qué pasa realmente con tu cuerpo un segundo antes de caer en un agujero negro",
+      "video_path": "/home/runner/work/mente-en-orbita-auto/mente-en-orbita-auto/KidStoryBot/output/2027-01-01_SHORT_PRO_tu-cuerpo-al-caer-en-un-agujero-negro/tu-cuerpo-al-caer-en-un-agujero-negro_SHORT.mp4"
     }
   ],
-  "last_run_date": "2026-12-31",
+  "last_run_date": "2027-01-01",
   "analytics_insights": {
     "updated_at": "2026-12-31T14:01:05",
     "total_analyzed": 35,
