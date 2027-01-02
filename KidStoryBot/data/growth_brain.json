@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01T01:01:21",
+  "updated_at": "2027-01-02T01:01:19",
   "channel": "Mente en órbita ",
   "subscribers": 87,
   "delta_subs": 0,
-  "total_views": 40598,
-  "delta_views": 127,
-  "video_count": 167,
+  "total_views": 40639,
+  "delta_views": 41,
+  "video_count": 168,
   "top_videos": [
     {
       "id": "XBJpCiCx5jc",
@@ -19,28 +19,6 @@
       "score": 608.1
     },
     {
-      "id": "m2XAhduMsxM",
-      "title": "El Secreto del Dragón de Komodo: Armadura de Hueso y Veneno Letal",
-      "published": "2026-12-31",
-      "views": 1,
-      "likes": 1,
-      "comments": 0,
-      "eng_pct": 100.0,
-      "vpd": 1.0,
-      "score": 404.5
-    },
-    {
-      "id": "fzaTSdx39pI",
-      "title": "El Monstruo que Devora el Tiempo en Nuestra Galaxia 🌌",
-      "published": "2026-12-31",
-      "views": 1,
-      "likes": 1,
-      "comments": 0,
-      "eng_pct": 100.0,
-      "vpd": 1.0,
-      "score": 404.5
-    },
-    {
       "id": "g7_zXXIbpvE",
       "title": "El Infierno Sellado Hace 5 Millones de Años con Criaturas Alienígenas",
       "published": "2026-12-19",
@@ -52,6 +30,17 @@
       "score": 403.1
     },
     {
+      "id": "sFdGIsznIg0",
+      "title": "Trabaja en silencio. Que el éxito haga todo el ruido. ⚔️ #Shorts #Estoicismo",
+      "published": "2026-09-29",
+      "views": 1502,
+      "likes": 63,
+      "comments": 1,
+      "eng_pct": 4.39,
+      "vpd": 15.8,
+      "score": 238.3
+    },
+    {
       "id": "cxWVGlgVCV4",
       "title": "Por Qué El Silencio Del Universo Debería Aterrarte",
       "published": "2026-12-29",
@@ -59,8 +48,19 @@
       "likes": 14,
       "comments": 0,
       "eng_pct": 3.51,
-      "vpd": 133.0,
-      "score": 255.5
+      "vpd": 99.8,
+      "score": 205.7
+    },
+    {
+      "id": "fzaTSdx39pI",
+      "title": "El Monstruo que Devora el Tiempo en Nuestra Galaxia 🌌",
+      "published": "2026-12-31",
+      "views": 2,
+      "likes": 1,
+      "comments": 0,
+      "eng_pct": 50.0,
+      "vpd": 1.0,
+      "score": 204.5
     }
   ],
   "weak_videos": [
@@ -140,33 +140,33 @@
   },
   "ai_recommendations": {
     "winning_title_formulas": [
-      "Por qué [Fenómeno Cósmico/Terrorífico] Debería Aterrarte",
-      "El Secreto del [Animal/Criatura Extrema]: [Atributo] y [Elemento Letal]",
-      "El Misterio Sellado Hace [X] Millones de Años con [Criaturas/Elementos Ocultos]"
+      "Por qué [Fenómeno Cósmico/Terrorífico] debería aterrarte",
+      "El [Objeto/Lugar Prohibido] que la ciencia no puede explicar",
+      "El misterio oculto en [Tema Histórico o Científico Extremo]"
     ],
     "thumbnail_guidelines": [
-      "Usa contrastes extremos entre oscuridad cósmica y destellos brillantes para captar atención en feeds móviles",
-      "Incorpora un elemento focal misterioso o de escala masiva (planetas gigantes, abismos, monstruos marinos) con colores saturados",
-      "Evita saturar con texto; deja que la imagen visualmente impactante y una sola pregunta implícita generen curiosidad"
+      "Usar contrastes extremos con elementos espaciales oscuros y un punto focal iluminado (como un agujero negro o criatura abisal)",
+      "Incluir una pregunta o texto intrigante de máximo 3 palabras con tipografía gruesa y legible en móviles",
+      "Incorporar rostros u objetos con expresiones de asombro o escala masiva para generar curiosidad instantánea"
     ],
     "recommended_hashtags": [
-      "#ciencia",
-      "#misterios",
-      "#espacio",
+      "#misteriosdeluniverso",
+      "#cienciaextrema",
       "#documental",
-      "#tecnologia"
+      "#espacioexterior",
+      "#tecnologiafutura"
     ],
     "topics_to_double_down": [
-      "Cosmología extrema y misterios del universo (agujeros negros, silencio espacial)",
-      "Biología extrema y misterios de la naturaleza (criaturas extrañas, adaptaciones letales)",
-      "Ciencia oculta y descubrimientos científicos inexplorados"
+      "Misterios del cosmos y silencio del universo (estilo Fermi/Agujeros negros)",
+      "Criaturas extremas de la naturaleza y abismos oceánicos",
+      "Ciencia extrema y tecnología futurista con enfoque documental"
     ],
     "angles_to_avoid": [
-      "Contenido genérico de relajación o música navideña que no encaja con la temática principal de ciencia y misterio",
-      "Shorts o videos sobre tecnología empresarial y robotaxis que diluyen la identidad de nicho cósmico/misterioso"
+      "Contenido de música navideña o relajación genérica fuera de la temática principal del canal",
+      "Shorts de motivación estoica si el canal busca enfocarse firmemente en ciencia y misterio cósmico"
     ],
     "estimated_monetization_date": "Nov 2028 – Ene 2029",
     "estimated_monthly_usd": "$650 – $1,460 USD/mes",
-    "daily_action_summary": "Enfocar el 100% de la producción en misterios cósmicos y ciencia extrema, eliminando contenido desalineado."
+    "daily_action_summary": "Enfocar el 100% de la producción en misterios cósmicos y ciencia extrema de alto impacto."
   }
 }
